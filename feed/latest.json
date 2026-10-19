@@ -1,32 +1,32 @@
 {
- "run_at": "2026-10-18T13:39:14+00:00",
- "date": "2026-10-18",
- "file_stem": "2026-10-18",
+ "run_at": "2026-10-19T16:41:10+00:00",
+ "date": "2026-10-19",
+ "file_stem": "2026-10-19",
  "companies_fetched": 138,
- "postings_fetched": 16145,
+ "postings_fetched": 16155,
  "counts": {
-  "Anthropic": 655,
-  "OpenAI": 813,
-  "xAI": 304,
-  "Mistral AI": 217,
-  "Cohere": 118,
+  "Anthropic": 662,
+  "OpenAI": 814,
+  "xAI": 305,
+  "Mistral AI": 220,
+  "Cohere": 114,
   "Thinking Machines Lab": 53,
-  "Reflection AI": 46,
+  "Reflection AI": 47,
   "Nous Research": 15,
-  "Prime Intellect": 35,
+  "Prime Intellect": 45,
   "Liquid AI": 21,
   "AI2 (Allen Institute for AI)": 15,
-  "Normal Computing": 24,
+  "Normal Computing": 23,
   "Reka": 9,
   "Scale AI": 182,
   "Surge AI": 28,
-  "Mercor": 112,
+  "Mercor": 111,
   "Handshake AI": 88,
-  "Invisible Technologies": 23,
-  "Turing": 29,
+  "Invisible Technologies": 24,
+  "Turing": 31,
   "Labelbox (Alignerr)": 7,
   "Pareto AI": 0,
-  "Prolific": 33,
+  "Prolific": 30,
   "Toloka": 18,
   "Snorkel AI": 44,
   "HumanSignal": 61,
@@ -44,55 +44,55 @@
   "FAR.AI": 16,
   "Elicit": 12,
   "Center for AI Safety": 10,
-  "Welocalize": 523,
-  "Perplexity": 133,
-  "Harvey": 345,
-  "Legora": 305,
+  "Welocalize": 505,
+  "Perplexity": 134,
+  "Harvey": 343,
+  "Legora": 309,
   "Hebbia": 22,
-  "Rogo": 90,
+  "Rogo": 94,
   "Norm Ai": 20,
   "Tennr": 27,
-  "EvenUp": 49,
+  "EvenUp": 48,
   "Spellbook": 26,
-  "Ironclad": 33,
+  "Ironclad": 34,
   "Sierra": 186,
-  "Decagon": 143,
+  "Decagon": 142,
   "Cresta": 87,
   "Intercom": 106,
   "Writer": 47,
-  "Glean": 134,
+  "Glean": 133,
   "Runway": 49,
-  "ElevenLabs": 156,
+  "ElevenLabs": 154,
   "Midjourney": 17,
   "Character.AI": 13,
   "Cognition": 103,
-  "Cursor (Anysphere)": 133,
-  "Replit": 65,
-  "Notion": 128,
-  "Ramp": 167,
+  "Cursor (Anysphere)": 132,
+  "Replit": 64,
+  "Notion": 131,
+  "Ramp": 168,
   "Vercel": 93,
-  "Hex": 40,
-  "Abridge": 43,
-  "Deepgram": 88,
-  "AssemblyAI": 14,
+  "Hex": 42,
+  "Abridge": 44,
+  "Deepgram": 92,
+  "AssemblyAI": 15,
   "Hume AI": 5,
-  "Suno": 69,
-  "Synthesia": 47,
-  "Lovable": 82,
-  "Chainalysis": 50,
-  "Chainalysis Government Solutions": 7,
+  "Suno": 68,
+  "Synthesia": 44,
+  "Lovable": 81,
+  "Chainalysis": 49,
+  "Chainalysis Government Solutions": 8,
   "Palantir": 310,
   "C3 AI": 93,
   "Vannevar Labs": 31,
   "Primer AI": 5,
-  "Recorded Future": 49,
-  "Shield AI": 641,
-  "Anduril": 2536,
-  "Datadog": 433,
-  "MongoDB": 401,
-  "Databricks": 898,
-  "CoreWeave (incl. Weights & Biases)": 311,
-  "Elastic": 380,
+  "Recorded Future": 47,
+  "Shield AI": 643,
+  "Anduril": 2533,
+  "Datadog": 430,
+  "MongoDB": 399,
+  "Databricks": 900,
+  "CoreWeave (incl. Weights & Biases)": 312,
+  "Elastic": 384,
   "LangChain": 102,
   "Together AI": 78,
   "Fireworks AI": 88,
@@ -106,28 +106,28 @@
   "Pinecone": 5,
   "Weaviate": 3,
   "Cerebras": 122,
-  "SambaNova": 61,
-  "Fivetran (incl. dbt Labs)": 180,
-  "Figma": 139,
+  "SambaNova": 60,
+  "Fivetran (incl. dbt Labs)": 177,
+  "Figma": 140,
   "Toast": 317,
-  "Klaviyo": 154,
+  "Klaviyo": 160,
   "Headway": 88,
-  "Oscar Health": 248,
+  "Oscar Health": 249,
   "Duolingo": 63,
   "Substack": 16,
-  "AlphaSense": 212,
+  "AlphaSense": 213,
   "ASAPP": 12,
   "The New York Times": 137,
   "Axios": 38,
   "Semafor": 21,
-  "Vox Media": 17,
+  "Vox Media": 18,
   "Khan Academy": 6,
   "Spotify": 82,
-  "Pinterest": 156,
-  "Reddit": 146,
+  "Pinterest": 154,
+  "Reddit": 147,
   "Discord": 47,
   "Match Group": 66,
-  "Roblox": 263,
+  "Roblox": 262,
   "Twitch": 46,
   "Cinder": 9,
   "Modulate": 3,
@@ -145,9 +145,608 @@
   "BlueDot Impact": 3
  },
  "errors": {},
- "new_primary": [],
- "new_secondary": [],
- "new_near_misses": [],
+ "new_primary": [
+  {
+   "key": "greenhouse:anthropic:5448194008",
+   "company": "Anthropic",
+   "tier": 1,
+   "title": "Program Manager, Accounting Operations & Strategy",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5448194008",
+   "location": "San Francisco, CA | New York City, NY | San Francisco, CA",
+   "remote": false,
+   "department": "Finance",
+   "pay": "",
+   "posted": "2026-10-19",
+   "families": [
+    "ai_ops"
+   ],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:primeintellect:af2f419f-6596-4805-8e83-9cee5016aa1a",
+   "company": "Prime Intellect",
+   "tier": 1,
+   "title": "Applied Research - Forward-Deployed RL",
+   "url": "https://jobs.ashbyhq.com/primeintellect/af2f419f-6596-4805-8e83-9cee5016aa1a",
+   "location": "San Francisco | New York | Remote | London",
+   "remote": true,
+   "department": "Applied Research, Applied Research",
+   "pay": "",
+   "posted": "2026-10-19",
+   "families": [
+    "forward_deployed"
+   ],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:xai:5039326007",
+   "company": "xAI",
+   "tier": 1,
+   "title": "AI Tutor - Tax",
+   "url": "https://job-boards.greenhouse.io/xai/jobs/5039326007",
+   "location": "Remote International | Palo Alto, CA | Remote US",
+   "remote": true,
+   "department": "Financial",
+   "pay": "",
+   "posted": "2026-01-30",
+   "families": [
+    "human_data"
+   ],
+   "secondary": [],
+   "location_class": "remote_us",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:datadog:8247250",
+   "company": "Datadog",
+   "tier": 3,
+   "title": "GTM Strategy & Operations Senior Associate",
+   "url": "https://careers.datadoghq.com/detail/8247250/?gh_jid=8247250",
+   "location": "New York, New York, USA | New York",
+   "remote": false,
+   "department": "Sales Strategy",
+   "pay": "{'unit': 'USD', 'max_value': '172000.0', 'min_value': '129000.0'}",
+   "posted": "2026-10-19",
+   "families": [
+    "early_career"
+   ],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "senior"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:datadog:8279776",
+   "company": "Datadog",
+   "tier": 3,
+   "title": "Senior Enablement Program Associate - Technical Solutions Enablement",
+   "url": "https://careers.datadoghq.com/detail/8279776/?gh_jid=8279776",
+   "location": "New York, New York, USA | New York",
+   "remote": false,
+   "department": "GTM Enablement",
+   "pay": "{'unit': 'USD', 'max_value': '97000.0', 'min_value': '73000.0'}",
+   "posted": "2026-10-19",
+   "families": [
+    "early_career"
+   ],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "senior"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:perplexity:f3814af2-55a3-49a5-b0cb-67199a2a45fb",
+   "company": "Perplexity",
+   "tier": 3,
+   "title": "Member of Technical Staff (Software Engineer, Enterprise Agent Evals & Efficiency)",
+   "url": "https://jobs.ashbyhq.com/perplexity/f3814af2-55a3-49a5-b0cb-67199a2a45fb",
+   "location": "San Francisco | Seattle | New York City",
+   "remote": false,
+   "department": "Platform & Infrastructure, Platform & Infrastructure",
+   "pay": "$220K - $405K",
+   "posted": "2026-10-19",
+   "families": [
+    "evaluation"
+   ],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "staff"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:rogo:9cc38600-5b03-4037-87ea-45085f99cd09",
+   "company": "Rogo",
+   "tier": 3,
+   "title": "Forward Deployed, Asset Management (EMEA)",
+   "url": "https://jobs.ashbyhq.com/rogo/9cc38600-5b03-4037-87ea-45085f99cd09",
+   "location": "New York City",
+   "remote": false,
+   "department": "Strategic Opportunities, Strategic Opportunities",
+   "pay": "",
+   "posted": "2026-10-19",
+   "families": [
+    "forward_deployed"
+   ],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  }
+ ],
+ "new_secondary": [
+  {
+   "key": "greenhouse:anthropic:5456453008",
+   "company": "Anthropic",
+   "tier": 1,
+   "title": "Staff+ Software Engineer, Memory & Search",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456453008",
+   "location": "New York City, NY; New York City, NY | Seattle, WA; Remote-Friendly, United States; San Francisco, CA | New York City, NY | Seattle, WA | San Francisco, CA",
+   "remote": true,
+   "department": "Software Engineering - Infrastructure",
+   "pay": "",
+   "posted": "2026-10-19",
+   "families": [],
+   "secondary": [
+    "evaluation",
+    "trust_safety"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "staff"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:primeintellect:cbaa59ec-c133-400a-a0ae-ae95857f0690",
+   "company": "Prime Intellect",
+   "tier": 1,
+   "title": "Applied Research - Agentic RL",
+   "url": "https://jobs.ashbyhq.com/primeintellect/cbaa59ec-c133-400a-a0ae-ae95857f0690",
+   "location": "San Francisco | New York | Remote | London",
+   "remote": true,
+   "department": "Applied Research, Applied Research",
+   "pay": "",
+   "posted": "2026-10-19",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:primeintellect:9ed2340b-029e-4f58-82f5-0d55f09aad5b",
+   "company": "Prime Intellect",
+   "tier": 1,
+   "title": "Applied Research - Chip Design",
+   "url": "https://jobs.ashbyhq.com/primeintellect/9ed2340b-029e-4f58-82f5-0d55f09aad5b",
+   "location": "San Francisco | New York | Remote | London",
+   "remote": true,
+   "department": "Applied Research, Applied Research",
+   "pay": "",
+   "posted": "2026-10-19",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:primeintellect:a6448ceb-aa39-4661-a2c0-350ef365c913",
+   "company": "Prime Intellect",
+   "tier": 1,
+   "title": "Applied Research - Computer Use",
+   "url": "https://jobs.ashbyhq.com/primeintellect/a6448ceb-aa39-4661-a2c0-350ef365c913",
+   "location": "San Francisco | New York | Remote | London",
+   "remote": true,
+   "department": "Applied Research, Applied Research",
+   "pay": "",
+   "posted": "2026-10-19",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:primeintellect:8a447701-448a-4ddd-8607-bee8ac836d88",
+   "company": "Prime Intellect",
+   "tier": 1,
+   "title": "Applied Research - Continual Learning",
+   "url": "https://jobs.ashbyhq.com/primeintellect/8a447701-448a-4ddd-8607-bee8ac836d88",
+   "location": "San Francisco | New York | Remote | London",
+   "remote": true,
+   "department": "Applied Research, Applied Research",
+   "pay": "",
+   "posted": "2026-10-19",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:primeintellect:d45f07a8-a506-4e54-8640-23ad76cc9a2e",
+   "company": "Prime Intellect",
+   "tier": 1,
+   "title": "Applied Research - Ecosystem & Product",
+   "url": "https://jobs.ashbyhq.com/primeintellect/d45f07a8-a506-4e54-8640-23ad76cc9a2e",
+   "location": "San Francisco | New York | Remote | London",
+   "remote": true,
+   "department": "Applied Research, Applied Research",
+   "pay": "",
+   "posted": "2026-10-19",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:primeintellect:e6430d82-f266-475e-a273-255c5b2bd521",
+   "company": "Prime Intellect",
+   "tier": 1,
+   "title": "Applied Research - Quantitative Finance",
+   "url": "https://jobs.ashbyhq.com/primeintellect/e6430d82-f266-475e-a273-255c5b2bd521",
+   "location": "San Francisco | New York | Remote | London",
+   "remote": true,
+   "department": "Applied Research, Applied Research",
+   "pay": "",
+   "posted": "2026-10-19",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:primeintellect:93783399-a5cc-4037-853e-824cf0ad1aeb",
+   "company": "Prime Intellect",
+   "tier": 1,
+   "title": "Applied Research - Robotics",
+   "url": "https://jobs.ashbyhq.com/primeintellect/93783399-a5cc-4037-853e-824cf0ad1aeb",
+   "location": "San Francisco | New York | Remote | London",
+   "remote": true,
+   "department": "Applied Research, Applied Research",
+   "pay": "",
+   "posted": "2026-10-19",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:primeintellect:7f41cc90-9bf1-49a8-9285-3838033e627d",
+   "company": "Prime Intellect",
+   "tier": 1,
+   "title": "Applied Research - Scientific AI",
+   "url": "https://jobs.ashbyhq.com/primeintellect/7f41cc90-9bf1-49a8-9285-3838033e627d",
+   "location": "San Francisco | New York | Remote | London",
+   "remote": true,
+   "department": "Applied Research, Applied Research",
+   "pay": "",
+   "posted": "2026-10-19",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:primeintellect:1aec9bbb-74d2-4353-9be3-207f15ec6a4b",
+   "company": "Prime Intellect",
+   "tier": 1,
+   "title": "Applied Research - Sovereign AI",
+   "url": "https://jobs.ashbyhq.com/primeintellect/1aec9bbb-74d2-4353-9be3-207f15ec6a4b",
+   "location": "San Francisco | New York | Remote | London",
+   "remote": true,
+   "department": "Applied Research, Applied Research",
+   "pay": "",
+   "posted": "2026-10-19",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:primeintellect:d63b3277-651e-4a81-85d8-888f0aef14f5",
+   "company": "Prime Intellect",
+   "tier": 1,
+   "title": "Applied Research Lead - New York",
+   "url": "https://jobs.ashbyhq.com/primeintellect/d63b3277-651e-4a81-85d8-888f0aef14f5",
+   "location": "New York",
+   "remote": false,
+   "department": "Applied Research, Applied Research",
+   "pay": "",
+   "posted": "2026-10-19",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "lead"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:primeintellect:07f6f7bc-5f5b-4565-8897-9876763198dd",
+   "company": "Prime Intellect",
+   "tier": 1,
+   "title": "Research Engineer - RL Infrastructure",
+   "url": "https://jobs.ashbyhq.com/primeintellect/07f6f7bc-5f5b-4565-8897-9876763198dd",
+   "location": "San Francisco | Remote",
+   "remote": true,
+   "department": "Research, Research",
+   "pay": "",
+   "posted": "2026-10-19",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "remote_us",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:reflectionai:7e27f7f5-27da-49aa-b10f-2f5de1de1162",
+   "company": "Reflection AI",
+   "tier": 1,
+   "title": "Strategic Finance Manager",
+   "url": "https://jobs.ashbyhq.com/reflectionai/7e27f7f5-27da-49aa-b10f-2f5de1de1162",
+   "location": "New York, NY | San Francisco, CA",
+   "remote": false,
+   "department": "Finance, Finance",
+   "pay": "",
+   "posted": "2026-10-19",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:alphasense:8782538002",
+   "company": "AlphaSense",
+   "tier": 3,
+   "title": "Customer Operations Manager, Gainsight",
+   "url": "https://job-boards.greenhouse.io/alphasense/jobs/8782538002",
+   "location": "Remote - United States",
+   "remote": true,
+   "department": "Marketing",
+   "pay": "",
+   "posted": "2026-09-14",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "remote_us",
+   "seniority_flags": [
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:databricks:8900134002",
+   "company": "Databricks",
+   "tier": 3,
+   "title": "Solutions Architect - Communications, Media, Entertainment and Games",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8900134002",
+   "location": "Denver, Colorado | Remote - Colorado",
+   "remote": true,
+   "department": "Field Engineering - FE Direct Enterprise",
+   "pay": "",
+   "posted": "2026-10-19",
+   "families": [],
+   "secondary": [
+    "solutions"
+   ],
+   "location_class": "remote_us",
+   "seniority_flags": [
+    "architect"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:deepgram:dcea53a5-5650-406d-a154-fad077c4b81b",
+   "company": "Deepgram",
+   "tier": 3,
+   "title": "Research Engineer, Post-Training",
+   "url": "https://jobs.ashbyhq.com/deepgram/dcea53a5-5650-406d-a154-fad077c4b81b",
+   "location": "USA - Remote | San Francisco, CA | New York City, NY",
+   "remote": true,
+   "department": "Research, Research",
+   "pay": "$150K - $250K",
+   "posted": "2026-10-19",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:deepgram:8e80b2ec-a88d-4b70-8ddd-0f7021f1554b",
+   "company": "Deepgram",
+   "tier": 3,
+   "title": "Research Staff, Applied Voice AI",
+   "url": "https://jobs.ashbyhq.com/deepgram/8e80b2ec-a88d-4b70-8ddd-0f7021f1554b",
+   "location": "USA - Remote | San Francisco, CA | New York City, NY",
+   "remote": true,
+   "department": "Research, Research",
+   "pay": "$150K - $250K",
+   "posted": "2026-10-19",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "staff"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:legora:43f2d4a1-a1a0-4ffd-abc1-2a46268a99c7",
+   "company": "Legora",
+   "tier": 3,
+   "title": " Senior HRIS Analyst",
+   "url": "https://jobs.ashbyhq.com/legora/43f2d4a1-a1a0-4ffd-abc1-2a46268a99c7",
+   "location": "New York City",
+   "remote": false,
+   "department": "People, People",
+   "pay": "$160,650 - $189,000",
+   "posted": "2026-10-19",
+   "families": [],
+   "secondary": [
+    "trust_safety"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "senior"
+   ],
+   "excluded_by": null
+  }
+ ],
+ "new_near_misses": [
+  {
+   "key": "greenhouse:anthropic:5454535008",
+   "company": "Anthropic",
+   "tier": 1,
+   "title": "Community Engagement Manager, Data Centers (Indiana & Kentucky)",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454535008",
+   "location": "Remote-Friendly, United States | Remote-Friendly US (Travel Required)",
+   "remote": true,
+   "department": "Public Policy",
+   "pay": "",
+   "posted": "2026-10-18",
+   "families": [],
+   "secondary": [],
+   "location_class": "remote_us",
+   "seniority_flags": [
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:mistral.ai:5e6f3efd-36a5-48ab-8643-843edaeee578",
+   "company": "Mistral AI",
+   "tier": 1,
+   "title": "Evaluation Engineer, Applied AI",
+   "url": "https://jobs.ashbyhq.com/mistral.ai/5e6f3efd-36a5-48ab-8643-843edaeee578",
+   "location": "Paris",
+   "remote": false,
+   "department": "Solutions, Applied Science",
+   "pay": "",
+   "posted": "2026-10-19",
+   "families": [
+    "evaluation"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:toloka:4909630101",
+   "company": "Toloka",
+   "tier": 2,
+   "title": "Freelance Forward Deployed AI Engineer",
+   "url": "https://toloka.ai/careers/info?jid=4909630101&gh_jid=4909630101",
+   "location": "European Union | Contractors",
+   "remote": false,
+   "department": "Delivery",
+   "pay": "",
+   "posted": "2026-06-26",
+   "families": [
+    "forward_deployed"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:alphasense:8701443002",
+   "company": "AlphaSense",
+   "tier": 3,
+   "title": "Product Manager II - Financial Data",
+   "url": "https://job-boards.greenhouse.io/alphasense/jobs/8701443002",
+   "location": "Remote - Canada | Remote - United States",
+   "remote": true,
+   "department": "Financial Data",
+   "pay": "",
+   "posted": "2026-08-12",
+   "families": [],
+   "secondary": [],
+   "location_class": "remote_us",
+   "seniority_flags": [
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:intercom:8263209",
+   "company": "Intercom",
+   "tier": 3,
+   "title": "Senior Program Manager",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8263209",
+   "location": "Dublin, Ireland",
+   "remote": false,
+   "department": "Program Management",
+   "pay": "",
+   "posted": "2026-10-19",
+   "families": [
+    "ai_ops"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [
+    "senior",
+    "manager"
+   ],
+   "excluded_by": null
+  }
+ ],
  "manual_watch": [
   {
    "name": "Google DeepMind",
