@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-10-25
+# Arrowhead feed, 2026-10-26
 
-Run at 2026-10-25T13:59:58+00:00. Fetched 16150 postings from 137 boards. New this week: 0 primary, 2 secondary, 0 near misses.
+Run at 2026-10-26T16:21:27+00:00. Fetched 16117 postings from 137 boards. New this week: 9 primary, 1 secondary, 3 near misses.
 
 ## Boards that failed this run
 
@@ -8,16 +8,34 @@ Run at 2026-10-25T13:59:58+00:00. Fetched 16150 postings from 137 boards. New th
 
 ## New primary matches (family in title, in range)
 
-None.
+
+### Tier 1: Frontier lab
+
+- **xAI** (T1): [AI Tutor - Amharic](https://job-boards.greenhouse.io/xai/jobs/5270906007) | Remote International | Remote US | human_data
+- **xAI** (T1): [AI Tutor - Estonian](https://job-boards.greenhouse.io/xai/jobs/5270902007) | Remote International | Remote US | human_data
+- **xAI** (T1): [AI Tutor - Icelandic](https://job-boards.greenhouse.io/xai/jobs/5270904007) | Remote International | Remote US | human_data
+- **xAI** (T1): [AI Tutor - Latvian](https://job-boards.greenhouse.io/xai/jobs/5270903007) | Remote International | Remote US | human_data
+- **xAI** (T1): [AI Tutor - Oromo](https://job-boards.greenhouse.io/xai/jobs/5270907007) | Remote International | Remote US | human_data
+- **xAI** (T1): [AI Tutor - Uzbek](https://job-boards.greenhouse.io/xai/jobs/5270905007) | Remote International | Remote US | human_data
+- **xAI** (T1): [AI Tutor - Vietnamese](https://job-boards.greenhouse.io/xai/jobs/5090274007) | Remote International | Remote US | human_data
+
+### Tier 3: Applied AI / corridor employer
+
+- **Datadog** (T3): [Customer Success Associate - Boston](https://careers.datadoghq.com/detail/7172466/?gh_jid=7172466) | Boston, Massachusetts, USA | Boston | {'unit': 'USD', 'max_value': '72000.0', 'min_value': '54000.0'} | early_career
+
+### Tier 8: Academic / library / digital humanities
+
+- **Wikimedia Foundation** (T8): [Community Management Associate](https://job-boards.greenhouse.io/wikimedia/jobs/8008787) | Remote | early_career
 
 ## New secondary matches (family only in the description)
 
-- **Anthropic** (T1): [Enforcement Analyst, Agentic Alignment](https://job-boards.greenhouse.io/anthropic/jobs/5462893008) | Boston, MA; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC | San Francisco, CA | evaluation, trust_safety
-- **Braintrust** (T2): [Detection and Response Engineer](https://jobs.ashbyhq.com/braintrust/e32cd249-c23d-4064-8f06-949f91a73a98) | San Francisco | New York City | Seattle | evaluation, trust_safety
+- **ElevenLabs** (T3): [Model Partnerships - ElevenCreative](https://jobs.ashbyhq.com/elevenlabs/8e1735ec-c5e2-4292-adbd-764a58e7ce17) | Remote | Europe | New York | evaluation
 
 ## Near misses (logged so the rules can be tuned)
 
-None.
+- **Welocalize** (T2): [Portuguese (Portugal) Linguistic Evaluator & Functional Tester](https://jobs.lever.co/weloglobal/8d6d273e-a4f6-4a38-9c82-745ac7b2f355) | Barcelona, Spain | evaluation
+- **Notion** (T3): [Enablement & Effectiveness Program Manager, Japan and Korea](https://jobs.ashbyhq.com/notion/414aea17-4326-4e95-84e6-09f87cb79468) | Tokyo, Japan  | ai_ops | flags: manager
+- **Schmidt Sciences** (T6): [Grant Program Associate](https://jobs.lever.co/schmidt-entities/7bf3d56c-1b1c-422f-882a-da427033bed4) | Newport, RI | USD 85,000-95,000 per-year-salary | early_career
 
 ## Manual watch (no public feed; check by hand)
 

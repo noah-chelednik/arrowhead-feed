@@ -1,0 +1,740 @@
+{
+ "run_at": "2026-10-26T16:21:27+00:00",
+ "date": "2026-10-26",
+ "file_stem": "2026-10-26",
+ "companies_fetched": 137,
+ "postings_fetched": 16117,
+ "counts": {
+  "Anthropic": 683,
+  "OpenAI": 789,
+  "xAI": 304,
+  "Mistral AI": 223,
+  "Cohere": 116,
+  "Thinking Machines Lab": 52,
+  "Reflection AI": 45,
+  "Nous Research": 15,
+  "Prime Intellect": 39,
+  "Liquid AI": 20,
+  "AI2 (Allen Institute for AI)": 16,
+  "Normal Computing": 39,
+  "Reka": 9,
+  "Scale AI": 169,
+  "Surge AI": 28,
+  "Mercor": 112,
+  "Handshake AI": 81,
+  "Invisible Technologies": 23,
+  "Turing": 31,
+  "Labelbox (Alignerr)": 8,
+  "Pareto AI": 0,
+  "Prolific": 31,
+  "Toloka": 18,
+  "Snorkel AI": 45,
+  "HumanSignal": 57,
+  "Gray Swan AI": 16,
+  "Haize Labs": 6,
+  "METR": 8,
+  "Apollo Research": 14,
+  "Goodfire": 29,
+  "Patronus AI": 11,
+  "Braintrust": 30,
+  "Vals AI": 10,
+  "LMArena": 19,
+  "HiddenLayer": 18,
+  "Epoch AI": 8,
+  "FAR.AI": 16,
+  "Elicit": 12,
+  "Center for AI Safety": 10,
+  "Welocalize": 466,
+  "Perplexity": 131,
+  "Harvey": 359,
+  "Legora": 306,
+  "Hebbia": 22,
+  "Rogo": 99,
+  "Norm Ai": 20,
+  "Tennr": 28,
+  "EvenUp": 54,
+  "Spellbook": 26,
+  "Ironclad": 29,
+  "Sierra": 210,
+  "Decagon": 134,
+  "Cresta": 87,
+  "Intercom": 100,
+  "Writer": 46,
+  "Glean": 130,
+  "Runway": 47,
+  "ElevenLabs": 155,
+  "Midjourney": 17,
+  "Character.AI": 13,
+  "Cognition": 105,
+  "Cursor (Anysphere)": 126,
+  "Replit": 37,
+  "Notion": 141,
+  "Ramp": 168,
+  "Vercel": 95,
+  "Hex": 39,
+  "Abridge": 36,
+  "Deepgram": 82,
+  "AssemblyAI": 18,
+  "Hume AI": 5,
+  "Suno": 72,
+  "Synthesia": 34,
+  "Lovable": 81,
+  "Chainalysis": 44,
+  "Chainalysis Government Solutions": 7,
+  "Palantir": 307,
+  "C3 AI": 92,
+  "Vannevar Labs": 30,
+  "Recorded Future": 45,
+  "Shield AI": 668,
+  "Anduril": 2506,
+  "Datadog": 426,
+  "MongoDB": 367,
+  "Databricks": 894,
+  "CoreWeave (incl. Weights & Biases)": 316,
+  "Elastic": 400,
+  "LangChain": 104,
+  "Together AI": 86,
+  "Fireworks AI": 91,
+  "Baseten": 106,
+  "Modal": 43,
+  "Arize AI": 27,
+  "Comet": 2,
+  "Encord": 39,
+  "OpenRouter": 29,
+  "Anyscale": 21,
+  "Pinecone": 8,
+  "Weaviate": 2,
+  "Cerebras": 122,
+  "SambaNova": 62,
+  "Fivetran (incl. dbt Labs)": 172,
+  "Figma": 137,
+  "Toast": 334,
+  "Klaviyo": 160,
+  "Headway": 93,
+  "Oscar Health": 232,
+  "Duolingo": 59,
+  "Substack": 16,
+  "AlphaSense": 209,
+  "ASAPP": 11,
+  "The New York Times": 147,
+  "Axios": 36,
+  "Semafor": 21,
+  "Vox Media": 19,
+  "Khan Academy": 5,
+  "Spotify": 89,
+  "Pinterest": 161,
+  "Reddit": 161,
+  "Discord": 47,
+  "Match Group": 65,
+  "Roblox": 268,
+  "Twitch": 58,
+  "Cinder": 10,
+  "Modulate": 2,
+  "Thorn": 3,
+  "FiscalNote": 7,
+  "Quorum": 5,
+  "Brookings Institution": 6,
+  "CSIS": 11,
+  "Future of Life Institute": 11,
+  "Schmidt Sciences": 16,
+  "Coefficient Giving (formerly Open Philanthropy)": 1,
+  "SecureBio": 3,
+  "Wikimedia Foundation": 15,
+  "ITHAKA (JSTOR)": 3,
+  "BlueDot Impact": 2
+ },
+ "errors": {
+  "Primer AI": "failed after 3 attempts: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/primerai/jobs?content=true"
+ },
+ "new_primary": [
+  {
+   "key": "greenhouse:xai:5270906007",
+   "company": "xAI",
+   "tier": 1,
+   "title": "AI Tutor - Amharic",
+   "url": "https://job-boards.greenhouse.io/xai/jobs/5270906007",
+   "location": "Remote International | Remote US",
+   "remote": true,
+   "department": "Human Data",
+   "pay": "",
+   "posted": "2026-10-26",
+   "families": [
+    "human_data"
+   ],
+   "secondary": [],
+   "location_class": "remote_us",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:xai:5270902007",
+   "company": "xAI",
+   "tier": 1,
+   "title": "AI Tutor - Estonian",
+   "url": "https://job-boards.greenhouse.io/xai/jobs/5270902007",
+   "location": "Remote International | Remote US",
+   "remote": true,
+   "department": "Human Data",
+   "pay": "",
+   "posted": "2026-10-26",
+   "families": [
+    "human_data"
+   ],
+   "secondary": [],
+   "location_class": "remote_us",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:xai:5270904007",
+   "company": "xAI",
+   "tier": 1,
+   "title": "AI Tutor - Icelandic",
+   "url": "https://job-boards.greenhouse.io/xai/jobs/5270904007",
+   "location": "Remote International | Remote US",
+   "remote": true,
+   "department": "Human Data",
+   "pay": "",
+   "posted": "2026-10-26",
+   "families": [
+    "human_data"
+   ],
+   "secondary": [],
+   "location_class": "remote_us",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:xai:5270903007",
+   "company": "xAI",
+   "tier": 1,
+   "title": "AI Tutor - Latvian",
+   "url": "https://job-boards.greenhouse.io/xai/jobs/5270903007",
+   "location": "Remote International | Remote US",
+   "remote": true,
+   "department": "Human Data",
+   "pay": "",
+   "posted": "2026-10-26",
+   "families": [
+    "human_data"
+   ],
+   "secondary": [],
+   "location_class": "remote_us",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:xai:5270907007",
+   "company": "xAI",
+   "tier": 1,
+   "title": "AI Tutor - Oromo",
+   "url": "https://job-boards.greenhouse.io/xai/jobs/5270907007",
+   "location": "Remote International | Remote US",
+   "remote": true,
+   "department": "Human Data",
+   "pay": "",
+   "posted": "2026-10-26",
+   "families": [
+    "human_data"
+   ],
+   "secondary": [],
+   "location_class": "remote_us",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:xai:5270905007",
+   "company": "xAI",
+   "tier": 1,
+   "title": "AI Tutor - Uzbek",
+   "url": "https://job-boards.greenhouse.io/xai/jobs/5270905007",
+   "location": "Remote International | Remote US",
+   "remote": true,
+   "department": "Human Data",
+   "pay": "",
+   "posted": "2026-10-26",
+   "families": [
+    "human_data"
+   ],
+   "secondary": [],
+   "location_class": "remote_us",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:xai:5090274007",
+   "company": "xAI",
+   "tier": 1,
+   "title": "AI Tutor - Vietnamese",
+   "url": "https://job-boards.greenhouse.io/xai/jobs/5090274007",
+   "location": "Remote International | Remote US",
+   "remote": true,
+   "department": "Human Data",
+   "pay": "",
+   "posted": "2026-04-01",
+   "families": [
+    "human_data"
+   ],
+   "secondary": [],
+   "location_class": "remote_us",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:datadog:7172466",
+   "company": "Datadog",
+   "tier": 3,
+   "title": "Customer Success Associate - Boston",
+   "url": "https://careers.datadoghq.com/detail/7172466/?gh_jid=7172466",
+   "location": "Boston, Massachusetts, USA | Boston",
+   "remote": false,
+   "department": "Commercial Customer Success",
+   "pay": "{'unit': 'USD', 'max_value': '72000.0', 'min_value': '54000.0'}",
+   "posted": "2025-08-18",
+   "families": [
+    "early_career"
+   ],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:wikimedia:8008787",
+   "company": "Wikimedia Foundation",
+   "tier": 8,
+   "title": "Community Management Associate",
+   "url": "https://job-boards.greenhouse.io/wikimedia/jobs/8008787",
+   "location": "Remote",
+   "remote": true,
+   "department": "Communications",
+   "pay": "",
+   "posted": "2026-06-26",
+   "families": [
+    "early_career"
+   ],
+   "secondary": [],
+   "location_class": "remote_us",
+   "seniority_flags": [],
+   "excluded_by": null
+  }
+ ],
+ "new_secondary": [
+  {
+   "key": "ashby:elevenlabs:8e1735ec-c5e2-4292-adbd-764a58e7ce17",
+   "company": "ElevenLabs",
+   "tier": 3,
+   "title": "Model Partnerships - ElevenCreative",
+   "url": "https://jobs.ashbyhq.com/elevenlabs/8e1735ec-c5e2-4292-adbd-764a58e7ce17",
+   "location": "Remote | Europe | New York",
+   "remote": true,
+   "department": "Growth, Creative Growth",
+   "pay": "",
+   "posted": "2026-10-26",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  }
+ ],
+ "new_near_misses": [
+  {
+   "key": "lever:weloglobal:8d6d273e-a4f6-4a38-9c82-745ac7b2f355",
+   "company": "Welocalize",
+   "tier": 2,
+   "title": "Portuguese (Portugal) Linguistic Evaluator & Functional Tester",
+   "url": "https://jobs.lever.co/weloglobal/8d6d273e-a4f6-4a38-9c82-745ac7b2f355",
+   "location": "Barcelona, Spain",
+   "remote": false,
+   "department": "Production",
+   "pay": "",
+   "posted": "2026-10-26",
+   "families": [
+    "evaluation"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:notion:414aea17-4326-4e95-84e6-09f87cb79468",
+   "company": "Notion",
+   "tier": 3,
+   "title": "Enablement & Effectiveness Program Manager, Japan and Korea",
+   "url": "https://jobs.ashbyhq.com/notion/414aea17-4326-4e95-84e6-09f87cb79468",
+   "location": "Tokyo, Japan ",
+   "remote": true,
+   "department": "Revenue Operations & Strategy , Revenue Operations & Strategy ",
+   "pay": "",
+   "posted": "2026-10-26",
+   "families": [
+    "ai_ops"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "lever:schmidt-entities:7bf3d56c-1b1c-422f-882a-da427033bed4",
+   "company": "Schmidt Sciences",
+   "tier": 6,
+   "title": "Grant Program Associate",
+   "url": "https://jobs.lever.co/schmidt-entities/7bf3d56c-1b1c-422f-882a-da427033bed4",
+   "location": "Newport, RI",
+   "remote": false,
+   "department": "Grants",
+   "pay": "USD 85,000-95,000 per-year-salary",
+   "posted": "2026-10-19",
+   "families": [
+    "early_career"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [],
+   "excluded_by": null
+  }
+ ],
+ "manual_watch": [
+  {
+   "name": "Google DeepMind",
+   "tier": 1,
+   "careers_url": "https://www.google.com/about/careers/applications/jobs/results?company=DeepMind&location=New%20York",
+   "notes": "Google Careers only. Filter New York and Washington DC."
+  },
+  {
+   "name": "Meta Superintelligence Labs",
+   "tier": 1,
+   "careers_url": "https://www.metacareers.com/jobs?offices[0]=New%20York%2C%20NY",
+   "notes": "Filter Superintelligence, Integrity, policy."
+  },
+  {
+   "name": "Google Trust and Safety",
+   "tier": 5,
+   "careers_url": "https://www.google.com/about/careers/applications/jobs/results/?location=New%20York&q=trust%20and%20safety",
+   "notes": "Content Adversarial Red Team Analyst appears here."
+  },
+  {
+   "name": "Microsoft (NYC AI, DC policy)",
+   "tier": 3,
+   "careers_url": "https://jobs.careers.microsoft.com/global/en/search?lc=New%20York"
+  },
+  {
+   "name": "Amazon (AGI, NYC)",
+   "tier": 3,
+   "careers_url": "https://www.amazon.jobs/en/search?loc_query=New%20York"
+  },
+  {
+   "name": "Apple (NYC)",
+   "tier": 3,
+   "careers_url": "https://jobs.apple.com/en-us/search?location=new-york-city-NYC"
+  },
+  {
+   "name": "DataAnnotation",
+   "tier": 2,
+   "careers_url": "https://www.dataannotation.tech/",
+   "notes": "Contractor signup, not a job feed. Account already created."
+  },
+  {
+   "name": "GlobalLogic (Google raters)",
+   "tier": 2,
+   "careers_url": "https://www.globallogic.com/careers/",
+   "notes": "Bot-walled."
+  },
+  {
+   "name": "Innodata",
+   "tier": 2,
+   "careers_url": "https://innodatacareers.com/",
+   "notes": "Lever 'innodata' is demo content; do not use."
+  },
+  {
+   "name": "Redwood Research",
+   "tier": 2,
+   "careers_url": "https://www.redwoodresearch.org/careers"
+  },
+  {
+   "name": "Apart Research",
+   "tier": 2,
+   "careers_url": "https://www.apartresearch.com/careers",
+   "notes": "Notion pages; sprints at apartresearch.com/sprints."
+  },
+  {
+   "name": "Transluce",
+   "tier": 2,
+   "careers_url": "https://jobs.gem.com/transluce",
+   "notes": "Gem board (GraphQL); SF only. v2 fetcher candidate."
+  },
+  {
+   "name": "Micro1",
+   "tier": 2,
+   "careers_url": "https://www.micro1.ai/careers",
+   "notes": "Custom API; account exists. v2 fetcher candidate."
+  },
+  {
+   "name": "Hugging Face",
+   "tier": 3,
+   "careers_url": "https://apply.workable.com/huggingface/",
+   "notes": "Workable rate-limits bots. NYC office; remote US."
+  },
+  {
+   "name": "Galileo (Cisco acquisition pending)",
+   "tier": 4,
+   "careers_url": "https://ats.rippling.com/galileo/jobs",
+   "notes": "Board empty at check."
+  },
+  {
+   "name": "AI21 Labs",
+   "tier": 1,
+   "careers_url": "https://www.ai21.com/careers/"
+  },
+  {
+   "name": "Safe Superintelligence",
+   "tier": 1,
+   "careers_url": "https://ssi.inc/"
+  },
+  {
+   "name": "Lawfare",
+   "tier": 7,
+   "careers_url": "https://www.lawfaremedia.org/resources/job-board",
+   "notes": "Rippling board; Program Assistant AI (remote, DC) live Oct 2026. v2 fetcher candidate (Rippling API)."
+  },
+  {
+   "name": "Partnership on AI",
+   "tier": 6,
+   "careers_url": "https://ats.rippling.com/pai-job-board/jobs",
+   "notes": "Rippling; remote US."
+  },
+  {
+   "name": "Georgetown CSET",
+   "tier": 6,
+   "careers_url": "https://cset.georgetown.edu/careers/",
+   "notes": "Research Analyst roles; Workday apply."
+  },
+  {
+   "name": "CNAS",
+   "tier": 6,
+   "careers_url": "https://www.cnas.org/careers",
+   "notes": "BambooHR feed (cnas.bamboohr.com/careers/list). v2 fetcher candidate."
+  },
+  {
+   "name": "RAND",
+   "tier": 6,
+   "careers_url": "https://rand.wd5.myworkdayjobs.com/External_Career_Site",
+   "notes": "Workday."
+  },
+  {
+   "name": "MITRE",
+   "tier": 6,
+   "careers_url": "https://careers.mitre.org/us/en/search-results?keywords=artificial%20intelligence"
+  },
+  {
+   "name": "Carnegie Endowment",
+   "tier": 6,
+   "careers_url": "https://carnegieendowment.applicantpro.com/jobs/",
+   "notes": "Gaither Junior Fellows, mid-January."
+  },
+  {
+   "name": "Center for Democracy and Technology",
+   "tier": 6,
+   "careers_url": "https://cdt.org/jobs/"
+  },
+  {
+   "name": "Federation of American Scientists",
+   "tier": 6,
+   "careers_url": "https://fas.applytojob.com/apply/"
+  },
+  {
+   "name": "Institute for Progress",
+   "tier": 6,
+   "careers_url": "https://ifp.org/opportunities/",
+   "notes": "Pitch a job via hiring@ifp.org."
+  },
+  {
+   "name": "New America",
+   "tier": 6,
+   "careers_url": "https://newamerica.applytojob.com/apply/"
+  },
+  {
+   "name": "AI Now Institute",
+   "tier": 6,
+   "careers_url": "https://ainowinstitute.org/careers"
+  },
+  {
+   "name": "Data and Society",
+   "tier": 6,
+   "careers_url": "https://datasociety.net/careers-at-data-society/"
+  },
+  {
+   "name": "GovAI",
+   "tier": 6,
+   "careers_url": "https://www.governance.ai/opportunities",
+   "notes": "DC Winter Fellowship 2027."
+  },
+  {
+   "name": "IAPS",
+   "tier": 6,
+   "careers_url": "https://www.iaps.ai/careers",
+   "notes": "AI Policy Fellowship, DC/remote."
+  },
+  {
+   "name": "Tech Policy Press",
+   "tier": 7,
+   "careers_url": "https://www.techpolicy.press/about"
+  },
+  {
+   "name": "Princeton CITP",
+   "tier": 8,
+   "careers_url": "https://citp.princeton.edu/programs/emerging-scholars-program",
+   "notes": "Emerging Scholars opens mid-October."
+  },
+  {
+   "name": "NYU Center for Data Science",
+   "tier": 8,
+   "careers_url": "https://cds.nyu.edu/jobs/"
+  },
+  {
+   "name": "Columbia (central careers)",
+   "tier": 8,
+   "careers_url": "https://opportunities.columbia.edu/",
+   "notes": "Search Data Science Institute, Libraries, AI."
+  },
+  {
+   "name": "Cornell Tech",
+   "tier": 8,
+   "careers_url": "https://tech.cornell.edu/jobs/"
+  },
+  {
+   "name": "Johns Hopkins APL",
+   "tier": 6,
+   "careers_url": "https://careers.jhuapl.edu/jobs",
+   "notes": "Laurel MD; new-grads page."
+  },
+  {
+   "name": "Internet Archive",
+   "tier": 8,
+   "careers_url": "https://app.trinethire.com/companies/32967-internet-archive/jobs"
+  },
+  {
+   "name": "New York Public Library",
+   "tier": 8,
+   "careers_url": "https://www.nypl.org/careers",
+   "notes": "Digital Research, Digital Collections, Metadata."
+  },
+  {
+   "name": "Metropolitan Museum of Art",
+   "tier": 8,
+   "careers_url": "https://metmuseum.wd5.myworkdayjobs.com/MetMuseumCareers"
+  },
+  {
+   "name": "Library of Congress",
+   "tier": 8,
+   "careers_url": "https://www.loc.gov/careers/",
+   "notes": "USAJOBS; LC Labs."
+  },
+  {
+   "name": "Smithsonian",
+   "tier": 8,
+   "careers_url": "https://www.si.edu/ohr",
+   "notes": "Data Science Lab; Digitization Program Office."
+  },
+  {
+   "name": "Dumbarton Oaks",
+   "tier": 8,
+   "careers_url": "https://www.doaks.org/about/employment",
+   "notes": "Post-BA Humanities Fellows."
+  },
+  {
+   "name": "Bloomberg",
+   "tier": 3,
+   "careers_url": "https://careers.bloomberg.com/"
+  },
+  {
+   "name": "Thomson Reuters (TR Labs)",
+   "tier": 3,
+   "careers_url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site"
+  },
+  {
+   "name": "TikTok Trust and Safety",
+   "tier": 5,
+   "careers_url": "https://careers.tiktok.com/",
+   "notes": "Filter New York, Washington."
+  },
+  {
+   "name": "ActiveFence (Alice)",
+   "tier": 5,
+   "careers_url": "https://www.activefence.com/careers/",
+   "notes": "Comeet; NYC office."
+  },
+  {
+   "name": "Spring Health",
+   "tier": 3,
+   "careers_url": "https://www.springhealth.com/careers",
+   "notes": "Custom JSON at springhealth.com/sh-app/api/jobs; AI Care Operations roles. v2 fetcher candidate."
+  },
+  {
+   "name": "Kensho (S&P Global)",
+   "tier": 3,
+   "careers_url": "https://careers.spglobal.com",
+   "notes": "Custom JSON at docs.kensho.com/api/jobs; Cambridge MA and NYC. v2 fetcher candidate."
+  },
+  {
+   "name": "Etsy",
+   "tier": 3,
+   "careers_url": "https://careers.etsy.com/jobs/search"
+  },
+  {
+   "name": "Capital One (NYC AI)",
+   "tier": 3,
+   "careers_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One"
+  },
+  {
+   "name": "Booz Allen Hamilton",
+   "tier": 6,
+   "careers_url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs"
+  },
+  {
+   "name": "Grammarly (Superhuman)",
+   "tier": 3,
+   "careers_url": "https://superhuman.com/company/careers/jobs"
+  },
+  {
+   "name": "Luminance",
+   "tier": 3,
+   "careers_url": "https://www.luminance.com/careers.html",
+   "notes": "NYC roles apply by email."
+  },
+  {
+   "name": "Washington Post",
+   "tier": 7,
+   "careers_url": "https://www.washingtonpost.com/careers/"
+  },
+  {
+   "name": "Politico",
+   "tier": 7,
+   "careers_url": "https://www.politico.com/careers"
+  },
+  {
+   "name": "MIT Technology Review",
+   "tier": 7,
+   "careers_url": "https://www.technologyreview.com/careers"
+  },
+  {
+   "name": "80,000 Hours job board (aggregator)",
+   "tier": 9,
+   "careers_url": "https://jobs.80000hours.org/",
+   "notes": "Covers much of tier 6 and 2 in one place."
+  },
+  {
+   "name": "USAJOBS",
+   "tier": 6,
+   "careers_url": "https://www.usajobs.gov/",
+   "notes": "Has a public API; version 2 fetcher candidate."
+  }
+ ]
+}
