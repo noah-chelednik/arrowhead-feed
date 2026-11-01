@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-10-31
+# Arrowhead feed, 2026-11-01
 
-Run at 2026-10-31T15:32:12+00:00. Fetched 16175 postings from 137 boards. New this week: 2 primary, 14 secondary, 11 near misses.
+Run at 2026-11-01T16:30:07+00:00. Fetched 16173 postings from 137 boards. New this week: 0 primary, 0 secondary, 0 near misses.
 
 ## Boards that failed this run
 
@@ -8,45 +8,15 @@ Run at 2026-10-31T15:32:12+00:00. Fetched 16175 postings from 137 boards. New th
 
 ## New primary matches (family in title, in range)
 
-
-### Tier 3: Applied AI / corridor employer
-
-- **Harvey** (T3): [Research Engineer / Scientist, Data & Evals](https://jobs.ashbyhq.com/harvey/6c87b165-99ad-484e-b34b-1cf2ab0c92d5) | Remote | $230K - $340K | evaluation
-
-### Tier 5: Trust and safety / platform
-
-- **Reddit** (T5): [Staff Program Manager, Human & LLM Data Annotation Operations](https://job-boards.greenhouse.io/reddit/jobs/8319764) | Remote - United States | Salary | human_data, ai_ops | flags: staff, manager
+None.
 
 ## New secondary matches (family only in the description)
 
-- **Anthropic** (T1): [Data Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5464234008) | San Francisco, CA | New York City, NY; Seattle, WA | San Francisco, CA | evaluation, human_data
-- **Anthropic** (T1): [Staff+ Software Engineer, Backend](https://job-boards.greenhouse.io/anthropic/jobs/5174755008) | San Francisco, CA | New York City, NY | San Francisco, CA | evaluation, trust_safety | flags: staff
-- **OpenAI** (T1): [Product Growth](https://jobs.ashbyhq.com/openai/65dd3a22-32f8-4559-875a-bbb923664c87) | San Francisco | New York City | $239K - $325K | evaluation
-- **HumanSignal** (T2): [Freelance Graphic Designer - AI Training](https://job-boards.greenhouse.io/humansignal/jobs/6240051004) | Azerbaijan (Remote) | Remote | evaluation, human_data
-- **Chainalysis** (T3): [Growth Go-to-Market Engineer](https://jobs.ashbyhq.com/chainalysis-careers/5f4fdc58-82be-4e28-95ec-b3b04211cf01) | Remote - USA | $90K - $155K | evaluation
-- **Cresta** (T3): [Event & Field Marketing Manager – East / Central](https://job-boards.greenhouse.io/cresta/jobs/5468903008) | United States (Remote) | US (Remote) | evaluation | flags: manager
-- **Elastic** (T3): [Senior Solutions Architect - Federal Civilian](https://jobs.elastic.co/jobs?gh_jid=8337797&gh_jid=8337797) | Washington, DC, United States | United States | solutions | flags: senior, architect
-- **Elastic** (T3): [Senior Solutions Architect - Federal Civilian](https://jobs.elastic.co/jobs?gh_jid=8337721&gh_jid=8337721) | Arlington, VA | United States | solutions | flags: senior, architect
-- **Harvey** (T3): [Research Engineer / Scientist, Reinforcement Learning](https://jobs.ashbyhq.com/harvey/30df72cf-ee68-4194-864e-47745ca8b6e0) | Remote | $230K - $340K | evaluation
-- **Harvey** (T3): [Research Engineer, Infrastructure](https://jobs.ashbyhq.com/harvey/9b63e15d-2d43-4c4a-94be-75908e942ea7) | Remote | $230K - $340K | evaluation, human_data
-- **Intercom** (T3): [Senior Manager, Solutions Engineering](https://job-boards.greenhouse.io/intercom/jobs/8155204) | NYC, Remote; San Francisco, California | San Francisco, CA | solutions | flags: senior, manager
-- **Perplexity** (T3): [Sales Enablement Operations Manager](https://jobs.ashbyhq.com/perplexity/27dd2e43-e2b0-48e8-a339-b2842b4c3298) | San Francisco | Remote (United States) | Austin | New York City | $165K - $210K | evaluation | flags: manager
-- **Suno** (T3): [Senior / Staff Software Engineer, Data Infrastructure](https://jobs.ashbyhq.com/suno/9401ddbc-f1df-429c-ab35-9d3485e02785) | Boston | NYC | $228,960 - $363,510 | evaluation, human_data | flags: senior, staff
-- **Pinterest** (T5): [Business Development, AI Product Partnerships](https://www.pinterestcareers.com/jobs/?gh_jid=8319154) | San Francisco, CA, US; Remote, US | San Francisco | evaluation
+None.
 
 ## Near misses (logged so the rules can be tuned)
 
-- **Anthropic** (T1): [Data Center Electrical Engineer – Design](https://job-boards.greenhouse.io/anthropic/jobs/5468392008) | Remote-Friendly, United States | Remote-Friendly US (Travel Required) | 
-- **Anthropic** (T1): [Data Center Power Generation and Microgrids Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5468374008) | Remote-Friendly, United States | Remote-Friendly US (Travel Required) | 
-- **Anthropic** (T1): [Data Center Substation, Protection & Automation Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5468380008) | Remote-Friendly, United States | Remote-Friendly US (Travel Required) | 
-- **Anthropic** (T1): [Engineering Manager, Integrity and Attestation](https://job-boards.greenhouse.io/anthropic/jobs/5394403008) | San Francisco, CA | Seattle, WA | San Francisco, CA | trust_safety | flags: manager
-- **OpenAI** (T1): [Manufacturing Quality Engineer, Data Center Equipment](https://jobs.ashbyhq.com/openai/2df14230-1cb5-4727-a34e-f480303e4212) | US - Remote | $165K - $290K | 
-- **OpenAI** (T1): [Research Program Manager, Safety Systems](https://jobs.ashbyhq.com/openai/d769a04e-c300-454a-8c68-1c93d04a6bb6) | San Francisco | $239K - $328K | ai_ops | flags: manager
-- **Apollo Research** (T2): [Lead Research Scientist/Engineer (Embedded Evaluations)](https://jobs.lever.co/apolloresearch/7800a936-b216-4fcc-92f2-b6e496302b26) | London & San Francisco | evaluation | flags: lead
-- **Harvey** (T3): [Research Engineer / Scientist, Data & Evals](https://jobs.ashbyhq.com/harvey/6708bb0c-e466-44e4-a992-486ad3300fd6) | London | evaluation
-- **Legora** (T3): [AI Enablement Lead](https://jobs.ashbyhq.com/legora/8366a3af-2094-45d2-b3fe-fdcdf5dfb8a5) | New York City | $134.3K - $203K |  | flags: lead
-- **Ramp** (T3): [Customer Activation Manager | AI Spend](https://jobs.ashbyhq.com/ramp/a0a26a90-7c9a-4a45-a042-ae646911930a) | New York, NY (HQ) | $121K - $184K |  | flags: manager
-- **Runway** (T3): [Support Specialist, US Tier 1](https://jobs.ashbyhq.com/runway-ml/15b2fbc9-a6a4-4c87-84bb-527f6616cf7d) | Remote | $65K - $80K | 
+None.
 
 ## Manual watch (no public feed; check by hand)
 
