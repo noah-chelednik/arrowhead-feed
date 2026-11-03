@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-11-02
+# Arrowhead feed, 2026-11-03
 
-Run at 2026-11-02T19:52:30+00:00. Fetched 16152 postings from 137 boards. New this week: 2 primary, 4 secondary, 12 near misses.
+Run at 2026-11-03T17:24:55+00:00. Fetched 16143 postings from 137 boards. New this week: 4 primary, 12 secondary, 12 near misses.
 
 ## Boards that failed this run
 
@@ -9,35 +9,45 @@ Run at 2026-11-02T19:52:30+00:00. Fetched 16152 postings from 137 boards. New th
 ## New primary matches (family in title, in range)
 
 
-### Tier 1: Frontier lab
+### Tier 2: Lab vendor / eval / safety
 
-- **Anthropic** (T1): [Data Center Asset Management, Commercial Associate ](https://job-boards.greenhouse.io/anthropic/jobs/5468352008) | San Francisco, CA | New York City, NY | Remote-Friendly US (Travel Required) | early_career
+- **Snorkel AI** (T2): [Research Lead, Open Benchmarks Grants](https://job-boards.greenhouse.io/snorkelai/jobs/6240913004) | New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote) | New York City | Remote | San Francisco | evaluation | flags: lead
 
 ### Tier 3: Applied AI / corridor employer
 
-- **Hebbia** (T3): [AI Strategist, Credit (Legal)](https://jobs.ashbyhq.com/hebbia-ai/c7685e5e-ab89-4073-b99d-48da3b1d0e77) | NYC | forward_deployed
+- **Duolingo** (T3): [QA Specialist I, New Graduate](https://careers.duolingo.com/jobs/8927565002?gh_jid=8927565002) | New York, NY; Pittsburgh, PA | New York, NY | Pittsburgh, PA | early_career
+- **LangChain** (T3): [Senior Backend Software Engineer, AI Observability & Evals Platform (NYC)](https://jobs.ashbyhq.com/langchain/0c98c423-15aa-4fe7-b1a2-106404b6d0f5) | New York, NY | evaluation | flags: senior
+- **Ramp** (T3): [Research Engineer, Benchmarks & Evaluation](https://jobs.ashbyhq.com/ramp/d8925f84-562f-470c-a5bd-4f6c20009361) | New York, NY (HQ) | San Francisco, CA | $204.4K - $352K | evaluation
 
 ## New secondary matches (family only in the description)
 
-- **OpenAI** (T1): [Controls Engineer: Power Generation](https://jobs.ashbyhq.com/openai/5d40f698-176e-455f-a4fd-de2d8cfec044) | US - Remote | $177K - $285K | evaluation, human_data
-- **Datadog** (T3): [Enterprise Sales Engineer - Rockies](https://careers.datadoghq.com/detail/7857714/?gh_jid=7857714) | Colorado, USA, Remote | Remote - Colorado | {'unit': 'USD', 'max_value': '157000.0', 'min_value': '118000.0'} | evaluation
-- **Norm Ai** (T3): [AI Security Engineer, Defensive Automation](https://jobs.ashbyhq.com/norm-ai/f8363384-d2c6-41c9-870b-56f04387e930) | Washington D.C. | New York City | evaluation, trust_safety
-- **ITHAKA (JSTOR)** (T8): [Senior Financial Analyst](https://www.ithaka.org/job/4744665005?gh_jid=4744665005) | Remote within the Continental United States | Remote | evaluation, trust_safety | flags: senior
+- **Normal Computing** (T1): [Simulator & Debug Tools Lead](https://jobs.ashbyhq.com/normalcomputing/433256ca-a4d9-4339-9613-fb205442bebc) | Mountain View | New York | evaluation | flags: lead
+- **OpenAI** (T1): [Creative, Experiments](https://jobs.ashbyhq.com/openai/bc019c9d-6305-4700-9175-8035636177b3) | US - Remote | $200K - $222K | evaluation
+- **Prime Intellect** (T1): [Product Lead](https://jobs.ashbyhq.com/primeintellect/4132d698-c931-4b9c-a11c-6edcc9be6a19) | San Francisco | Remote | $200K - $300K | evaluation | flags: lead
+- **Surge AI** (T2): [Revenue Operations Manager](https://jobs.ashbyhq.com/surge-ai/ad545c1e-6d4b-4bfc-a3af-49809485f28e) | United States - Remote | evaluation | flags: manager
+- **Welocalize** (T2): [English (US) Podcast Localization Specialist](https://jobs.lever.co/weloglobal/894a86a1-28f2-46a1-9787-721f96f4b9bf) | Remote, Worldwide | USD 27-32 per-hour-wage | evaluation, human_data
+- **Baseten** (T3): [Product Finance](https://jobs.ashbyhq.com/baseten/58e7b9c2-04a6-474e-8061-ebf47d32b94d) | San Francisco | New York | $205K - $248K | evaluation
+- **Datadog** (T3): [AI Research Engineer - Datadog AI Research (DAIR)](https://careers.datadoghq.com/detail/7194969/?gh_jid=7194969) | Paris, France | Paris | Remote - Switzerland | evaluation, human_data
+- **LangChain** (T3): [AWS Alliances Lead](https://jobs.ashbyhq.com/langchain/8928b6e9-aa61-4bbe-9d63-bf9acaba18b1) | New York, NY | evaluation | flags: lead
+- **MongoDB** (T3): [Staff Engineer, Query Execution](https://www.mongodb.com/careers/job/?gh_jid=7915330) | Austin; Dallas; New York City; Seattle | Palo Alto | evaluation | flags: staff
+- **Ramp** (T3): [Solutions Consultant, Commercial](https://jobs.ashbyhq.com/ramp/220e674a-fc70-439f-bacf-687553ca59c9) | Remote (US) | Remote (Canada) | San Francisco, CA | New York, NY (HQ) | Toronto, ON | Miami, FL | $119K - $189K | evaluation
+- **Suno** (T3): [Senior / Staff Full-Stack Engineer, AI Visuals](https://jobs.ashbyhq.com/suno/2b0cd5e3-0e97-4c85-a959-56a421300ea4) | NYC | $228K - $363K | evaluation | flags: senior, staff
+- **The New York Times** (T7): [Senior Analytics Engineer, People Data and Insights](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4747574005) | New York, NY | human_data | flags: senior
 
 ## Near misses (logged so the rules can be tuned)
 
-- **Anthropic** (T1): [AI Outcomes Manager, Strategic Tech (Spanish-speaking)](https://job-boards.greenhouse.io/anthropic/jobs/5465639008) | San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC | New York City, NY |  | flags: manager
-- **Anthropic** (T1): [Research Engineer / Scientist, Pre-training](https://job-boards.greenhouse.io/anthropic/jobs/5468947008) | Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY | San Francisco, CA | 
-- **Cohere** (T1): [Technical Program Manager, AI Delivery (Dammam)](https://jobs.ashbyhq.com/cohere/ab45a550-14a2-4a74-abfb-83688d4508c1) | Saudi Arabia, Eastern Province | SAR 365K - SAR 525K | ai_ops | flags: manager
-- **xAI** (T1): [Sr. Model Engineer, Model Training](https://job-boards.greenhouse.io/xai/jobs/5281818007) |  Palo Alto, CA; Austin, TX; New York, NY; Seattle, WA | Austin, TX | New York, NY | Palo Alto, CA | Seattle, WA |  | flags: sr , sr.
-- **Databricks** (T3): [Software Engineer - New Grad (2027 Start) - Aarhus](https://databricks.com/company/careers/open-positions/job?gh_jid=8133691002) | Aarhus, Denmark | early_career
-- **Databricks** (T3): [Software Engineer - New Grad (2027 Start) - Amsterdam](https://databricks.com/company/careers/open-positions/job?gh_jid=6866549002) | Amsterdam, Netherlands | early_career
-- **Databricks** (T3): [Software Engineer - New Grad (2027 Start) - Belgrade](https://databricks.com/company/careers/open-positions/job?gh_jid=7640776002) | Belgrade, Serbia | early_career
-- **Databricks** (T3): [Software Engineer - New Grad (2027 Start) - Berlin](https://databricks.com/company/careers/open-positions/job?gh_jid=6886281002) | Berlin, Germany | early_career
-- **Databricks** (T3): [Software Engineer - New Grad (2027 Start) - London](https://databricks.com/company/careers/open-positions/job?gh_jid=8847747002) | London, United Kingdom | early_career
-- **Rogo** (T3): [Forward Deployed Investor, EMEA](https://jobs.ashbyhq.com/rogo/0080ced3-1d06-46fe-bacf-c7de66f1ba89) | London | forward_deployed
-- **Pinterest** (T5): [Sr. Technical Program Manager](https://www.pinterestcareers.com/jobs/?gh_jid=8016646) | Singapore, SG | Singapore | ai_ops | flags: sr , sr., manager
-- **The New York Times** (T7): [Senior Video Journalist, Daily News](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4744490005) | New York, NY |  | flags: senior
+- **Anthropic** (T1): [Data Center Strategic Sourcing Lead - Construction](https://job-boards.greenhouse.io/anthropic/jobs/5468875008) | San Francisco, CA | New York City, NY | Remote-Friendly US (Travel Required) |  | flags: lead
+- **OpenAI** (T1): [Designer, Research and Experiments](https://jobs.ashbyhq.com/openai/ed37f572-0310-43fb-99b8-0600d9123638) | US - Remote | $176K - $195K | 
+- **Turing** (T2): [Strategy and Operations Associate (Platform - Nishad)](https://job-boards.greenhouse.io/turing/jobs/6241966004) | India - Remote | ai_ops, early_career
+- **CoreWeave (incl. Weights & Biases)** (T3): [Software and AI Engineer](https://coreweave.com/careers/job?4719916006&board=coreweave&gh_jid=4719916006) | Livingston, NJ / New York, NY / Sunnyvale, CA / San Francisco, CA / Bellevue, WA | Bellevue, WA | Livingston, NJ | Manhattan, NY | San Francisco, CA | Sunnyvale, CA | 
+- **Datadog** (T3): [Video Script Writer](https://careers.datadoghq.com/detail/8346246/?gh_jid=8346246) | New York, New York, USA | New York | {'unit': 'USD', 'max_value': '132000.0', 'min_value': '105600.0'} | 
+- **Headway** (T3): [Staff Data Scientist, SEO & AEO](https://jobs.ashbyhq.com/headway/6c392811-80da-44cb-a54e-630914cdb6da) | New York, NY | San Francisco, CA | Seattle, WA | Remote | $212K - $265K |  | flags: staff
+- **Legora** (T3): [Staff Content Designer](https://jobs.ashbyhq.com/legora/44927da8-4060-44a6-bfc1-670b0d1fe90b) | Stockholm HQ | London | writing | flags: staff
+- **MongoDB** (T3): [Program Manager](https://www.mongodb.com/careers/job/?gh_jid=8337727) | Dublin, Ireland | Dublin | ai_ops | flags: manager
+- **Palantir** (T3): [Software Engineer - Applied AI, Defense Applications](https://jobs.lever.co/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a) | New York, NY | 
+- **Palantir** (T3): [Software Engineer - Applied AI, Defense Applications](https://jobs.lever.co/palantir/ca222ecd-b659-4e3e-aee5-d85655c7bbc8) | Washington, D.C. | 
+- **SambaNova** (T3): [Machine Learning Engineer - New Grad](https://sambanova.ai/sambanova-available-positions/?gh_jid=6240725004) | Austin, Texas, United States; San Jose, California, United States | Austin, TX | San Jose, CA | early_career
+- **The New York Times** (T7): [Graphics Multimedia Editor, Immersive Researcher](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4750339005) | New York, NY | 
 
 ## Manual watch (no public feed; check by hand)
 
