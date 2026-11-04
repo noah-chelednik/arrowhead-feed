@@ -1,0 +1,1710 @@
+{
+ "run_at": "2026-11-04T17:38:17+00:00",
+ "date": "2026-11-04",
+ "file_stem": "2026-11-04",
+ "companies_fetched": 137,
+ "postings_fetched": 16169,
+ "counts": {
+  "Anthropic": 682,
+  "OpenAI": 818,
+  "xAI": 302,
+  "Mistral AI": 235,
+  "Cohere": 117,
+  "Thinking Machines Lab": 54,
+  "Reflection AI": 44,
+  "Nous Research": 15,
+  "Prime Intellect": 37,
+  "Liquid AI": 20,
+  "AI2 (Allen Institute for AI)": 15,
+  "Normal Computing": 37,
+  "Reka": 9,
+  "Scale AI": 166,
+  "Surge AI": 34,
+  "Mercor": 105,
+  "Handshake AI": 79,
+  "Invisible Technologies": 23,
+  "Turing": 42,
+  "Labelbox (Alignerr)": 10,
+  "Pareto AI": 0,
+  "Prolific": 28,
+  "Toloka": 17,
+  "Snorkel AI": 43,
+  "HumanSignal": 50,
+  "Gray Swan AI": 18,
+  "Haize Labs": 6,
+  "METR": 6,
+  "Apollo Research": 12,
+  "Goodfire": 29,
+  "Patronus AI": 14,
+  "Braintrust": 30,
+  "Vals AI": 7,
+  "LMArena": 19,
+  "HiddenLayer": 20,
+  "Epoch AI": 8,
+  "FAR.AI": 18,
+  "Elicit": 12,
+  "Center for AI Safety": 9,
+  "Welocalize": 440,
+  "Perplexity": 137,
+  "Harvey": 372,
+  "Legora": 311,
+  "Hebbia": 23,
+  "Rogo": 102,
+  "Norm Ai": 25,
+  "Tennr": 25,
+  "EvenUp": 53,
+  "Spellbook": 25,
+  "Ironclad": 22,
+  "Sierra": 216,
+  "Decagon": 132,
+  "Cresta": 89,
+  "Intercom": 110,
+  "Writer": 47,
+  "Glean": 129,
+  "Runway": 48,
+  "ElevenLabs": 144,
+  "Midjourney": 16,
+  "Character.AI": 13,
+  "Cognition": 107,
+  "Cursor (Anysphere)": 119,
+  "Replit": 33,
+  "Notion": 146,
+  "Ramp": 166,
+  "Vercel": 88,
+  "Hex": 40,
+  "Abridge": 37,
+  "Deepgram": 71,
+  "AssemblyAI": 18,
+  "Hume AI": 5,
+  "Suno": 71,
+  "Synthesia": 30,
+  "Lovable": 79,
+  "Chainalysis": 43,
+  "Chainalysis Government Solutions": 8,
+  "Palantir": 309,
+  "C3 AI": 89,
+  "Vannevar Labs": 30,
+  "Recorded Future": 48,
+  "Shield AI": 663,
+  "Anduril": 2566,
+  "Datadog": 395,
+  "MongoDB": 361,
+  "Databricks": 926,
+  "CoreWeave (incl. Weights & Biases)": 305,
+  "Elastic": 426,
+  "LangChain": 105,
+  "Together AI": 86,
+  "Fireworks AI": 91,
+  "Baseten": 105,
+  "Modal": 42,
+  "Arize AI": 28,
+  "Comet": 1,
+  "Encord": 37,
+  "OpenRouter": 30,
+  "Anyscale": 22,
+  "Pinecone": 6,
+  "Weaviate": 2,
+  "Cerebras": 116,
+  "SambaNova": 72,
+  "Fivetran (incl. dbt Labs)": 157,
+  "Figma": 146,
+  "Toast": 344,
+  "Klaviyo": 154,
+  "Headway": 93,
+  "Oscar Health": 217,
+  "Duolingo": 55,
+  "Substack": 18,
+  "AlphaSense": 202,
+  "ASAPP": 12,
+  "The New York Times": 164,
+  "Axios": 34,
+  "Semafor": 19,
+  "Vox Media": 20,
+  "Khan Academy": 4,
+  "Spotify": 85,
+  "Pinterest": 170,
+  "Reddit": 162,
+  "Discord": 31,
+  "Match Group": 60,
+  "Roblox": 270,
+  "Twitch": 57,
+  "Cinder": 10,
+  "Modulate": 2,
+  "Thorn": 3,
+  "FiscalNote": 1,
+  "Quorum": 7,
+  "Brookings Institution": 6,
+  "CSIS": 22,
+  "Future of Life Institute": 11,
+  "Schmidt Sciences": 18,
+  "Coefficient Giving (formerly Open Philanthropy)": 1,
+  "SecureBio": 2,
+  "Wikimedia Foundation": 14,
+  "ITHAKA (JSTOR)": 6,
+  "BlueDot Impact": 1
+ },
+ "errors": {
+  "Primer AI": "failed after 3 attempts: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/primerai/jobs?content=true"
+ },
+ "new_primary": [
+  {
+   "key": "greenhouse:anthropic:5066997008",
+   "company": "Anthropic",
+   "tier": 1,
+   "title": "Technical CBRN-E  Threat Investigator ",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5066997008",
+   "location": "San Francisco, CA | New York City, NY | Washington, DC | Remote-Friendly US (Travel Required) | Washington, D.C.",
+   "remote": true,
+   "department": "Safeguards (Trust & Safety)",
+   "pay": "",
+   "posted": "2026-01-14",
+   "families": [
+    "trust_safety"
+   ],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:scaleai:4749989005",
+   "company": "Scale AI",
+   "tier": 2,
+   "title": "Growth Program Manager ",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4749989005",
+   "location": "San Francisco, CA; New York, NY | San Francisco, CA",
+   "remote": false,
+   "department": "Gen AI Operations",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [
+    "ai_ops"
+   ],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:harvey:1e198178-a4db-4587-a024-f8171ce0e8fd",
+   "company": "Harvey",
+   "tier": 3,
+   "title": "Staff Content Designer",
+   "url": "https://jobs.ashbyhq.com/harvey/1e198178-a4db-4587-a024-f8171ce0e8fd",
+   "location": "New York",
+   "remote": true,
+   "department": "Design, Design",
+   "pay": "$195.5K - $264.5K",
+   "posted": "2026-11-03",
+   "families": [
+    "writing"
+   ],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "staff"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "lever:shieldai:5dcaa8e8-df94-4655-9d75-462d497b6b6e",
+   "company": "Shield AI",
+   "tier": 3,
+   "title": "Electrical Engineer I, X-BAT (New Grad)",
+   "url": "https://jobs.lever.co/shieldai/5dcaa8e8-df94-4655-9d75-462d497b6b6e",
+   "location": "Seattle, Washington",
+   "remote": false,
+   "department": "X-BAT Engineering - Avionics",
+   "pay": "USD 103,000-155,000 per-year-salary",
+   "posted": "2026-09-25",
+   "families": [
+    "early_career"
+   ],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "lever:shieldai:71a4617f-c917-4536-bbf1-8d11d04d8cba",
+   "company": "Shield AI",
+   "tier": 3,
+   "title": "Engineer I, Simulation Framework - New Grad - 6203",
+   "url": "https://jobs.lever.co/shieldai/71a4617f-c917-4536-bbf1-8d11d04d8cba",
+   "location": "Washington, D.C. | San Diego, California",
+   "remote": false,
+   "department": "Integration & Test",
+   "pay": "USD 79,000-110,000 per-year-salary",
+   "posted": "2026-10-07",
+   "families": [
+    "early_career"
+   ],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "lever:shieldai:39a7aa1b-9988-4ac7-ade9-12dd16cbae62",
+   "company": "Shield AI",
+   "tier": 3,
+   "title": "Engineer II, Simulation Framework - New Grad - 6204",
+   "url": "https://jobs.lever.co/shieldai/39a7aa1b-9988-4ac7-ade9-12dd16cbae62",
+   "location": "San Diego, California | Washington, D.C.",
+   "remote": false,
+   "department": "Integration & Test",
+   "pay": "USD 100,000-150,000 per-year-salary",
+   "posted": "2026-10-07",
+   "families": [
+    "early_career"
+   ],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:axios:8318514",
+   "company": "Axios",
+   "tier": 7,
+   "title": "AI Fellow",
+   "url": "https://job-boards.greenhouse.io/axios/jobs/8318514",
+   "location": "Washington, D.C. | Remote",
+   "remote": true,
+   "department": "General & Admin",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [
+    "early_career"
+   ],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  }
+ ],
+ "new_secondary": [
+  {
+   "key": "greenhouse:anthropic:5471539008",
+   "company": "Anthropic",
+   "tier": 1,
+   "title": "Accounting Analytics & BI Engineer",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471539008",
+   "location": "San Francisco, CA | New York City, NY | San Francisco, CA",
+   "remote": false,
+   "department": "Finance",
+   "pay": "",
+   "posted": "2026-11-04",
+   "families": [],
+   "secondary": [
+    "human_data"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:anthropic:5471361008",
+   "company": "Anthropic",
+   "tier": 1,
+   "title": "Applied AI Architect, Beneficial Deployments (Global & Public Health)",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471361008",
+   "location": "San Francisco, CA | New York City, NY | San Francisco, CA",
+   "remote": false,
+   "department": "Applied AI",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "architect"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:anthropic:5464485008",
+   "company": "Anthropic",
+   "tier": 1,
+   "title": "Partner Specializations Lead",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5464485008",
+   "location": "San Francisco, CA | New York City, NY | San Francisco, CA",
+   "remote": false,
+   "department": "Sales",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "lead"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:anthropic:5472201008",
+   "company": "Anthropic",
+   "tier": 1,
+   "title": "Staff+ Software Engineer, Platform Intelligence",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472201008",
+   "location": "San Francisco, CA | New York City, NY | San Francisco, CA",
+   "remote": false,
+   "department": "Engineering & Design - Product",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [
+    "evaluation",
+    "trust_safety"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "staff"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:openai:1790fe9e-2ac3-45df-894e-f731d243395f",
+   "company": "OpenAI",
+   "tier": 1,
+   "title": "AI Deployment Manager - Builder",
+   "url": "https://jobs.ashbyhq.com/openai/1790fe9e-2ac3-45df-894e-f731d243395f",
+   "location": "New York City | San Francisco",
+   "remote": true,
+   "department": "Go To Market, Technical Success",
+   "pay": "$240K",
+   "posted": "2026-11-04",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:reflectionai:dea72756-5e23-4a04-813f-5af718605edb",
+   "company": "Reflection AI",
+   "tier": 1,
+   "title": "Member of Deployment Staff - Public Sector",
+   "url": "https://jobs.ashbyhq.com/reflectionai/dea72756-5e23-4a04-813f-5af718605edb",
+   "location": "New York, NY | San Francisco, CA",
+   "remote": false,
+   "department": "Commercial, Applied AI",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "staff"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:far.ai:7cbe4218-c470-48be-9444-f0733fb6ce77",
+   "company": "FAR.AI",
+   "tier": 2,
+   "title": "Senior Media Manager",
+   "url": "https://jobs.ashbyhq.com/far.ai/7cbe4218-c470-48be-9444-f0733fb6ce77",
+   "location": "Remote (US) | Remote (International)",
+   "remote": true,
+   "department": "FAR.AI, Communications",
+   "pay": "$170K - $190K",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "remote_us",
+   "seniority_flags": [
+    "senior",
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:far.ai:a9146902-8d64-4324-9eeb-ce648944bcf4",
+   "company": "FAR.AI",
+   "tier": 2,
+   "title": "Senior Research Scientist/Engineer, Deception",
+   "url": "https://jobs.ashbyhq.com/far.ai/a9146902-8d64-4324-9eeb-ce648944bcf4",
+   "location": "Berkeley Office | Remote (US) | Remote (International)",
+   "remote": true,
+   "department": "FAR.AI, FAR.Research",
+   "pay": "$225K - $350K",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "remote_us",
+   "seniority_flags": [
+    "senior"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:hiddenlayer:4676069007",
+   "company": "HiddenLayer",
+   "tier": 2,
+   "title": "Software Engineer (Portugal) ",
+   "url": "https://job-boards.greenhouse.io/hiddenlayer/jobs/4676069007",
+   "location": "Lisbon, Portgual | Remote",
+   "remote": true,
+   "department": "Engineering",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "remote_us",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:hiddenlayer:5284698007",
+   "company": "HiddenLayer",
+   "tier": 2,
+   "title": "Technical Engineering Lead (Portugal) ",
+   "url": "https://job-boards.greenhouse.io/hiddenlayer/jobs/5284698007",
+   "location": "Lisbon, Portgual | Remote",
+   "remote": true,
+   "department": "Engineering",
+   "pay": "",
+   "posted": "2026-11-04",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "remote_us",
+   "seniority_flags": [
+    "lead"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:hiddenlayer:5283384007",
+   "company": "HiddenLayer",
+   "tier": 2,
+   "title": "Technical Product Manager for AI Security Products (Portugal)",
+   "url": "https://job-boards.greenhouse.io/hiddenlayer/jobs/5283384007",
+   "location": "Lisbon, Portugal | Remote",
+   "remote": true,
+   "department": "Product Management",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "remote_us",
+   "seniority_flags": [
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:patronusaiinc:4478719009",
+   "company": "Patronus AI",
+   "tier": 2,
+   "title": "Expert: Interactive Coding, Payments Processing (Contract, Remote)",
+   "url": "https://job-boards.greenhouse.io/patronusaiinc/jobs/4478719009",
+   "location": "Remote - US",
+   "remote": true,
+   "department": "Domain Expert",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [
+    "evaluation",
+    "human_data"
+   ],
+   "location_class": "remote_us",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:patronusaiinc:4478718009",
+   "company": "Patronus AI",
+   "tier": 2,
+   "title": "Expert: Interactive Coding, Site Reliability Engineering (Contract, Remote)",
+   "url": "https://job-boards.greenhouse.io/patronusaiinc/jobs/4478718009",
+   "location": "Remote - US",
+   "remote": true,
+   "department": "Domain Expert",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [
+    "evaluation",
+    "human_data"
+   ],
+   "location_class": "remote_us",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:elastic:8302518",
+   "company": "Elastic",
+   "tier": 3,
+   "title": "Partner Solutions Architect - Public Sector",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8302518&gh_jid=8302518",
+   "location": "Washington, DC, United States | United States",
+   "remote": false,
+   "department": "SA - USPS - Management and Support",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [
+    "solutions"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "architect"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:legora:827d74cd-95a8-49d4-a5d3-27440d024d3b",
+   "company": "Legora",
+   "tier": 3,
+   "title": "People Integrations and AI Architect",
+   "url": "https://jobs.ashbyhq.com/legora/827d74cd-95a8-49d4-a5d3-27440d024d3b",
+   "location": "New York City",
+   "remote": false,
+   "department": "People, People",
+   "pay": "$234.6K - $276K",
+   "posted": "2026-11-04",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "architect"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:legora:d1c0420c-90d7-43f3-b600-921e28f14836",
+   "company": "Legora",
+   "tier": 3,
+   "title": "Senior Regional Manager, Workplace Americas",
+   "url": "https://jobs.ashbyhq.com/legora/d1c0420c-90d7-43f3-b600-921e28f14836",
+   "location": "New York City",
+   "remote": false,
+   "department": "Operations, Operations",
+   "pay": "$180K - $212K",
+   "posted": "2026-11-02",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "senior",
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:rogo:016889a3-5ca5-48f8-a71c-fd5e5d67b71c",
+   "company": "Rogo",
+   "tier": 3,
+   "title": "Paid Media Manager",
+   "url": "https://jobs.ashbyhq.com/rogo/016889a3-5ca5-48f8-a71c-fd5e5d67b71c",
+   "location": "New York City, San Francisco, London",
+   "remote": false,
+   "department": "Marketing, Marketing",
+   "pay": "$115K - $150K",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:rogo:d32fae23-9f9b-4b23-bea6-631a4f9d2aea",
+   "company": "Rogo",
+   "tier": 3,
+   "title": "Senior Enterprise Marketing Manager, ABM",
+   "url": "https://jobs.ashbyhq.com/rogo/d32fae23-9f9b-4b23-bea6-631a4f9d2aea",
+   "location": "New York City",
+   "remote": false,
+   "department": "Marketing, Marketing",
+   "pay": "$150K - $185K",
+   "posted": "2026-11-04",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "senior",
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:writer:93fbe5ce-2ce9-41ea-a998-a433c0f7f085",
+   "company": "Writer",
+   "tier": 3,
+   "title": "AI engineer ",
+   "url": "https://jobs.ashbyhq.com/writer/93fbe5ce-2ce9-41ea-a998-a433c0f7f085",
+   "location": "San Francisco, CA | New York City, NY",
+   "remote": true,
+   "department": "Engineering, product & design, Engineering",
+   "pay": "$198K - $259K",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:writer:f84935a9-9589-4db1-af82-be9b1cab48a4",
+   "company": "Writer",
+   "tier": 3,
+   "title": "AI research scientist",
+   "url": "https://jobs.ashbyhq.com/writer/f84935a9-9589-4db1-af82-be9b1cab48a4",
+   "location": "San Francisco, CA | Seattle, WA | New York City, NY",
+   "remote": true,
+   "department": "Engineering, product & design, Engineering",
+   "pay": "$199K - $325K",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [
+    "evaluation",
+    "human_data"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:writer:ad6bd836-3049-4238-886d-2a5485244ae4",
+   "company": "Writer",
+   "tier": 3,
+   "title": "Lead product manager",
+   "url": "https://jobs.ashbyhq.com/writer/ad6bd836-3049-4238-886d-2a5485244ae4",
+   "location": "San Francisco, CA | Seattle, WA | New York City, NY",
+   "remote": true,
+   "department": "Engineering, product & design, Product & design",
+   "pay": "$183K - $283K",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "lead",
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:writer:e5997d72-0cd0-4981-b161-6c2e3a5f4c5b",
+   "company": "Writer",
+   "tier": 3,
+   "title": "Security engineer, detection and response",
+   "url": "https://jobs.ashbyhq.com/writer/e5997d72-0cd0-4981-b161-6c2e3a5f4c5b",
+   "location": "San Francisco, CA | Seattle, WA | New York City, NY",
+   "remote": true,
+   "department": "Engineering, product & design, Security",
+   "pay": "$132K - $240K",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [
+    "evaluation",
+    "human_data"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:writer:ce86adec-e8ce-4bbf-a706-43795a982de6",
+   "company": "Writer",
+   "tier": 3,
+   "title": "Software engineer, agents",
+   "url": "https://jobs.ashbyhq.com/writer/ce86adec-e8ce-4bbf-a706-43795a982de6",
+   "location": "New York City, NY | Seattle, WA | San Francisco, CA",
+   "remote": true,
+   "department": "Engineering, product & design, Engineering",
+   "pay": "$132K - $240K",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:writer:e523bb66-545f-4357-89f6-4b8b3f7033db",
+   "company": "Writer",
+   "tier": 3,
+   "title": "Staff security engineer, application security",
+   "url": "https://jobs.ashbyhq.com/writer/e523bb66-545f-4357-89f6-4b8b3f7033db",
+   "location": "New York City, NY | Seattle, WA | San Francisco, CA",
+   "remote": true,
+   "department": "Engineering, product & design, Security",
+   "pay": "$183K - $240K",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [
+    "human_data"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "staff"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:thenewyorktimes:4750589005",
+   "company": "The New York Times",
+   "tier": 7,
+   "title": "Senior Manager, Commercial AI Search Strategy (AEO/GEO)",
+   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4750589005",
+   "location": "New York, NY",
+   "remote": false,
+   "department": "Digital Marketing Generalist",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "senior",
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:ithaka:4751140005",
+   "company": "ITHAKA (JSTOR)",
+   "tier": 8,
+   "title": "Senior Software Engineer, JSTOR Stewardship",
+   "url": "https://www.ithaka.org/job/4751140005?gh_jid=4751140005",
+   "location": "Remote within the Continental United States | Remote",
+   "remote": true,
+   "department": "Product Engineering",
+   "pay": "",
+   "posted": "2026-11-04",
+   "families": [],
+   "secondary": [
+    "evaluation"
+   ],
+   "location_class": "remote_us",
+   "seniority_flags": [
+    "senior"
+   ],
+   "excluded_by": null
+  }
+ ],
+ "new_near_misses": [
+  {
+   "key": "greenhouse:anthropic:5463187008",
+   "company": "Anthropic",
+   "tier": 1,
+   "title": "Customer Program Manager, Executive Briefings",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5463187008",
+   "location": "London, UK",
+   "remote": false,
+   "department": "Marketing & Brand",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [
+    "ai_ops"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:anthropic:5454474008",
+   "company": "Anthropic",
+   "tier": 1,
+   "title": "Data Center Energy Lead",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454474008",
+   "location": "San Francisco, CA | New York City, NY | Remote-Friendly US (Travel Required)",
+   "remote": true,
+   "department": "Compute",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "lead"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:anthropic:5442048008",
+   "company": "Anthropic",
+   "tier": 1,
+   "title": "Manager, Forward Deployed Engineering",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5442048008",
+   "location": "Munich, Germany",
+   "remote": false,
+   "department": "Applied AI",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [
+    "forward_deployed"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:anthropic:5471721008",
+   "company": "Anthropic",
+   "tier": 1,
+   "title": "Manager, Forward Deployed Engineering",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471721008",
+   "location": "Paris, France",
+   "remote": false,
+   "department": "Applied AI",
+   "pay": "",
+   "posted": "2026-11-04",
+   "families": [
+    "forward_deployed"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:cohere:0cf19dbd-bfa9-425f-a357-e2bd874bb489",
+   "company": "Cohere",
+   "tier": 1,
+   "title": "Data Annotation Specialist, Safety",
+   "url": "https://jobs.ashbyhq.com/cohere/0cf19dbd-bfa9-425f-a357-e2bd874bb489",
+   "location": "Canada | Calgary | Vancouver | Toronto | Montreal",
+   "remote": true,
+   "department": "Data Quality (Contract), Safety Annotation",
+   "pay": "CA$45 per hour",
+   "posted": "2026-11-03",
+   "families": [
+    "human_data"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:openai:5d66a54f-ad89-4155-ac37-9dcd7d52db34",
+   "company": "OpenAI",
+   "tier": 1,
+   "title": "AI Deployment Manager",
+   "url": "https://jobs.ashbyhq.com/openai/5d66a54f-ad89-4155-ac37-9dcd7d52db34",
+   "location": "San Francisco | New York City",
+   "remote": true,
+   "department": "Go To Market, Technical Success",
+   "pay": "$162K - $230K",
+   "posted": "2026-11-04",
+   "families": [],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:openai:73a111f9-e83d-4cce-9148-2a32ccf1d251",
+   "company": "OpenAI",
+   "tier": 1,
+   "title": "Legal Discovery Program Manager",
+   "url": "https://jobs.ashbyhq.com/openai/73a111f9-e83d-4cce-9148-2a32ccf1d251",
+   "location": "San Francisco",
+   "remote": false,
+   "department": "Legal, Legal",
+   "pay": "$216K - $240K",
+   "posted": "2026-11-04",
+   "families": [
+    "ai_ops"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:xai:5272719007",
+   "company": "xAI",
+   "tier": 1,
+   "title": "Associate Asset Manager - Memphis",
+   "url": "https://job-boards.greenhouse.io/xai/jobs/5272719007",
+   "location": " Southaven, MS; Memphis, TN | Memphis, TN | Southaven, MS",
+   "remote": false,
+   "department": "Data Center",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [
+    "early_career"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:alphasense:8641259002",
+   "company": "AlphaSense",
+   "tier": 3,
+   "title": "Compliance Analyst - AI Governance",
+   "url": "https://job-boards.greenhouse.io/alphasense/jobs/8641259002",
+   "location": "Bengaluru",
+   "remote": false,
+   "department": "Compliance",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [
+    "policy"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:andurilindustries:5283862007",
+   "company": "Anduril",
+   "tier": 3,
+   "title": "Technical Writer, Autonomous Airpower",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283862007?gh_jid=5283862007",
+   "location": "Costa Mesa, California, United States | Santa Ana, CA (OC-32)",
+   "remote": false,
+   "department": "Mission Readiness : Deployments",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [
+    "writing"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:andurilindustries:5283858007",
+   "company": "Anduril",
+   "tier": 3,
+   "title": "Technical Writer, Autonomous Airpower",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283858007?gh_jid=5283858007",
+   "location": "Costa Mesa, California, United States | Santa Ana, CA (OC-32)",
+   "remote": false,
+   "department": "Mission Readiness : Deployments",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [
+    "writing"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:andurilindustries:5283876007",
+   "company": "Anduril",
+   "tier": 3,
+   "title": "Technical Writer, Autonomous Airpower",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283876007?gh_jid=5283876007",
+   "location": "Ashville, Ohio, United States | Santa Ana, CA (OC-32)",
+   "remote": false,
+   "department": "Mission Readiness : Deployments",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [
+    "writing"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:andurilindustries:5283877007",
+   "company": "Anduril",
+   "tier": 3,
+   "title": "Technical Writer, Autonomous Airpower",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5283877007?gh_jid=5283877007",
+   "location": "Ashville, Ohio, United States | Santa Ana, CA (OC-32)",
+   "remote": false,
+   "department": "Mission Readiness : Deployments",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [
+    "writing"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:databricks:8930374002",
+   "company": "Databricks",
+   "tier": 3,
+   "title": " AI Forward Deployed Engineer - Germany",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8930374002",
+   "location": "Munich, Germany | Remote - United Kingdom",
+   "remote": true,
+   "department": "Professional Services Operations",
+   "pay": "",
+   "posted": "2026-11-04",
+   "families": [
+    "forward_deployed"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:databricks:8927179002",
+   "company": "Databricks",
+   "tier": 3,
+   "title": "AI Forward Deployed Engineer",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927179002",
+   "location": "London, United Kingdom | Remote - United Kingdom",
+   "remote": true,
+   "department": "Professional Services Operations",
+   "pay": "",
+   "posted": "2026-11-04",
+   "families": [
+    "forward_deployed"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:databricks:8929894002",
+   "company": "Databricks",
+   "tier": 3,
+   "title": "AI Forward Deployed Engineer - France",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8929894002",
+   "location": "Paris, France | Remote - United Kingdom",
+   "remote": true,
+   "department": "Professional Services Operations",
+   "pay": "",
+   "posted": "2026-11-04",
+   "families": [
+    "forward_deployed"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:databricks:8930378002",
+   "company": "Databricks",
+   "tier": 3,
+   "title": "AI Forward Deployed Engineer - Netherlands",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8930378002",
+   "location": "Amsterdam, Netherlands | Remote - United Kingdom",
+   "remote": true,
+   "department": "Professional Services Operations",
+   "pay": "",
+   "posted": "2026-11-04",
+   "families": [
+    "forward_deployed"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:databricks:8930381002",
+   "company": "Databricks",
+   "tier": 3,
+   "title": "AI Forward Deployed Engineer - Sweden",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8930381002",
+   "location": "Stockholm, Sweden | Remote - United Kingdom",
+   "remote": true,
+   "department": "Professional Services Operations",
+   "pay": "",
+   "posted": "2026-11-04",
+   "families": [
+    "forward_deployed"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:harvey:118f1c4c-5e46-416a-8caa-d6f026fcbcfe",
+   "company": "Harvey",
+   "tier": 3,
+   "title": "Staff Content Designer",
+   "url": "https://jobs.ashbyhq.com/harvey/118f1c4c-5e46-416a-8caa-d6f026fcbcfe",
+   "location": "San Francisco",
+   "remote": true,
+   "department": "Design, Design",
+   "pay": "$195.5K - $264.5K",
+   "posted": "2026-11-03",
+   "families": [
+    "writing"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [
+    "staff"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:mongodb:8318378",
+   "company": "MongoDB",
+   "tier": 3,
+   "title": "Senior Technical Compliance Analyst",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8318378",
+   "location": "United States | Remote New York",
+   "remote": true,
+   "department": "Assurance, Risk & Compliance",
+   "pay": "",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "senior"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "lever:shieldai:ba153661-f92e-4a2b-a96e-d029c1f823ac",
+   "company": "Shield AI",
+   "tier": 3,
+   "title": "Sr. Staff Engineer, Supply Chain - Mechanical Commodities (R6524)",
+   "url": "https://jobs.lever.co/shieldai/ba153661-f92e-4a2b-a96e-d029c1f823ac",
+   "location": "Seattle, Washington",
+   "remote": false,
+   "department": "Supply Chain",
+   "pay": "USD 210,000-315,000 per-year-salary",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "sr ",
+    "sr.",
+    "staff"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:sierra:f673561e-aece-4df9-ae46-55779dc6a9d8",
+   "company": "Sierra",
+   "tier": 3,
+   "title": "Recruiting Operations Specialist",
+   "url": "https://jobs.ashbyhq.com/sierra/f673561e-aece-4df9-ae46-55779dc6a9d8",
+   "location": "San Francisco, CA | New York, NY",
+   "remote": false,
+   "department": "Operations, Recruiting",
+   "pay": "$165K - $220K",
+   "posted": "2026-11-04",
+   "families": [],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:suno:b01a7dae-95ed-4357-a46e-5f65041dcb38",
+   "company": "Suno",
+   "tier": 3,
+   "title": "Senior Graphic Designer, Brand Campaigns",
+   "url": "https://jobs.ashbyhq.com/suno/b01a7dae-95ed-4357-a46e-5f65041dcb38",
+   "location": "NYC",
+   "remote": false,
+   "department": "Brand and Creative, Brand and Creative",
+   "pay": "$150K - $175K",
+   "posted": "2026-06-26",
+   "families": [],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "senior"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:writer:2111a9b4-8dab-4562-9692-ad7cb2c7b968",
+   "company": "Writer",
+   "tier": 3,
+   "title": "AI deployment engineer (East)",
+   "url": "https://jobs.ashbyhq.com/writer/2111a9b4-8dab-4562-9692-ad7cb2c7b968",
+   "location": "New York City, NY",
+   "remote": true,
+   "department": "Delivery & customer success, Deployment engineering",
+   "pay": "$146K - $204K",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:writer:993aa857-1c36-4edb-b230-fc1b49f70774",
+   "company": "Writer",
+   "tier": 3,
+   "title": "AI transformation lead (East)",
+   "url": "https://jobs.ashbyhq.com/writer/993aa857-1c36-4edb-b230-fc1b49f70774",
+   "location": "New York City, NY",
+   "remote": true,
+   "department": "Delivery & customer success, Customer success",
+   "pay": "$174K - $220.1K",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "lead"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:writer:e3e6ddf1-2b57-4580-8564-e823d7fed763",
+   "company": "Writer",
+   "tier": 3,
+   "title": "Senior AI transformation lead (East)",
+   "url": "https://jobs.ashbyhq.com/writer/e3e6ddf1-2b57-4580-8564-e823d7fed763",
+   "location": "New York City, NY",
+   "remote": true,
+   "department": "Delivery & customer success, Customer success",
+   "pay": "$205,300 - $259,600",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "senior",
+    "lead"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:writer:49cae532-7719-46ae-a17d-af496bb290c0",
+   "company": "Writer",
+   "tier": 3,
+   "title": "Senior paid marketing manager",
+   "url": "https://jobs.ashbyhq.com/writer/49cae532-7719-46ae-a17d-af496bb290c0",
+   "location": "San Francisco, CA | New York City, NY",
+   "remote": true,
+   "department": "Marketing, Marketing general",
+   "pay": "$157K - $185K",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "senior",
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:writer:2170c74d-7726-4d8f-910e-7f4ef7ac4fd1",
+   "company": "Writer",
+   "tier": 3,
+   "title": "Software engineer, generative AI",
+   "url": "https://jobs.ashbyhq.com/writer/2170c74d-7726-4d8f-910e-7f4ef7ac4fd1",
+   "location": "San Francisco, CA | Seattle, WA | New York City, NY",
+   "remote": true,
+   "department": "Engineering, product & design, Engineering",
+   "pay": "$132K - $240K",
+   "posted": "2026-11-03",
+   "families": [],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [],
+   "excluded_by": null
+  }
+ ],
+ "manual_watch": [
+  {
+   "name": "Google DeepMind",
+   "tier": 1,
+   "careers_url": "https://www.google.com/about/careers/applications/jobs/results?company=DeepMind&location=New%20York",
+   "notes": "Google Careers only. Filter New York and Washington DC."
+  },
+  {
+   "name": "Meta Superintelligence Labs",
+   "tier": 1,
+   "careers_url": "https://www.metacareers.com/jobs?offices[0]=New%20York%2C%20NY",
+   "notes": "Filter Superintelligence, Integrity, policy."
+  },
+  {
+   "name": "Google Trust and Safety",
+   "tier": 5,
+   "careers_url": "https://www.google.com/about/careers/applications/jobs/results/?location=New%20York&q=trust%20and%20safety",
+   "notes": "Content Adversarial Red Team Analyst appears here."
+  },
+  {
+   "name": "Microsoft (NYC AI, DC policy)",
+   "tier": 3,
+   "careers_url": "https://jobs.careers.microsoft.com/global/en/search?lc=New%20York"
+  },
+  {
+   "name": "Amazon (AGI, NYC)",
+   "tier": 3,
+   "careers_url": "https://www.amazon.jobs/en/search?loc_query=New%20York"
+  },
+  {
+   "name": "Apple (NYC)",
+   "tier": 3,
+   "careers_url": "https://jobs.apple.com/en-us/search?location=new-york-city-NYC"
+  },
+  {
+   "name": "DataAnnotation",
+   "tier": 2,
+   "careers_url": "https://www.dataannotation.tech/",
+   "notes": "Contractor signup, not a job feed. Account already created."
+  },
+  {
+   "name": "GlobalLogic (Google raters)",
+   "tier": 2,
+   "careers_url": "https://www.globallogic.com/careers/",
+   "notes": "Bot-walled."
+  },
+  {
+   "name": "Innodata",
+   "tier": 2,
+   "careers_url": "https://innodatacareers.com/",
+   "notes": "Lever 'innodata' is demo content; do not use."
+  },
+  {
+   "name": "Redwood Research",
+   "tier": 2,
+   "careers_url": "https://www.redwoodresearch.org/careers"
+  },
+  {
+   "name": "Apart Research",
+   "tier": 2,
+   "careers_url": "https://www.apartresearch.com/careers",
+   "notes": "Notion pages; sprints at apartresearch.com/sprints."
+  },
+  {
+   "name": "Transluce",
+   "tier": 2,
+   "careers_url": "https://jobs.gem.com/transluce",
+   "notes": "Gem board (GraphQL); SF only. v2 fetcher candidate."
+  },
+  {
+   "name": "Micro1",
+   "tier": 2,
+   "careers_url": "https://www.micro1.ai/careers",
+   "notes": "Custom API; account exists. v2 fetcher candidate."
+  },
+  {
+   "name": "Hugging Face",
+   "tier": 3,
+   "careers_url": "https://apply.workable.com/huggingface/",
+   "notes": "Workable rate-limits bots. NYC office; remote US."
+  },
+  {
+   "name": "Galileo (Cisco acquisition pending)",
+   "tier": 4,
+   "careers_url": "https://ats.rippling.com/galileo/jobs",
+   "notes": "Board empty at check."
+  },
+  {
+   "name": "AI21 Labs",
+   "tier": 1,
+   "careers_url": "https://www.ai21.com/careers/"
+  },
+  {
+   "name": "Safe Superintelligence",
+   "tier": 1,
+   "careers_url": "https://ssi.inc/"
+  },
+  {
+   "name": "Lawfare",
+   "tier": 7,
+   "careers_url": "https://www.lawfaremedia.org/resources/job-board",
+   "notes": "Rippling board; Program Assistant AI (remote, DC) live Oct 2026. v2 fetcher candidate (Rippling API)."
+  },
+  {
+   "name": "Partnership on AI",
+   "tier": 6,
+   "careers_url": "https://ats.rippling.com/pai-job-board/jobs",
+   "notes": "Rippling; remote US."
+  },
+  {
+   "name": "Georgetown CSET",
+   "tier": 6,
+   "careers_url": "https://cset.georgetown.edu/careers/",
+   "notes": "Research Analyst roles; Workday apply."
+  },
+  {
+   "name": "CNAS",
+   "tier": 6,
+   "careers_url": "https://www.cnas.org/careers",
+   "notes": "BambooHR feed (cnas.bamboohr.com/careers/list). v2 fetcher candidate."
+  },
+  {
+   "name": "RAND",
+   "tier": 6,
+   "careers_url": "https://rand.wd5.myworkdayjobs.com/External_Career_Site",
+   "notes": "Workday."
+  },
+  {
+   "name": "MITRE",
+   "tier": 6,
+   "careers_url": "https://careers.mitre.org/us/en/search-results?keywords=artificial%20intelligence"
+  },
+  {
+   "name": "Carnegie Endowment",
+   "tier": 6,
+   "careers_url": "https://carnegieendowment.applicantpro.com/jobs/",
+   "notes": "Gaither Junior Fellows, mid-January."
+  },
+  {
+   "name": "Center for Democracy and Technology",
+   "tier": 6,
+   "careers_url": "https://cdt.org/jobs/"
+  },
+  {
+   "name": "Federation of American Scientists",
+   "tier": 6,
+   "careers_url": "https://fas.applytojob.com/apply/"
+  },
+  {
+   "name": "Institute for Progress",
+   "tier": 6,
+   "careers_url": "https://ifp.org/opportunities/",
+   "notes": "Pitch a job via hiring@ifp.org."
+  },
+  {
+   "name": "New America",
+   "tier": 6,
+   "careers_url": "https://newamerica.applytojob.com/apply/"
+  },
+  {
+   "name": "AI Now Institute",
+   "tier": 6,
+   "careers_url": "https://ainowinstitute.org/careers"
+  },
+  {
+   "name": "Data and Society",
+   "tier": 6,
+   "careers_url": "https://datasociety.net/careers-at-data-society/"
+  },
+  {
+   "name": "GovAI",
+   "tier": 6,
+   "careers_url": "https://www.governance.ai/opportunities",
+   "notes": "DC Winter Fellowship 2027."
+  },
+  {
+   "name": "IAPS",
+   "tier": 6,
+   "careers_url": "https://www.iaps.ai/careers",
+   "notes": "AI Policy Fellowship, DC/remote."
+  },
+  {
+   "name": "Tech Policy Press",
+   "tier": 7,
+   "careers_url": "https://www.techpolicy.press/about"
+  },
+  {
+   "name": "Princeton CITP",
+   "tier": 8,
+   "careers_url": "https://citp.princeton.edu/programs/emerging-scholars-program",
+   "notes": "Emerging Scholars opens mid-October."
+  },
+  {
+   "name": "NYU Center for Data Science",
+   "tier": 8,
+   "careers_url": "https://cds.nyu.edu/jobs/"
+  },
+  {
+   "name": "Columbia (central careers)",
+   "tier": 8,
+   "careers_url": "https://opportunities.columbia.edu/",
+   "notes": "Search Data Science Institute, Libraries, AI."
+  },
+  {
+   "name": "Cornell Tech",
+   "tier": 8,
+   "careers_url": "https://tech.cornell.edu/jobs/"
+  },
+  {
+   "name": "Johns Hopkins APL",
+   "tier": 6,
+   "careers_url": "https://careers.jhuapl.edu/jobs",
+   "notes": "Laurel MD; new-grads page."
+  },
+  {
+   "name": "Internet Archive",
+   "tier": 8,
+   "careers_url": "https://app.trinethire.com/companies/32967-internet-archive/jobs"
+  },
+  {
+   "name": "New York Public Library",
+   "tier": 8,
+   "careers_url": "https://www.nypl.org/careers",
+   "notes": "Digital Research, Digital Collections, Metadata."
+  },
+  {
+   "name": "Metropolitan Museum of Art",
+   "tier": 8,
+   "careers_url": "https://metmuseum.wd5.myworkdayjobs.com/MetMuseumCareers"
+  },
+  {
+   "name": "Library of Congress",
+   "tier": 8,
+   "careers_url": "https://www.loc.gov/careers/",
+   "notes": "USAJOBS; LC Labs."
+  },
+  {
+   "name": "Smithsonian",
+   "tier": 8,
+   "careers_url": "https://www.si.edu/ohr",
+   "notes": "Data Science Lab; Digitization Program Office."
+  },
+  {
+   "name": "Dumbarton Oaks",
+   "tier": 8,
+   "careers_url": "https://www.doaks.org/about/employment",
+   "notes": "Post-BA Humanities Fellows."
+  },
+  {
+   "name": "Bloomberg",
+   "tier": 3,
+   "careers_url": "https://careers.bloomberg.com/"
+  },
+  {
+   "name": "Thomson Reuters (TR Labs)",
+   "tier": 3,
+   "careers_url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site"
+  },
+  {
+   "name": "TikTok Trust and Safety",
+   "tier": 5,
+   "careers_url": "https://careers.tiktok.com/",
+   "notes": "Filter New York, Washington."
+  },
+  {
+   "name": "ActiveFence (Alice)",
+   "tier": 5,
+   "careers_url": "https://www.activefence.com/careers/",
+   "notes": "Comeet; NYC office."
+  },
+  {
+   "name": "Spring Health",
+   "tier": 3,
+   "careers_url": "https://www.springhealth.com/careers",
+   "notes": "Custom JSON at springhealth.com/sh-app/api/jobs; AI Care Operations roles. v2 fetcher candidate."
+  },
+  {
+   "name": "Kensho (S&P Global)",
+   "tier": 3,
+   "careers_url": "https://careers.spglobal.com",
+   "notes": "Custom JSON at docs.kensho.com/api/jobs; Cambridge MA and NYC. v2 fetcher candidate."
+  },
+  {
+   "name": "Etsy",
+   "tier": 3,
+   "careers_url": "https://careers.etsy.com/jobs/search"
+  },
+  {
+   "name": "Capital One (NYC AI)",
+   "tier": 3,
+   "careers_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One"
+  },
+  {
+   "name": "Booz Allen Hamilton",
+   "tier": 6,
+   "careers_url": "https://bah.wd1.myworkdayjobs.com/BAH_Jobs"
+  },
+  {
+   "name": "Grammarly (Superhuman)",
+   "tier": 3,
+   "careers_url": "https://superhuman.com/company/careers/jobs"
+  },
+  {
+   "name": "Luminance",
+   "tier": 3,
+   "careers_url": "https://www.luminance.com/careers.html",
+   "notes": "NYC roles apply by email."
+  },
+  {
+   "name": "Washington Post",
+   "tier": 7,
+   "careers_url": "https://www.washingtonpost.com/careers/"
+  },
+  {
+   "name": "Politico",
+   "tier": 7,
+   "careers_url": "https://www.politico.com/careers"
+  },
+  {
+   "name": "MIT Technology Review",
+   "tier": 7,
+   "careers_url": "https://www.technologyreview.com/careers"
+  },
+  {
+   "name": "80,000 Hours job board (aggregator)",
+   "tier": 9,
+   "careers_url": "https://jobs.80000hours.org/",
+   "notes": "Covers much of tier 6 and 2 in one place."
+  },
+  {
+   "name": "USAJOBS",
+   "tier": 6,
+   "careers_url": "https://www.usajobs.gov/",
+   "notes": "Has a public API; version 2 fetcher candidate."
+  }
+ ]
+}
