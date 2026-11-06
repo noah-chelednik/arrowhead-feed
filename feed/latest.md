@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-11-05
+# Arrowhead feed, 2026-11-06
 
-Run at 2026-11-05T17:44:10+00:00. Fetched 16143 postings from 137 boards. New this week: 4 primary, 22 secondary, 18 near misses.
+Run at 2026-11-06T16:59:42+00:00. Fetched 16140 postings from 137 boards. New this week: 6 primary, 20 secondary, 18 near misses.
 
 ## Boards that failed this run
 
@@ -11,62 +11,59 @@ Run at 2026-11-05T17:44:10+00:00. Fetched 16143 postings from 137 boards. New th
 
 ### Tier 1: Frontier lab
 
-- **OpenAI** (T1): [Forward Deployed Engineering Manager, Financial Services](https://jobs.ashbyhq.com/openai/8e7ba2dd-d632-4a8b-b95b-e2592f77a679) | New York City | $302K - $385K | forward_deployed | flags: manager
-
-### Tier 2: Lab vendor / eval / safety
-
-- **Handshake AI** (T2): [Strategic Projects Lead, STEM](https://jobs.ashbyhq.com/handshake/09d15a6d-4eea-414b-91ca-3e2628a0b43d) | San Francisco, CA | New York, NY | $160K | ai_ops | flags: lead
-- **Scale AI** (T2): [Quality Lead, Gen AI](https://job-boards.greenhouse.io/scaleai/jobs/4750929005) | San Francisco, CA; New York, NY | New York, NY | San Francisco, CA | evaluation | flags: lead
+- **Anthropic** (T1): [Public Policy, Strategic Advisory ](https://job-boards.greenhouse.io/anthropic/jobs/5473110008) | San Francisco, CA; Washington, DC | Washington, D.C. | policy
+- **OpenAI** (T1): [Forward Deployed Engineer (FDE) - NYC](https://jobs.ashbyhq.com/openai/9471b38b-f65c-4a01-9626-bd33fca90f1d) | New York City | $185K - $300K | forward_deployed
+- **OpenAI** (T1): [Forward Deployed Engineer (FDE), Cyber - NYC](https://jobs.ashbyhq.com/openai/9c1aa1f3-b4d0-48fa-814b-37d36ad0ad2e) | New York City | San Francisco | $185K - $300K | forward_deployed
+- **OpenAI** (T1): [Forward Deployed Engineer (FDE), Financial Services- NYC](https://jobs.ashbyhq.com/openai/c90cfa58-7513-4998-a1ce-f6168dd8fc95) | New York City | $185K - $300K | forward_deployed
+- **OpenAI** (T1): [Legal Program Manager](https://jobs.ashbyhq.com/openai/cda6eab0-edab-4dfc-8923-40ca3b0928b5) | San Francisco | New York City | $162K - $180K | ai_ops | flags: manager
 
 ### Tier 3: Applied AI / corridor employer
 
-- **Perplexity** (T3): [Content Designer](https://jobs.ashbyhq.com/perplexity/0807f77b-4499-498a-b2bf-3cd44d965138) | San Francisco | New York City | $240K - $300K | writing
+- **Shield AI** (T3): [EWIS Harness Design - Engineer I - New Grad](https://jobs.lever.co/shieldai/8436804b-9460-4a14-9062-b45d4583a00a) | Seattle, Washington | USD 95,000-140,000 per-year-salary | early_career
 
 ## New secondary matches (family only in the description)
 
-- **Normal Computing** (T1): [Social & Brand Content Lead](https://jobs.ashbyhq.com/normalcomputing/3d2bfb07-e152-406f-8bd3-6af7e00c0cfd) | New York | Mountain View | $140K - $215K | evaluation | flags: lead
-- **xAI** (T1): [Software Engineer, Imagine Safety](https://job-boards.greenhouse.io/xai/jobs/5151022007) |  Palo Alto, CA; New York, NY; San Francisco, CA | New York, NY | Palo Alto, CA | San Francisco, CA | evaluation, human_data, trust_safety
-- **HumanSignal** (T2): [Freelance Graphic Designer - AI Training](https://job-boards.greenhouse.io/humansignal/jobs/6250419004) | Bogotá, Colombia (Remote) | Remote | evaluation, human_data
-- **HumanSignal** (T2): [Freelance Graphic Designer - AI Training](https://job-boards.greenhouse.io/humansignal/jobs/6250410004) | Manila, Philippines (Remote) | Remote | evaluation, human_data
-- **HumanSignal** (T2): [Freelance Graphic Designer - AI Training](https://job-boards.greenhouse.io/humansignal/jobs/6250415004) | Mexico City, Mexico (Remote) | Remote | evaluation, human_data
-- **HumanSignal** (T2): [Freelance Graphic Designer - AI Training](https://job-boards.greenhouse.io/humansignal/jobs/6250416004) | São Paulo, Brazil (Remote) | Remote | evaluation, human_data
-- **HumanSignal** (T2): [Freelance Graphic Designer - AI Training](https://job-boards.greenhouse.io/humansignal/jobs/6250418004) | Buenos Aires, Argentina (Remote) | Remote | evaluation, human_data
-- **HumanSignal** (T2): [Freelance Graphic Designer - AI Training](https://job-boards.greenhouse.io/humansignal/jobs/6250409004) | Morocco (Remote) | Remote | evaluation, human_data
-- **Abridge** (T3): [Member of Technical Staff, VA](https://jobs.ashbyhq.com/abridge/b68ad2ef-daaa-4504-84ca-55eeabf0eee4) | SF Office | NYC Office | $210.8K - $248K | evaluation | flags: staff
-- **Anduril** (T3): [Senior Analyst, Government Compliance](https://boards.greenhouse.io/andurilindustries/jobs/5283267007?gh_jid=5283267007) | Costa Mesa, California, United States | Washington, DC (DC-01) | evaluation | flags: senior
-- **Anduril** (T3): [Senior Analyst, Government Compliance](https://boards.greenhouse.io/andurilindustries/jobs/5284965007?gh_jid=5284965007) | Ashville, Ohio, United States | Washington, DC (DC-01) | evaluation | flags: senior
-- **Anduril** (T3): [Senior Analyst, Government Compliance](https://boards.greenhouse.io/andurilindustries/jobs/5284964007?gh_jid=5284964007) | Washington, District of Columbia, United States | Washington, DC (DC-01) | evaluation | flags: senior
-- **Baseten** (T3): [Manager, Solutions Architect](https://jobs.ashbyhq.com/baseten/1532aa00-5a93-4967-bb24-6561495d9605) | San Francisco | New York | $165K - $330K | solutions | flags: manager, architect
-- **Databricks** (T3): [Sr. Solutions Engineer - AI Natives Business](https://databricks.com/company/careers/open-positions/job?gh_jid=8893772002) | West Coast - United States | Remote - California | solutions | flags: sr , sr.
-- **MongoDB** (T3): [Executive Assistant](https://www.mongodb.com/careers/job/?gh_jid=8352883) | Colorado | Remote Colorado | trust_safety
-- **MongoDB** (T3): [Senior Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8355408) | Switzerland | Remote Switzerland | solutions | flags: senior, architect
-- **Ramp** (T3): [Fraud Operations Specialist](https://jobs.ashbyhq.com/ramp/b6132946-62e7-4ed4-9b93-f7cbe0e2c1fe) | New York, NY (HQ) | Remote (Canada) | San Francisco, CA | Remote (US) | $80K - $155K | evaluation
-- **Ramp** (T3): [Manager, Fraud Operations](https://jobs.ashbyhq.com/ramp/ad8bb2ef-9c8a-4379-829a-47143257a23b) | New York, NY (HQ) | Remote (Canada) | San Francisco, CA | Remote (US) | $155K - $230K | evaluation | flags: manager
-- **Rogo** (T3): [Security Engineer, Product](https://jobs.ashbyhq.com/rogo/53360d09-8b16-45ab-b1a4-0575fa3733f1) | New York City | $270K - $330K | evaluation
-- **Vercel** (T3): [Senior Technical Account Manager](https://job-boards.greenhouse.io/vercel/jobs/6112845004) | Hybrid - San Francisco, New York City, Austin | Office - Austin | Office - New York City | Office - San Francisco | trust_safety | flags: senior, manager
-- **Twitch** (T5): [Senior Financial Analyst, AI Transformation ](https://job-boards.greenhouse.io/twitch/jobs/8931194002) | New York City | San Francisco, CA | evaluation | flags: senior
-- **The New York Times** (T7): [Engineering Manager, Data Platforms](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4737718005) | New York, NY | evaluation | flags: manager
+- **Anthropic** (T1): [Research Engineer, Cybersecurity RL (Reinforcement Learning)](https://job-boards.greenhouse.io/anthropic/jobs/5463598008) | San Francisco, CA | New York City, NY | San Francisco, CA | evaluation
+- **Cohere** (T1): [Member of Technical Staff, GPU Infrastructure](https://jobs.ashbyhq.com/cohere/735f26a3-9456-49e2-8f84-23804534cfe4) | Seattle | Canada | New York | California | $270K - $335K | evaluation | flags: staff
+- **Liquid AI** (T1): [Strategic Business Development, Startups Lead](https://jobs.ashbyhq.com/liquid-ai/fbccf92f-2073-46a6-b9ee-1c285ffbe676) | San Francisco | New York | evaluation | flags: lead
+- **OpenAI** (T1): [AI Systems Engineer, Codex Agents](https://jobs.ashbyhq.com/openai/de06790a-7243-4e33-a6f1-e7bd34009588) | San Francisco | New York City | Seattle | $230K - $385K | evaluation
+- **OpenAI** (T1): [Senior Global Security Investigator](https://jobs.ashbyhq.com/openai/81864df0-ce84-44af-8aef-e05dc5660793) | US - Remote | $230.4K - $500K | evaluation, trust_safety | flags: senior
+- **HumanSignal** (T2): [Freelance Graphic Designer - AI Training](https://job-boards.greenhouse.io/humansignal/jobs/6251102004) | Bangkok, Thailand (Remote) | Remote | evaluation, human_data
+- **HumanSignal** (T2): [Freelance Graphic Designer - AI Training](https://job-boards.greenhouse.io/humansignal/jobs/6251096004) | Ho Chi Minh City, Vietnam (Remote) | Remote | evaluation, human_data
+- **HumanSignal** (T2): [Freelance Graphic Designer - AI Training](https://job-boards.greenhouse.io/humansignal/jobs/6251101004) | Jakarta, Indonesia (Remote) | Remote | evaluation, human_data
+- **Scale AI** (T2): [Staff Software Engineer, AI Developer Tooling](https://job-boards.greenhouse.io/scaleai/jobs/4750028005) | San Francisco, CA; New York, NY | San Francisco, CA | evaluation, human_data | flags: staff
+- **Welocalize** (T2): [English to Hebrew Linguist for UI, Marketing & Product Content](https://jobs.lever.co/weloglobal/04a4e887-6f2b-444e-9014-bb8ffb86de45) | Tel Aviv, Israel | Remote - Europe | Remote | Remote, Worldwide | evaluation, human_data
+- **Welocalize** (T2): [English to Latvian Medical Devices Linguist](https://jobs.lever.co/weloglobal/913a1dc6-d6e0-4ffd-8f11-ea2c02893b52) | Riga, Latvia | Remote - Europe | Remote, Worldwide | human_data, trust_safety
+- **Welocalize** (T2): [English to Lithuanian Medical Devices Linguist](https://jobs.lever.co/weloglobal/fc18239b-0371-4327-99d4-5ac1b8ad0192) | Lithuania | Remote - Europe | Remote, Worldwide | human_data, trust_safety
+- **Databricks** (T3): [Sr. Solutions Architect - AI Natives Business](https://databricks.com/company/careers/open-positions/job?gh_jid=8893720002) | San Francisco, California | Remote - California | solutions | flags: sr , sr., architect
+- **Duolingo** (T3): [Staff AI Research Engineer](https://careers.duolingo.com/jobs/8932683002?gh_jid=8932683002) | New York, NY; Pittsburgh, PA | New York, NY | Pittsburgh, PA | evaluation, human_data | flags: staff
+- **ElevenLabs** (T3): [Full-Stack Engineer - Ads Engine](https://jobs.ashbyhq.com/elevenlabs/3abf96ca-2937-4290-9d23-5208aece08b2) | Remote | Spain | Europe | Poland | United Kingdom | Netherlands | evaluation
+- **Fireworks AI** (T3): [Field Execution Partner, AI Field Engineering](https://jobs.ashbyhq.com/fireworks/00d6cb2a-96ed-4478-9200-826104a7d624) | San Mateo | New York | United States, Remote | $210K - $256K | evaluation
+- **Norm Ai** (T3): [Member of the Technical Staff](https://jobs.ashbyhq.com/norm-ai/71d78164-154e-4bf2-8740-128a97a93626) | New York City | evaluation | flags: staff
+- **Pinecone** (T3): [Solutions Engineer](https://jobs.ashbyhq.com/pinecone/a50c376a-0216-40b2-9525-da89d47ef190) | San Francisco | New York City | $207K - $240K | solutions
+- **Recorded Future** (T3): [Technical Project Manager, Technology Integration](https://job-boards.greenhouse.io/recordedfuture/jobs/8932332002) | Boston, MA | Remote - USA - Massachusetts | evaluation | flags: manager
+- **Spellbook** (T3): [Product Engineer](https://jobs.ashbyhq.com/spellbook.com/381788d0-507c-4232-b9ca-8c5b39070276) | Remote - Ontario | evaluation
 
 ## Near misses (logged so the rules can be tuned)
 
-- **Anthropic** (T1): [Research Product Manager, Labs](https://job-boards.greenhouse.io/anthropic/jobs/5096878008) | San Francisco, CA | New York City, NY | San Francisco, CA |  | flags: manager
-- **Mistral AI** (T1): [Energy Procurement & Policy](https://jobs.ashbyhq.com/mistral.ai/4074fbcd-4649-4a0d-a99e-c867e242595f) | Paris | policy
-- **OpenAI** (T1): [Applied AI Delivery Lead - NYC](https://jobs.ashbyhq.com/openai/20df76c8-aa7e-40d1-8602-28605ed5431b) | New York City | $234K - $335K |  | flags: lead
-- **OpenAI** (T1): [Applied AI Delivery Lead - Remote in AMER](https://jobs.ashbyhq.com/openai/2c531790-726c-4d39-b3bd-900c59a09a4d) | US - Remote | $234K - $335K |  | flags: lead
-- **OpenAI** (T1): [Product Evals Engineer, ChatGPT Learning](https://jobs.ashbyhq.com/openai/ef828b89-41ed-4cde-96a9-94ffe5770d4c) | San Francisco | $185K - $490K | evaluation
-- **OpenAI** (T1): [Technical Program Manager, Capacity Analytics & Tooling](https://jobs.ashbyhq.com/openai/5cc72bc7-e6a0-40e0-9f60-23474cd9acdb) | San Francisco | $207K - $285K | ai_ops | flags: manager
-- **OpenAI** (T1): [Technical Program Manager, Global Infrastructure Planning](https://jobs.ashbyhq.com/openai/df242b29-6a84-4968-8d57-cbeec20dee67) | San Francisco | $207K - $285K | ai_ops | flags: manager
-- **OpenAI** (T1): [Technical Program Manager, Research Compute Services](https://jobs.ashbyhq.com/openai/e49133e6-4030-4295-b393-1725aa410344) | San Francisco | $207K - $285K | ai_ops | flags: manager
-- **Anyscale** (T3): [Forward Deployed Engineer - AI/ML Platforms](https://jobs.ashbyhq.com/anyscale/503a08c2-80b1-4968-8dcf-06380453bcdb) | San Francisco | $250K - $275K | forward_deployed
-- **Cerebras** (T3): [Developer Relations](https://jobs.ashbyhq.com/cerebras/ae958e4c-2f4b-43e6-bdbd-47ab32b80e03) | Sunnyvale, CA | writing
-- **Cerebras** (T3): [Staff Technical Program Manager, Data Center Data & Tooling](https://jobs.ashbyhq.com/cerebras/3b5dc3c8-22ce-486c-8842-62c294cd5bf2) | Sunnyvale, CA | ai_ops | flags: staff, manager
-- **Cerebras** (T3): [Staff Technical Program Manager, Data Center New Product Introduction](https://jobs.ashbyhq.com/cerebras/91fb96a9-1737-4d3d-ac73-ac2f6c40ec58) | Sunnyvale, CA | ai_ops | flags: staff, manager
-- **Cerebras** (T3): [Staff Technical Program Manager, Data Center Supply Chain](https://jobs.ashbyhq.com/cerebras/6379f864-d499-4838-bb76-b7e5ec571afa) | Sunnyvale, CA | ai_ops | flags: staff, manager
-- **Elastic** (T3): [Senior Sales Operations Associate - Enterprise](https://jobs.elastic.co/jobs?gh_jid=8325392&gh_jid=8325392) | United States | ai_ops, early_career | flags: senior
-- **Legora** (T3): [Engagement Associate](https://jobs.ashbyhq.com/legora/8f1b22dd-72fa-4966-8bdc-70574b281dca) | London | early_career
-- **Palantir** (T3): [Operations Analyst - US Government](https://jobs.lever.co/palantir/62d74def-2134-427d-baa0-4783f2187266) | Washington, D.C. | 
-- **Palantir** (T3): [Operations Analyst - US Government](https://jobs.lever.co/palantir/b14585f4-9a68-49e8-97af-3f03f2a6c357) | New York, NY | 
-- **Roblox** (T5): [Quality Analyst](https://careers.roblox.com/jobs/8338120?gh_jid=8338120) | Gurugram, Haryana, India | Gurugram, India | evaluation
+- **OpenAI** (T1): [Forward Deployed Engineer (FDE), Cyber - SF](https://jobs.ashbyhq.com/openai/a84e6109-142f-45ae-80e1-05811732cca1) | San Francisco | $185K - $300K | forward_deployed
+- **OpenAI** (T1): [Software Engineer, Cyber Safeguards](https://jobs.ashbyhq.com/openai/f430a2e7-78a8-40bc-8501-b7ff191ecad6) | San Francisco | $230K - $325K | trust_safety
+- **Reflection AI** (T1): [Research Program Manager, Pre-training](https://jobs.ashbyhq.com/reflectionai/4b30e0ae-315e-42d4-a964-1b8dae8e37c3) | San Francisco, CA | ai_ops | flags: manager
+- **Reflection AI** (T1): [Research Program Manager, Research Infra and Training Frameworks](https://jobs.ashbyhq.com/reflectionai/129314d9-078d-46af-9ec5-62ef363493f7) | San Francisco, CA | ai_ops | flags: manager
+- **Scale AI** (T2): [Full-Stack Software Engineer, (Forward Deployed), GPS](https://job-boards.greenhouse.io/scaleai/jobs/4751645005) | Kuwait City, Kuwait | forward_deployed
+- **Scale AI** (T2): [Senior Full-Stack Software Engineer, (Forward deployed), GPS](https://job-boards.greenhouse.io/scaleai/jobs/4751635005) | Kuwait City, Kuwait | forward_deployed | flags: senior
+- **Welocalize** (T2): [Artemis AI Data Rater - Polish](https://jobs.lever.co/weloglobal/42776a6b-5e6a-4406-b4a0-ea69ae5a16c8) | Poland | human_data
+- **Welocalize** (T2): [Artemis AI Data Rater - Swedish](https://jobs.lever.co/weloglobal/a8d8ee01-c5ca-4c95-b5b6-cba8a09bf718) | Bulgaria | human_data
+- **Cerebras** (T3): [Staff TPM - Datacenter Delivery](https://jobs.ashbyhq.com/cerebras/c9180f57-34a3-4860-841f-2f197ceda883) | Sunnyvale, CA | Remote (CAN) | Remote (US) | Finland |  | flags: staff
+- **Chainalysis** (T3): [Senior Deal Desk Analyst](https://jobs.ashbyhq.com/chainalysis-careers/f0dc5b8d-1353-46a7-a519-80d7df3bcfe1) | Florida | Remote - USA | $93K - $155K |  | flags: senior
+- **Fireworks AI** (T3): [Customer Trust Specialist](https://jobs.ashbyhq.com/fireworks/9f167e64-6789-46dd-abf4-e1b78c3d82e2) | London | trust_safety
+- **MongoDB** (T3): [Senior Software Engineer, Database Integration & Observability](https://www.mongodb.com/careers/job/?gh_jid=8352433) | Austin; Boston; Chicago; Dallas; New York City; Palo Alto; San Francisco; Seattle; United States | New York City | {'unit': 'USD', 'max_value': '225000.0', 'min_value': '157000.0'} |  | flags: senior
+- **MongoDB** (T3): [Senior Staff Technical Program Manager, Global Security Office](https://www.mongodb.com/careers/job/?gh_jid=8274035) | United States | Palo Alto | ai_ops | flags: senior, staff, manager
+- **Palantir** (T3): [Backend Software Engineer - Data Connectors](https://jobs.lever.co/palantir/9aadca04-df88-4b46-95d8-c3b2628b30b0) | New York, NY | 
+- **Runway** (T3): [Motion Designer + Editor, Social](https://jobs.ashbyhq.com/runway-ml/91826105-13e0-4265-842b-7d756c9a766e) | Remote | $140K - $200K | 
+- **Roblox** (T5): [Safety Threat Investigator, Safety Investigations](https://careers.roblox.com/jobs/8335465?gh_jid=8335465) | San Mateo, CA, United States | San Mateo, CA | trust_safety
+- **The New York Times** (T7): [Analyst, Data and Insights](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4751531005) | New York, NY | 
+- **Wikimedia Foundation** (T8): [Group Product Manager, Data Platforms](https://job-boards.greenhouse.io/wikimedia/jobs/8346045) | Remote |  | flags: manager
 
 ## Manual watch (no public feed; check by hand)
 
