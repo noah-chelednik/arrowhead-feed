@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-11-08
+# Arrowhead feed, 2026-11-09
 
-Run at 2026-11-08T16:26:35+00:00. Fetched 16168 postings from 137 boards. New this week: 3 primary, 2 secondary, 6 near misses.
+Run at 2026-11-09T20:15:46+00:00. Fetched 16129 postings from 137 boards. New this week: 7 primary, 7 secondary, 9 near misses.
 
 ## Boards that failed this run
 
@@ -9,25 +9,40 @@ Run at 2026-11-08T16:26:35+00:00. Fetched 16168 postings from 137 boards. New th
 ## New primary matches (family in title, in range)
 
 
+### Tier 2: Lab vendor / eval / safety
+
+- **Scale AI** (T2): [AI Policy Lead](https://job-boards.greenhouse.io/scaleai/jobs/4752554005) | New York, NY; San Francisco, CA; Washington, DC | New York, NY | San Francisco, CA | Washington, DC | policy | flags: lead
+
 ### Tier 3: Applied AI / corridor employer
 
-- **Harvey** (T3): [Associate Legal Engineer](https://jobs.ashbyhq.com/harvey/8a6fd2f5-1d8f-40b3-a101-1e792f0ff80a) | New York | $180K - $250K | early_career
-- **Harvey** (T3): [Associate Legal Engineer](https://jobs.ashbyhq.com/harvey/eb6318f2-957c-4d2b-8c44-054a0ef049a3) | Boston | $180K - $250K | early_career
-- **Perplexity** (T3): [Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)](https://jobs.ashbyhq.com/Perplexity/1056951e-8a42-4330-b72c-90162b3cd1c9) | San Francisco | Washington D.C. | $220K - $405K | policy | flags: staff
+- **Encord** (T3): [Growth Associate](https://jobs.ashbyhq.com/encord/554d188d-47fa-4701-8041-21cc1975a7a4) | London | San Francisco | New York | early_career
+- **Figma** (T3): [Researcher, AI Evaluations](https://boards.greenhouse.io/figma/jobs/6242701004?gh_jid=6242701004) | San Francisco, CA • New York, NY • United States | Canada | US | evaluation
+- **Shield AI** (T3): [Engineer I, Software - Autonomous Pilot Integration - New Grad - 6125](https://jobs.lever.co/shieldai/af183d8c-51d0-40df-9c04-fbddae0d83aa) | Washington, D.C. | USD 77,200-211,200 per-year-salary | early_career
+- **Shield AI** (T3): [Engineer I, Software - Perception - New Grad - 6135](https://jobs.lever.co/shieldai/cd641bcb-f613-44dd-b66d-2df360067319) | Washington, D.C. | USD 77,200-211,200 per-year-salary | early_career
+- **Shield AI** (T3): [Engineer II, Software - Ground Control Station - Full Stack - New Grad - 6140](https://jobs.lever.co/shieldai/88f7b66e-3412-40c8-b74d-aafc462405ff) | Washington, D.C. | USD 77,200-211,200 per-year-salary | early_career
+- **Shield AI** (T3): [Senior Staff Technical Program Manager - Mission Autonomy](https://jobs.lever.co/shieldai/f59999a5-978b-409d-9253-d393efa88994) | Washington, D.C. | San Diego, California | USD 184,320-276,480 per-year-salary | ai_ops | flags: senior, staff, manager
 
 ## New secondary matches (family only in the description)
 
-- **OpenAI** (T1): [Civil & Structural Architect, Power Generation ](https://jobs.ashbyhq.com/openai/1a475859-21e3-45fc-9e93-8763aa1d0992) | US - Remote | $257K - $327K | evaluation | flags: architect
-- **LangChain** (T3): [Engagement Manager (NYC)  ](https://jobs.ashbyhq.com/langchain/ac5efe22-6098-49dc-850a-b89d332df41d) | New York, NY | evaluation | flags: manager
+- **Anthropic** (T1): [Research Engineer, Cybersecurity RL](https://job-boards.greenhouse.io/anthropic/jobs/5459191008) | San Francisco, CA | New York City, NY | San Francisco, CA | evaluation
+- **Anthropic** (T1): [Research Scientist, Discovery (Engineering & Applied Sciences)](https://job-boards.greenhouse.io/anthropic/jobs/5468930008) | San Francisco, CA | New York City, NY | New York City, NY | evaluation, human_data
+- **Cohere** (T1): [Staff Software Engineer, Agentic Analytics](https://jobs.ashbyhq.com/cohere/39cab400-c976-41d9-9002-880ac6985b64) | United States | San Francisco | Canada | New York | Ottawa | Toronto | Montreal | $250K - $325K | evaluation | flags: staff
+- **Mercor** (T2): [Enterprise AI Lead](https://jobs.ashbyhq.com/mercor/d1bd8741-0e5e-494a-befc-da13f7aff58c) | San Francisco | New York City | $150K - $300K | evaluation | flags: lead
+- **Snorkel AI** (T2): [Accounting Manager, General Ledger & Accounting Operations](https://job-boards.greenhouse.io/snorkelai/jobs/6252970004) | New York City, NY (Hybrid); San Francisco, CA (Hybrid) | New York City | San Francisco | evaluation | flags: manager
+- **Snorkel AI** (T2): [Research Scientist - RL Training](https://job-boards.greenhouse.io/snorkelai/jobs/6009496004) | New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote) | Remote | San Francisco | evaluation, human_data
+- **Perplexity** (T3): [Member of Technical Staff (Perplexity Frontier Research)](https://jobs.ashbyhq.com/Perplexity/849874fd-ccb4-4d7e-8551-29c5a418e2c7) | New York City | Palo Alto | London | San Francisco | Berlin | $220K - $485K | evaluation | flags: staff
 
 ## Near misses (logged so the rules can be tuned)
 
-- **Cognition** (T3): [Program Manager - Field CTOs - EMEA](https://jobs.ashbyhq.com/cognition/6146f09d-285d-4538-be40-e1f3ffcdecd2) | London | ai_ops | flags: manager
-- **Cognition** (T3): [Program Manager - Field CTOs - US](https://jobs.ashbyhq.com/cognition/1c0284d5-7426-478d-bbf2-b8b59aec00b2) | San Francisco | ai_ops | flags: manager
-- **Harvey** (T3): [Associate Legal Engineer](https://jobs.ashbyhq.com/harvey/ac406ea9-bd7f-4a50-9341-8370ceca3949) | San Francisco | $180K - $250K | early_career
-- **Harvey** (T3): [Associate Legal Engineer](https://jobs.ashbyhq.com/harvey/e2613ef0-b37c-42ab-aae2-3b47162a9401) | Chicago | $180K - $250K | early_career
-- **Harvey** (T3): [Associate Legal Engineer](https://jobs.ashbyhq.com/harvey/28b62bdc-3d36-47eb-980d-4f52455cc3f2) | Dallas | $180K - $250K | early_career
-- **Ironclad** (T3): [Senior Product Marketing Manager, Legal AI](https://jobs.ashbyhq.com/ironcladhq/553e9083-2d24-4dba-8ee1-75f47095b926) | San Francisco | New York City | $155K - $195K |  | flags: senior, manager
+- **Anthropic** (T1): [Staff+ Software Engineer, Safeguards Evals ](https://job-boards.greenhouse.io/anthropic/jobs/5477379008) | San Francisco, CA; Seattle, WA | San Francisco, CA | evaluation, trust_safety | flags: staff
+- **OpenAI** (T1): [Manager, Forward Deployed Engineering - Munich](https://jobs.ashbyhq.com/openai/5d5b2256-ee0f-4ba6-a983-d62d0d70515d) | Munich, Germany | forward_deployed | flags: manager
+- **Cursor (Anysphere)** (T3): [AI Deployment Manager](https://jobs.ashbyhq.com/cursor/8d4e9639-3e65-46d1-a1e7-e5facaefcb00) | Remote |  | flags: manager
+- **Cursor (Anysphere)** (T3): [AI Deployment Manager, Scale](https://jobs.ashbyhq.com/cursor/053a8b5a-32bc-4a08-8dad-b4fc20f2883c) | Remote |  | flags: manager
+- **Cursor (Anysphere)** (T3): [Forward Deployed Engineer - India](https://jobs.ashbyhq.com/cursor/5f17ee48-29e8-4f48-bbc4-dc250731250b) | Bengaluru | New Delhi | Mumbai | forward_deployed
+- **Cursor (Anysphere)** (T3): [Forward Deployed Engineer - Japan ](https://jobs.ashbyhq.com/cursor/7678325b-cd6c-4cf6-97af-26ba37e615ab) | Japan | forward_deployed
+- **Legora** (T3): [Legal Data Analyst ](https://jobs.ashbyhq.com/legora/3a25045a-5b31-4fee-83d9-d64407485c57) | New York City | $160,650 - $217,250 | 
+- **Shield AI** (T3): [Engineer I, Software - Autonomy Capabilities - New Grad - 6129](https://jobs.lever.co/shieldai/f8e0f87f-0e12-4e05-a491-4e8272494896) | United States | USD 77,200-211,200 per-year-salary | early_career
+- **Shield AI** (T3): [Growth Marketing Manager, Paid Media & Audience Growth](https://jobs.lever.co/shieldai/d2e984b5-1ebd-4a57-800b-b6f7bfc09c0b) | Washington, D.C. | USD 130,000-190,000 per-year-salary |  | flags: manager
 
 ## Manual watch (no public feed; check by hand)
 
