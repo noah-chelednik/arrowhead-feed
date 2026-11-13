@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-11-12
+# Arrowhead feed, 2026-11-13
 
-Run at 2026-11-12T17:48:00+00:00. Fetched 16096 postings from 137 boards. New this week: 6 primary, 19 secondary, 15 near misses.
+Run at 2026-11-13T17:25:11+00:00. Fetched 15800 postings from 137 boards. New this week: 3 primary, 19 secondary, 14 near misses.
 
 ## Boards that failed this run
 
@@ -9,57 +9,50 @@ Run at 2026-11-12T17:48:00+00:00. Fetched 16096 postings from 137 boards. New th
 ## New primary matches (family in title, in range)
 
 
-### Tier 1: Frontier lab
-
-- **Anthropic** (T1): [Technical Program Manager, External Evaluators](https://job-boards.greenhouse.io/anthropic/jobs/5479122008) | San Francisco, CA | New York City, NY | San Francisco, CA | evaluation, ai_ops | flags: manager
-- **Anthropic** (T1): [Technical Program Manager, Pacing](https://job-boards.greenhouse.io/anthropic/jobs/5479135008) | San Francisco, CA | New York City, NY | San Francisco, CA | ai_ops | flags: manager
-- **xAI** (T1): [AI Tutor, Irish - Temporary](https://job-boards.greenhouse.io/xai/jobs/5292792007) | Remote, International | Remote US | human_data
-- **xAI** (T1): [AI Tutor, Maltese - Temporary](https://job-boards.greenhouse.io/xai/jobs/5292793007) | Remote, International | Remote US | human_data
-
 ### Tier 3: Applied AI / corridor employer
 
-- **Legora** (T3): [Engineering Manager - Forward Deployed Engineering](https://jobs.ashbyhq.com/legora/e8a73972-c09a-40a3-b453-4905d9e0e7fd) | New York City | $224.4K - $303.6K | forward_deployed | flags: manager
-- **Shield AI** (T3): [Engineer II, Software - Autonomous Pilot Integration - New Grad - 6127](https://jobs.lever.co/shieldai/d2beda9f-f7f1-46ca-86d6-5bbbd52fbe50) | Washington, D.C. | USD 136,000-204,000 per-year-salary | early_career
+- **Cresta** (T3): [AI Agent Evaluation Engineer](https://job-boards.greenhouse.io/cresta/jobs/5480801008) | Canada (Remote); United States (Remote) | Canada - AB (Remote) | Canada - BC (Remote) | Canada - ON (Remote) | US (Remote) | evaluation
+- **Fireworks AI** (T3): [Customer Trust Specialist](https://jobs.ashbyhq.com/fireworks/02784c27-ba7a-44d9-8015-9b908ae79608) | New York | $190K - $210K | trust_safety
+- **Shield AI** (T3): [Senior Staff Technical Program Manager (R5886)](https://jobs.lever.co/shieldai/322d7989-7cd7-4d33-9626-33a51602937d) | Seattle, Washington | Dallas, Texas | Washington, D.C. | USD 180,000-270,000 per-year-salary | ai_ops | flags: senior, staff, manager
 
 ## New secondary matches (family only in the description)
 
-- **Liquid AI** (T1): [Member of Technical Staff - Research Engineer, Omni](https://jobs.ashbyhq.com/liquid-ai/d3522c8d-a2ec-498e-b8d7-02fdf5211f2c) | Boston | evaluation | flags: staff
-- **OpenAI** (T1): [Client Partner, Ads Solutions - CPG](https://jobs.ashbyhq.com/openai/27f0dba0-bbb0-42e3-ae58-e6bf516924cb) | San Francisco | New York City | $239K - $273K | evaluation, trust_safety
-- **OpenAI** (T1): [Client Partner, Ads Solutions - Technology](https://jobs.ashbyhq.com/openai/c8f41c4f-427b-4dee-a89f-6599126d0bad) | San Francisco | New York City | $239K - $273K | evaluation, trust_safety
-- **OpenAI** (T1): [Security Incident Response Team Manager](https://jobs.ashbyhq.com/openai/f23e6564-d8a4-403c-87ac-5c77c810bf3d) | San Francisco | US - Remote | $401K - $510K | evaluation | flags: manager
-- **OpenAI** (T1): [Threat Detection and Response Engineering Manager](https://jobs.ashbyhq.com/openai/b8ee8378-63a1-4741-a07f-647ece282dea) | San Francisco | US - Remote | $401K - $510K | evaluation | flags: manager
-- **Gray Swan AI** (T2): [Growth Marketing Lead](https://jobs.ashbyhq.com/Gray%20Swan%20AI/b526f8d9-b741-40f4-8005-8fbfe8ae47d8) | Remote (U.S. Only) | evaluation | flags: lead
-- **Scale AI** (T2): [Senior Software Engineer, Agent Oversight](https://job-boards.greenhouse.io/scaleai/jobs/4714509005) | San Francisco, CA; New York, NY | New York, NY | San Francisco, CA | evaluation, human_data | flags: senior
-- **Baseten** (T3): [Product Manager, Inference Experience](https://jobs.ashbyhq.com/baseten/8c49e4ee-615d-4ef8-a189-8c9da532e33a) | San Francisco | New York | $200K - $400K | evaluation | flags: manager
-- **Baseten** (T3): [Product Manager, Inference Platform](https://jobs.ashbyhq.com/baseten/36f9e1be-a876-478b-b7ce-fa216ba12972) | San Francisco | New York | $200K - $400K | evaluation | flags: manager
-- **Baseten** (T3): [Product Manager, Training Platform](https://jobs.ashbyhq.com/baseten/0a6f7d46-a0c3-4020-a697-e1bf1a8aeafa) | San Francisco | New York | $200K - $400K | evaluation | flags: manager
-- **Databricks** (T3): [Specialist Solutions Architect - AI/ML (Healthcare & Life Sciences)](https://databricks.com/company/careers/open-positions/job?gh_jid=8717331002) | United States | Boston, Massachusetts | solutions | flags: architect
-- **Headway** (T3): [Senior Applied AI Enginner, AI Platform ](https://jobs.ashbyhq.com/headway/61d675b9-b127-4aae-a615-1dea90bc9a40) | Remote | San Francisco, CA | Seattle, WA | New York, NY | $182,750 - $278,500 | evaluation | flags: senior
-- **MongoDB** (T3): [Software Engineer 3](https://www.mongodb.com/careers/job/?gh_jid=8366703) | New York City | {'unit': 'USD', 'max_value': '190000.0', 'min_value': '133000.0'} | evaluation
-- **MongoDB** (T3): [Software Engineer 3](https://www.mongodb.com/careers/job/?gh_jid=8348102) | New York City | {'unit': 'USD', 'max_value': '190000.0', 'min_value': '133000.0'} | evaluation
-- **Perplexity** (T3): [Product Manager, Legal](https://jobs.ashbyhq.com/Perplexity/f4312e0a-7d39-4af9-9a7d-b0fe041a228a) | San Francisco | New York City | $230K - $330K | evaluation | flags: manager
-- **Ramp** (T3): [Product Manager | Bill Pay](https://jobs.ashbyhq.com/ramp/a84ae1e2-8c88-4e05-9cb6-fa3e11b55aeb) | New York, NY (HQ) | San Francisco, CA | $230K - $325K | evaluation | flags: manager
-- **Ramp** (T3): [Senior Engineer, Backend, Vendor Management](https://jobs.ashbyhq.com/ramp/415997bf-a1c2-472d-ad54-04bd0d95259b) | New York, NY (HQ) | $204K - $280K | trust_safety | flags: senior
-- **Writer** (T3): [AI research scientist](https://jobs.ashbyhq.com/WRITER/2934dd8c-cf65-4a2c-a1b4-6693772cc6a1) | San Francisco, CA | New York City, NY | $168K - $233K | evaluation, human_data
-- **SecureBio** (T6): [Senior Research Scientist, AI Bio Capabilities Verification](https://jobs.ashbyhq.com/securebio/00a2896a-38e1-47d4-9315-1b2f5d06bdcc) | Remote | evaluation, trust_safety | flags: senior
+- **Anthropic** (T1): [Manager, Enterprise Sales - Hedge Funds](https://job-boards.greenhouse.io/anthropic/jobs/5282833008) | New York City, NY | evaluation | flags: manager
+- **Anthropic** (T1): [Staff Software Engineer, Support Technology](https://job-boards.greenhouse.io/anthropic/jobs/5478876008) | San Francisco, CA | New York City, NY | Seattle, WA | San Francisco, CA | evaluation | flags: staff
+- **Anthropic** (T1): [Tech Lead Manager, Growth Data Science](https://job-boards.greenhouse.io/anthropic/jobs/5478799008) | San Francisco, CA | New York City, NY | Seattle, WA | San Francisco, CA | evaluation | flags: lead, manager
+- **Cohere** (T1): [Content Strategist](https://jobs.ashbyhq.com/cohere/58c1bb1d-2a19-42af-84e2-e6d276591ef6) | United States | Seattle | New York | California | Toronto | $115K - $155K | evaluation
+- **Cohere** (T1): [Senior/Staff Software Engineer, Developer Experience](https://jobs.ashbyhq.com/cohere/5831a16f-745b-4d49-bc7a-a371b4686ab4) | London | New York | Ottawa | Toronto | Montreal | $185K - $300K | evaluation | flags: senior, staff
+- **Liquid AI** (T1): [Strategic Business Development, Public Sector](https://jobs.ashbyhq.com/liquid-ai/599e0646-24a4-44bf-9cfb-ebc2bcdcfad2) | Washington D.C. | evaluation
+- **OpenAI** (T1): [Client Partner, Ads Solutions - Retail/E-Commerce](https://jobs.ashbyhq.com/openai/c355b400-c2e7-4297-a842-1024d10b2aa3) | San Francisco | New York City | $239K - $273K | evaluation, trust_safety
+- **OpenAI** (T1): [Partner Sales & Development Leader](https://jobs.ashbyhq.com/openai/004959f2-4993-4671-be57-a9034c5427a9) | San Francisco | US - Remote | $335K - $420K | evaluation | flags: lead
+- **xAI** (T1): [Government Cloud Security Engineer](https://job-boards.greenhouse.io/xai/jobs/5294116007) | Austin, TX; New York, NY; Palo Alto, CA; Washington, DC | Austin, TX | New York, NY | Palo Alto, CA | Washington, D.C. | evaluation
+- **Gray Swan AI** (T2): [Strategic Partnership Manager - Frontier Labs](https://jobs.ashbyhq.com/Gray%20Swan%20AI/e62cbf02-7ce8-4643-b69a-ee479395eb75) | Remote U.S. or Pittsburgh, PA | $185K - $270K | evaluation | flags: manager
+- **Welocalize** (T2): [English to Bulgarian Medical Devices Linguist](https://jobs.lever.co/weloglobal/88c55811-aa89-4ba9-8253-8f66e7c6cfe4) | Bulgaria | Remote - Europe | Remote, Worldwide | human_data, trust_safety
+- **Welocalize** (T2): [English to German Austria Medical Devices Linguist](https://jobs.lever.co/weloglobal/3cdc65f4-dc2b-45a8-b7cf-7ff172ef3b90) | Austria | Remote - Europe | Remote, Worldwide | human_data, trust_safety
+- **Databricks** (T3): [Sr. Research Scientist - Agent Flywheel](https://databricks.com/company/careers/open-positions/job?gh_jid=8940421002) | New York City, New York | San Francisco, California | evaluation, human_data | flags: sr , sr.
+- **Deepgram** (T3): [Staff Software Engineer, Console](https://jobs.ashbyhq.com/Deepgram/f10e79df-a1d4-489a-b173-9e52af12abb2) | USA - Remote | $246.7K - $307.5K | evaluation | flags: staff
+- **Fireworks AI** (T3): [Product Manager - Enterprise](https://jobs.ashbyhq.com/fireworks/b6ed8557-1fd1-4ffa-ac43-bdf52cb0ced9) | San Mateo | New York | $200K - $300K | evaluation | flags: manager
+- **Perplexity** (T3): [Member of Technical Staff (Software Engineer, Cybersecurity Products)](https://jobs.ashbyhq.com/Perplexity/b23d83e3-add8-48ea-b16e-65a956d1192c) | San Francisco | Remote (United States) | London | Belgrade | New York City | $220K - $405K | evaluation | flags: staff
+- **Toast** (T3): [Senior Software Engineer, Vision AI](https://careers.toasttab.com/jobs?gh_jid=8368751) | Remote, US  | Remote - USA | evaluation | flags: senior
+- **Together AI** (T3): [Senior Network Engineer (NL, India Remote or Singapore Remote)](https://job-boards.greenhouse.io/togetherai/jobs/5026002007) | Amsterdam | Remote | evaluation | flags: senior
+- **Reddit** (T5): [Product Manager, AI Foundations](https://job-boards.greenhouse.io/reddit/jobs/8367400) | Remote - United States | San Francisco | Salary | evaluation, human_data | flags: manager
 
 ## Near misses (logged so the rules can be tuned)
 
-- **Mistral AI** (T1): [Technical Program Manager, Cloud](https://jobs.ashbyhq.com/mistral.ai/7e002559-5450-45ab-bfa5-0d78a42bf86a) | Paris | ai_ops | flags: manager
-- **OpenAI** (T1): [Partnerships & External Affairs Associate, Global Affairs](https://jobs.ashbyhq.com/openai/a00fce27-16ef-47f0-a584-a1ea37adbc96) | San Francisco | $171K - $190K | early_career
-- **Prime Intellect** (T1): [Developer Relations Engineer](https://jobs.ashbyhq.com/PrimeIntellect/330bae2f-2f9c-4beb-8cf6-322baa997e55) | San Francisco | $150K - $250K | writing
-- **Welocalize** (T2): [Andromeda Delta - Audio Transcription Rater V2 - Portuguese (Brazil)](https://jobs.lever.co/weloglobal/634d8900-77fa-4451-97a5-b0726c477696) | Brazil | USD 5-5 per-hour-wage | human_data
-- **Welocalize** (T2): [Andromeda Delta - Audio Transcription Rater V2 - Spanish (Spain)](https://jobs.lever.co/weloglobal/04b15405-c940-4ad7-9532-08ff20587c99) | Spain | USD 15-15 per-hour-wage | human_data
-- **Welocalize** (T2): [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Arabic](https://jobs.lever.co/weloglobal/ce88bfaf-f0d4-4f41-a2b4-351920f841b7) | Egypt | USD 22-37 per-hour-wage | evaluation
-- **Welocalize** (T2): [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Dutch](https://jobs.lever.co/weloglobal/5f07322b-20cd-4b88-bca1-145ce60ae7f0) | Netherlands | USD 80-92 per-hour-wage | evaluation
-- **Welocalize** (T2): [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French](https://jobs.lever.co/weloglobal/a6020c94-1302-4d45-81a7-a42e11f8aef7) | France | USD 60-80 per-hour-wage | evaluation
-- **Welocalize** (T2): [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - German](https://jobs.lever.co/weloglobal/7abe521c-55c7-48f9-9eb6-3d10075249d5) | Germany | USD 72-87 per-hour-wage | evaluation
-- **Welocalize** (T2): [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Japanese](https://jobs.lever.co/weloglobal/aba8a2a0-cdb6-4607-aa59-a273af4e2231) | Japan | USD 75-90 per-hour-wage | evaluation
-- **Welocalize** (T2): [Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean](https://jobs.lever.co/weloglobal/7103ab7c-7fdd-4deb-a789-73417b49e964) | South Korea | USD 65-81 per-hour-wage | evaluation
-- **Notion** (T3): [Forward Deployed Architect](https://jobs.ashbyhq.com/notion/31c2d810-ddb3-40f6-b883-c1c7f999ac69) | Dublin, Ireland | forward_deployed | flags: architect
-- **Ramp** (T3): [Risk Operations Specialist, Onboarding](https://jobs.ashbyhq.com/ramp/55bd9ab4-8edc-4493-b577-4277ad2f9ae6) | New York, NY (HQ) | San Francisco, CA | Remote (US) | $100K - $155K | 
-- **Shield AI** (T3): [Engineer II, Software - Autonomy Capabilities - New Grad - 6131](https://jobs.lever.co/shieldai/d2050861-fd48-4ac6-9606-e1e502a817af) | United States | USD 136,000-204,000 per-year-salary | early_career
-- **Shield AI** (T3): [Engineer II, Software - Perception (SD/DC/Bos) - New Grad - 6139](https://jobs.lever.co/shieldai/9017c8c2-2668-45d6-aff5-a7e348107c12) | United States | USD 136,000-204,000 per-year-salary | early_career
+- **Cohere** (T1): [Adoption Specialist - Infrastructure & Agentic ](https://jobs.ashbyhq.com/cohere/dc881634-ca66-46e5-90ff-43ad83080de2) | Toronto | Europe | Canada | London | United States | New York | United Kingdom | Atlanta | CA$200K - CA$300K | 
+- **Cohere** (T1): [Content Editor](https://jobs.ashbyhq.com/cohere/36135ef8-0064-4445-88aa-6ab31ac03a33) | United States | Seattle | New York | California | Toronto | $150K - $200K | 
+- **Mistral AI** (T1): [Associate AI Deployment Strategist](https://jobs.ashbyhq.com/mistral.ai/16ba2bfe-ddaa-4d0b-98f2-42fe7fc8535d) | Paris | forward_deployed, early_career
+- **Mistral AI** (T1): [Associate AI Deployment Strategist](https://jobs.ashbyhq.com/mistral.ai/e16b3cc3-b3b4-48d4-8ca0-7bdc5defd0fc) | London | forward_deployed, early_career
+- **Mistral AI** (T1): [Senior AI Deployment Strategist](https://jobs.ashbyhq.com/mistral.ai/40837a53-b0f8-49bc-a5ba-24c3332b1cb1) | Paris | forward_deployed | flags: senior
+- **Mistral AI** (T1): [Senior AI Deployment Strategist](https://jobs.ashbyhq.com/mistral.ai/675c5d15-e023-49cf-aa0a-936506e07309) | Munich | forward_deployed | flags: senior
+- **Mistral AI** (T1): [Senior AI Deployment Strategist](https://jobs.ashbyhq.com/mistral.ai/ec418d5f-70f5-450e-a6db-dbb00e662b2f) | London | forward_deployed | flags: senior
+- **OpenAI** (T1): [Global Sales Program Manager (SMB Sales)](https://jobs.ashbyhq.com/openai/680833a1-01e4-4689-917c-71a4f00ff86c) | San Francisco | $198K - $220K | ai_ops | flags: manager
+- **OpenAI** (T1): [Model Safety Program Manager, User Safety & Risk Operations](https://jobs.ashbyhq.com/openai/4444d839-3f58-4369-a241-985acbbbf2f9) | San Francisco | $252K - $280K | ai_ops | flags: manager
+- **FAR.AI** (T2): [Staff Technical Writer](https://jobs.ashbyhq.com/far.ai/544abe12-1a7a-4759-abc0-b3bd33626645) | Remote (International) | $150K - $190K | writing | flags: staff
+- **Anduril** (T3): [Technical Writer - Undersea Systems](https://boards.greenhouse.io/andurilindustries/jobs/5294027007?gh_jid=5294027007) | Quincy, Massachusetts, United States | Quincy, MA (QCY-01) | writing
+- **Databricks** (T3): [Sr. Software Engineer - AI Gateway](https://databricks.com/company/careers/open-positions/job?gh_jid=8379331002) | New York City, New York | New York |  | flags: sr , sr.
+- **Databricks** (T3): [Staff Software Engineer - AI Gateway](https://databricks.com/company/careers/open-positions/job?gh_jid=8468436002) | New York |  | flags: staff
+- **Notion** (T3): [Forward Deployed Architect](https://jobs.ashbyhq.com/notion/7a044182-7787-47cd-b8eb-18ebf5642ed4) | London, United Kingdom | forward_deployed | flags: architect
 
 ## Manual watch (no public feed; check by hand)
 
