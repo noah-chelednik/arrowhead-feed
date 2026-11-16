@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-11-15
+# Arrowhead feed, 2026-11-16
 
-Run at 2026-11-15T16:41:35+00:00. Fetched 15473 postings from 137 boards. New this week: 1 primary, 0 secondary, 0 near misses.
+Run at 2026-11-16T19:55:13+00:00. Fetched 15423 postings from 137 boards. New this week: 1 primary, 11 secondary, 9 near misses.
 
 ## Boards that failed this run
 
@@ -9,17 +9,35 @@ Run at 2026-11-15T16:41:35+00:00. Fetched 15473 postings from 137 boards. New th
 ## New primary matches (family in title, in range)
 
 
-### Tier 1: Frontier lab
+### Tier 2: Lab vendor / eval / safety
 
-- **OpenAI** (T1): [Applied Scientist, Product Policy Research & Measurement](https://jobs.ashbyhq.com/openai/73875295-889e-4373-b20f-654e85c66ba4) | San Francisco | US - Remote | $347K - $385K | trust_safety, policy
+- **Snorkel AI** (T2): [Senior Manager, Forward Deployed Engineering](https://job-boards.greenhouse.io/snorkelai/jobs/6254371004) | New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote) | New York City | San Francisco | forward_deployed | flags: senior, manager
 
 ## New secondary matches (family only in the description)
 
-None.
+- **Anthropic** (T1): [Risk & Insurance Specialist](https://job-boards.greenhouse.io/anthropic/jobs/5432425008) | San Francisco, CA | New York City, NY | trust_safety
+- **Cohere** (T1): [Staff Software Engineer, Data Infrastructure](https://jobs.ashbyhq.com/cohere/c4192057-43fa-45c9-a40e-6f29131bf11d) | New York | $245K - $335K | evaluation, human_data | flags: staff
+- **OpenAI** (T1): [Deal Operations, AMER](https://jobs.ashbyhq.com/openai/6bddd87a-0aed-415e-86f0-eccb7dbd32f7) | New York City | $239K - $265K | evaluation
+- **Thinking Machines Lab** (T1): [Software Engineer, Frameworks & Libraries](https://jobs.ashbyhq.com/ThinkingMachines/3882fc2b-6d28-4498-b6e3-ef53e22f8f03) | San Francisco | New York | evaluation
+- **Prolific** (T2): [Product Lead (Generative Media AI)](https://job-boards.eu.greenhouse.io/prolific/jobs/5037021101) | Based within commutable distance of at least one of our global hubs (London, New York or San Francisco). | Prolific - Hybrid US | Prolific - Remote UK | evaluation, human_data | flags: lead
+- **Harvey** (T3): [Senior AI Enablement Engineer, GTM](https://jobs.ashbyhq.com/harvey/56357288-3ba6-4808-8121-becc6c1efe38) | New York | $153K - $210.5K | evaluation | flags: senior
+- **Harvey** (T3): [Senior AI Enablement Engineer, GTM](https://jobs.ashbyhq.com/harvey/d61a55d8-2480-40be-928d-e9f476ea76ce) | Remote | $153K - $210.5K | evaluation | flags: senior
+- **Legora** (T3): [Analyst Relations Specialist](https://jobs.ashbyhq.com/legora/aeb7fde9-ebb9-4056-a826-a34c1efc3267) | New York City | $175.1K - $206K | evaluation
+- **Modal** (T3): [Revenue Operations](https://jobs.ashbyhq.com/modal/0656b9d5-fea1-4838-a291-8e5316058319) | New York | $180K - $200K | evaluation
+- **Perplexity** (T3): [Member of Technical Staff (Cybersecurity Solutions Architect)](https://jobs.ashbyhq.com/Perplexity/5149f625-1c76-4ca1-b076-7b81ed23c758) | San Francisco | Remote (United States) | London | Belgrade | New York City | $250K - $350K | solutions | flags: staff, architect
+- **Perplexity** (T3): [Member of Technical Staff (Enterprise Security Engineer)](https://jobs.ashbyhq.com/Perplexity/4c316774-abea-47d9-b681-5fdc005e4229) | San Francisco | Remote (United States) | London | Belgrade | New York City | $250K - $350K | trust_safety | flags: staff
 
 ## Near misses (logged so the rules can be tuned)
 
-None.
+- **Mistral AI** (T1): [Applied AI, Technical Lead, Forward Deployed AI Engineer, Australia](https://jobs.ashbyhq.com/mistral.ai/7acbb74e-ca8e-44bb-8033-ca14f651dddc) | Sydney | forward_deployed | flags: lead
+- **OpenAI** (T1): [Partner Applied AI Engineer, AWS ](https://jobs.ashbyhq.com/openai/9635775d-18fa-47bb-9ede-9a4137618de0) | San Francisco | New York City | $197K - $278K | 
+- **OpenAI** (T1): [Technical Operations Analyst, Automation & Evaluations](https://jobs.ashbyhq.com/openai/696bb5ff-f840-4a5e-928f-e338b52b2014) | Dublin, Ireland | evaluation
+- **Reflection AI** (T1): [Member of Technical Staff - Pre-Training Evals Infra (Inference)](https://jobs.ashbyhq.com/reflectionai/9d237af4-40fe-42e5-a43f-bb221ad2a7b5) | Global Office | evaluation | flags: staff
+- **Thinking Machines Lab** (T1): [Software Engineer, Training Infrastructure](https://jobs.ashbyhq.com/ThinkingMachines/5b2ee0dc-0fe5-4c5d-806d-e171187e460e) | San Francisco | New York | 
+- **Thinking Machines Lab** (T1): [Technical Program Manager](https://jobs.ashbyhq.com/ThinkingMachines/5ddc26f7-f4f3-40c0-aa66-f0f04d51a218) | San Francisco | ai_ops | flags: manager
+- **MongoDB** (T3): [Program Manager](https://www.mongodb.com/careers/job/?gh_jid=8386495) | Gurugram | ai_ops | flags: manager
+- **Oscar Health** (T3): [Claims Processor I](https://oscarhealth.com/careers/jobs?gh_jid=8353050) | Remote | Remote (Arizona) | 
+- **Match Group** (T5): [Remediation Specialist](https://jobs.lever.co/matchgroup/5d3aa533-3a5f-478e-9713-71b0b4f7cfe8) | New York, New York | USD 31-37 per-hour-wage | 
 
 ## Manual watch (no public feed; check by hand)
 
