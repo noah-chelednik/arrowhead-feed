@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-11-25
+# Arrowhead feed, 2026-11-26
 
-Run at 2026-11-25T19:39:21+00:00. Fetched 15336 postings from 136 boards. New this week: 6 primary, 12 secondary, 14 near misses.
+Run at 2026-11-26T19:19:58+00:00. Fetched 15348 postings from 136 boards. New this week: 1 primary, 8 secondary, 5 near misses.
 
 ## Boards that failed this run
 
@@ -10,55 +10,28 @@ Run at 2026-11-25T19:39:21+00:00. Fetched 15336 postings from 136 boards. New th
 ## New primary matches (family in title, in range)
 
 
-### Tier 1: Frontier lab
-
-- **Anthropic** (T1): [Safeguards Enforcement Analyst, Targeting, Tracking & Surveillance](https://job-boards.greenhouse.io/anthropic/jobs/5494145008) | Boston, MA; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC | San Francisco, CA | trust_safety
-- **Reflection AI** (T1): [Deployment Strategist, U.S. Government](https://jobs.ashbyhq.com/reflectionai/0ceab79e-5d8c-40e1-9238-53b8bd9bbc82) | Washington, D.C. | forward_deployed
-
-### Tier 2: Lab vendor / eval / safety
-
-- **FAR.AI** (T2): [Governance Lead (Frontier Safety)](https://jobs.ashbyhq.com/far.ai/e003adfd-3208-4f07-b58b-c36a0f709de6) | Washington, DC | $200K - $275K | policy | flags: lead
-
 ### Tier 3: Applied AI / corridor employer
 
-- **Intercom** (T3): [Senior Forward Deployed Data Scientist](https://job-boards.greenhouse.io/intercom/jobs/8416797) | New York, New York | New York, NY | forward_deployed | flags: senior
-- **Intercom** (T3): [Senior Forward Deployed Product Manager (NYC)](https://job-boards.greenhouse.io/intercom/jobs/8417303) | New York, New York | Dublin, Ireland | London, England | San Francisco, CA | forward_deployed | flags: senior, manager
-
-### Tier 6: Policy / research / think tank
-
-- **SecureBio** (T6): [Data Scientist / Senior Data Scientist, AI Policy](https://jobs.ashbyhq.com/securebio/b645ce1e-7ed4-432d-aa91-cdd5da9527a9) | Remote | policy | flags: senior
+- **Datadog** (T3): [Senior Developer Advocate, OpenTelemetry](https://careers.datadoghq.com/detail/8418089/?gh_jid=8418089) | California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote | Remote - California | Remote - Massachusetts | Remote - New York | Remote - Washington | {'unit': 'USD', 'max_value': '215000.0', 'min_value': '172000.0'} | writing | flags: senior
 
 ## New secondary matches (family only in the description)
 
-- **Anthropic** (T1): [Engineering Manager, Cybersecurity Products](https://job-boards.greenhouse.io/anthropic/jobs/5494120008) | San Francisco, CA | New York City, NY | San Francisco, CA | evaluation | flags: manager
-- **Anthropic** (T1): [Engineering Manager, Labs](https://job-boards.greenhouse.io/anthropic/jobs/5369102008) | San Francisco, CA | New York City, NY | San Francisco, CA | evaluation | flags: manager
-- **Anthropic** (T1): [Manager, Compliance & Regulatory Operations](https://job-boards.greenhouse.io/anthropic/jobs/5489900008) | San Francisco, CA | New York City, NY | Washington, DC | New York City, NY | San Francisco, CA | Washington, D.C. | evaluation, trust_safety | flags: manager
-- **Cognition** (T3): [Strategy & Operations Manager, GTM](https://jobs.ashbyhq.com/cognition/a4797878-8027-4334-8cc3-dd553cf722c6) | San Francisco | New York City | evaluation | flags: manager
-- **CoreWeave (incl. Weights & Biases)** (T3): [Data Center Supply Chain Planning & Procurement Manager](https://coreweave.com/careers/job?4732151006&board=coreweave&gh_jid=4732151006) | Sunnyvale, CA / San Francisco, CA | US - Remote - California | trust_safety | flags: manager
-- **Klaviyo** (T3): [Engineering Manager - Applied AI](https://www.klaviyo.com/careers/jobs/8215592003?gh_jid=8215592003) | Boston, MA | Boston | evaluation | flags: manager
-- **Klaviyo** (T3): [Senior Software Engineer, Applied AI](https://www.klaviyo.com/careers/jobs/8215593003?gh_jid=8215593003) | Boston, MA | Boston | evaluation | flags: senior
-- **LangChain** (T3): [Partner and Services Operations Lead](https://jobs.ashbyhq.com/langchain/84ec39e7-d29c-4a9f-8fb3-667669a2f97f) | San Francisco, CA | New York, NY | $170K - $230K | evaluation, human_data | flags: lead
-- **MongoDB** (T3): [Account Development Representative](https://www.mongodb.com/careers/job/?gh_jid=7669637) | Tysons | evaluation
-- **Ramp** (T3): [People Strategy, M&A Lead](https://jobs.ashbyhq.com/ramp/ed41c87a-f944-447c-b1aa-7d8a2c005560) | New York, NY (HQ) | $200K - $275K | evaluation | flags: lead
-- **Spellbook** (T3): [Legal Solutions Architect, Post Sales](https://jobs.ashbyhq.com/spellbook.com/1c82192d-13da-4d13-a382-e62338e488e3) | Remote - British Columbia | CA$127.5K - CA$157K | solutions | flags: architect
-- **Tennr** (T3): [Senior ML Infrastructure Engineer](https://jobs.ashbyhq.com/tennr/f6252f64-3984-4c8b-a1fb-7fb156ec646c) | New York City Office | $200K - $220K | evaluation | flags: senior
+- **Welocalize** (T2): [English UK into US Automotive Terminologist](https://jobs.lever.co/weloglobal/8e9a79e5-0a2b-467b-b77a-326bc0da22d9) | New York City Metropolitan Area | Remote, Worldwide | evaluation, human_data
+- **Anduril** (T3): [Mechanical Thermal Analyst](https://boards.greenhouse.io/andurilindustries/jobs/5298599007?gh_jid=5298599007) | Reston, Virginia, United States | Reston, VA (NOVA-01) | trust_safety
+- **CoreWeave (incl. Weights & Biases)** (T3): [Senior Specialist Field Engineer - AI Training and HPC](https://coreweave.com/careers/job?4412177006&board=coreweave&gh_jid=4412177006) | Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA | Bellevue, WA | Livingston, NJ | Manhattan, NY | San Francisco, CA | Sunnyvale, CA | evaluation, trust_safety | flags: senior
+- **Datadog** (T3): [Enterprise Sales Engineer - Germany](https://careers.datadoghq.com/detail/8414434/?gh_jid=8414434) | Germany, Remote | Remote - Germany | evaluation
+- **Hex** (T3): [Sales Engineering Manager, Commercial](https://jobs.ashbyhq.com/hex/158fc2e0-f3f0-40f0-b120-ec3519646fd2) | Remote - US | $250K - $316K | evaluation | flags: manager
+- **Notion** (T3): [Staff Software Engineer, AI Agents](https://jobs.ashbyhq.com/notion/c777ed1e-e23f-4b76-bc21-039aaf06c1de) | San Francisco, California | New York, New York | evaluation | flags: staff
+- **OpenRouter** (T3): [Scaled Partner Development Manager, Provider Acceleration](https://jobs.ashbyhq.com/openrouter/aaedc311-8b0c-40a0-af13-df82ba10f6af) | Remote (US) | $180K - $220K | evaluation | flags: manager
+- **Perplexity** (T3): [Creator & Influencer Marketing Lead ](https://jobs.ashbyhq.com/Perplexity/9dfec7e8-33eb-490a-af21-263602426826) | San Francisco | New York City | $175K - $225K | evaluation | flags: lead
 
 ## Near misses (logged so the rules can be tuned)
 
-- **Anthropic** (T1): [Area Lead, Data Center Security Operations (NORAM - North East)](https://job-boards.greenhouse.io/anthropic/jobs/5491501008) | New York City, NY |  | flags: lead
-- **OpenAI** (T1): [Executive Business Partner, OpenAI for Government](https://jobs.ashbyhq.com/openai/c7af5de8-ecd3-4d0e-99fb-72a8d81111e3) | Washington, DC | $77.88 – $86.54 per hour • Offers Equity | 
-- **OpenAI** (T1): [Forward Deployed Engineer (FDE), Life Sciences - London](https://jobs.ashbyhq.com/openai/d2ab1c9b-5c0c-4b43-a7c3-c9301854c023) | London, UK | forward_deployed
-- **Braintrust** (T2): [Forward Deployed Engineer](https://jobs.ashbyhq.com/Braintrust/2fd567c7-e7b6-411e-a9e5-0dbbb70c7bb0) | San Francisco | forward_deployed
-- **Cognition** (T3): [Editorial](https://jobs.ashbyhq.com/cognition/45c7d9d7-73f7-4ed4-befa-d818df9d7ff7) | San Francisco | New York City | 
-- **Cognition** (T3): [Forward Deployed Engineer - Doha](https://jobs.ashbyhq.com/cognition/9fe1f2b9-8fda-4ae2-98c2-afbd670fb90e) | Doha | forward_deployed
-- **Cognition** (T3): [Forward Deployed Engineer - Dubai](https://jobs.ashbyhq.com/cognition/3e6e7519-b71a-45e9-a913-4a17d8741688) | Dubai | forward_deployed
-- **Cognition** (T3): [Forward Deployed Engineer - MENA](https://jobs.ashbyhq.com/cognition/0ad5c578-71c4-47aa-b0b3-6c79a6343c96) | Riyadh | forward_deployed
-- **CoreWeave (incl. Weights & Biases)** (T3): [Inventory Control Specialist - Miami, FL](https://coreweave.com/careers/job?4732156006&board=coreweave&gh_jid=4732156006) | Miami, FL | Miami, FL - DC | 
-- **Glean** (T3): [Technical Program Manager, LLM Infrastructure](https://job-boards.greenhouse.io/gleanwork/jobs/4757997005) | Mountain View, CA | ai_ops | flags: manager
-- **Intercom** (T3): [Senior Forward Deployed Data Scientist](https://job-boards.greenhouse.io/intercom/jobs/8416775) | Chicago, Illinois | Chicago, IL | forward_deployed | flags: senior
-- **Intercom** (T3): [Senior Forward Deployed Product Manager (Chicago)](https://job-boards.greenhouse.io/intercom/jobs/8417296) | Chicago, Illinois | Dublin, Ireland | London, England | San Francisco, CA | forward_deployed | flags: senior, manager
-- **Intercom** (T3): [Senior Forward Deployed Product Manager (London)](https://job-boards.greenhouse.io/intercom/jobs/8417286) | London, England | Dublin, Ireland | forward_deployed | flags: senior, manager
-- **Runway** (T3): [Research, Motion Designer](https://jobs.ashbyhq.com/runway-ml/08647ea7-af95-42cc-9e41-5cedba9c839e) | Remote | Seattle, WA | New York, NY | San Francisco, CA | $200K - $260K | 
+- **Welocalize** (T2): [Sterrennacht Bengali -Audio Transcription Rater](https://jobs.lever.co/weloglobal/2dc3096b-ad90-42af-a6c8-e2bae865c142) | India | USD 4-4 per-hour-wage | human_data
+- **Welocalize** (T2): [Sterrennacht Marathi -Audio Transcription Rater](https://jobs.lever.co/weloglobal/4dae8338-8a98-4586-8277-c4a1d972d8a4) | India | USD 4-4 per-hour-wage | human_data
+- **Welocalize** (T2): [Sterrennacht Tamil - Audio Transcription Rater](https://jobs.lever.co/weloglobal/c6c7037e-3580-465c-81ea-60177901e9cc) | India | USD 4-4 per-hour-wage | human_data
+- **Welocalize** (T2): [Sterrennacht Telugu - Audio Transcription Rater](https://jobs.lever.co/weloglobal/ac93b744-60d8-48a2-925b-bd96402ba37c) | India | USD 4-4 per-hour-wage | human_data
+- **Welocalize** (T2): [Sterrennacht Turkish - Audio Transcription Rater (Türkiye)](https://jobs.lever.co/weloglobal/0bcf689c-b1fd-4cb1-af73-1e4f6688ffa6) | India | USD 6-6 per-hour-wage | human_data
 
 ## Manual watch (no public feed; check by hand)
 
