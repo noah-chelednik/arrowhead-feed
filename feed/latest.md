@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-11-26
+# Arrowhead feed, 2026-11-27
 
-Run at 2026-11-26T19:19:58+00:00. Fetched 15348 postings from 136 boards. New this week: 1 primary, 8 secondary, 5 near misses.
+Run at 2026-11-27T19:14:06+00:00. Fetched 15344 postings from 136 boards. New this week: 1 primary, 2 secondary, 1 near misses.
 
 ## Boards that failed this run
 
@@ -10,28 +10,18 @@ Run at 2026-11-26T19:19:58+00:00. Fetched 15348 postings from 136 boards. New th
 ## New primary matches (family in title, in range)
 
 
-### Tier 3: Applied AI / corridor employer
+### Tier 1: Frontier lab
 
-- **Datadog** (T3): [Senior Developer Advocate, OpenTelemetry](https://careers.datadoghq.com/detail/8418089/?gh_jid=8418089) | California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote | Remote - California | Remote - Massachusetts | Remote - New York | Remote - Washington | {'unit': 'USD', 'max_value': '215000.0', 'min_value': '172000.0'} | writing | flags: senior
+- **OpenAI** (T1): [Program Manager, Recruiting Events](https://jobs.ashbyhq.com/openai/1f1ea997-283b-4d49-b25b-e8dbe2491938) | San Francisco | New York City | $170K - $190K | ai_ops | flags: manager
 
 ## New secondary matches (family only in the description)
 
-- **Welocalize** (T2): [English UK into US Automotive Terminologist](https://jobs.lever.co/weloglobal/8e9a79e5-0a2b-467b-b77a-326bc0da22d9) | New York City Metropolitan Area | Remote, Worldwide | evaluation, human_data
-- **Anduril** (T3): [Mechanical Thermal Analyst](https://boards.greenhouse.io/andurilindustries/jobs/5298599007?gh_jid=5298599007) | Reston, Virginia, United States | Reston, VA (NOVA-01) | trust_safety
-- **CoreWeave (incl. Weights & Biases)** (T3): [Senior Specialist Field Engineer - AI Training and HPC](https://coreweave.com/careers/job?4412177006&board=coreweave&gh_jid=4412177006) | Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA | Bellevue, WA | Livingston, NJ | Manhattan, NY | San Francisco, CA | Sunnyvale, CA | evaluation, trust_safety | flags: senior
-- **Datadog** (T3): [Enterprise Sales Engineer - Germany](https://careers.datadoghq.com/detail/8414434/?gh_jid=8414434) | Germany, Remote | Remote - Germany | evaluation
-- **Hex** (T3): [Sales Engineering Manager, Commercial](https://jobs.ashbyhq.com/hex/158fc2e0-f3f0-40f0-b120-ec3519646fd2) | Remote - US | $250K - $316K | evaluation | flags: manager
-- **Notion** (T3): [Staff Software Engineer, AI Agents](https://jobs.ashbyhq.com/notion/c777ed1e-e23f-4b76-bc21-039aaf06c1de) | San Francisco, California | New York, New York | evaluation | flags: staff
-- **OpenRouter** (T3): [Scaled Partner Development Manager, Provider Acceleration](https://jobs.ashbyhq.com/openrouter/aaedc311-8b0c-40a0-af13-df82ba10f6af) | Remote (US) | $180K - $220K | evaluation | flags: manager
-- **Perplexity** (T3): [Creator & Influencer Marketing Lead ](https://jobs.ashbyhq.com/Perplexity/9dfec7e8-33eb-490a-af21-263602426826) | San Francisco | New York City | $175K - $225K | evaluation | flags: lead
+- **Welocalize** (T2): [English to Spanish Latin America Automotive Linguist](https://jobs.lever.co/weloglobal/5777772e-c24b-4bee-9a77-c218d2605039) | Latin America | Remote, Worldwide | Remote | Remote - Europe | evaluation, human_data
+- **MongoDB** (T3): [Senior Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8419307) | Germany | Remote Germany | solutions | flags: senior, architect
 
 ## Near misses (logged so the rules can be tuned)
 
-- **Welocalize** (T2): [Sterrennacht Bengali -Audio Transcription Rater](https://jobs.lever.co/weloglobal/2dc3096b-ad90-42af-a6c8-e2bae865c142) | India | USD 4-4 per-hour-wage | human_data
-- **Welocalize** (T2): [Sterrennacht Marathi -Audio Transcription Rater](https://jobs.lever.co/weloglobal/4dae8338-8a98-4586-8277-c4a1d972d8a4) | India | USD 4-4 per-hour-wage | human_data
-- **Welocalize** (T2): [Sterrennacht Tamil - Audio Transcription Rater](https://jobs.lever.co/weloglobal/c6c7037e-3580-465c-81ea-60177901e9cc) | India | USD 4-4 per-hour-wage | human_data
-- **Welocalize** (T2): [Sterrennacht Telugu - Audio Transcription Rater](https://jobs.lever.co/weloglobal/ac93b744-60d8-48a2-925b-bd96402ba37c) | India | USD 4-4 per-hour-wage | human_data
-- **Welocalize** (T2): [Sterrennacht Turkish - Audio Transcription Rater (Türkiye)](https://jobs.lever.co/weloglobal/0bcf689c-b1fd-4cb1-af73-1e4f6688ffa6) | India | USD 6-6 per-hour-wage | human_data
+- **MongoDB** (T3): [Staff Forward Deployed AI Engineer](https://www.mongodb.com/careers/job/?gh_jid=8304154) | Bengaluru | Remote India | forward_deployed | flags: staff
 
 ## Manual watch (no public feed; check by hand)
 
