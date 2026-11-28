@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-11-27
+# Arrowhead feed, 2026-11-28
 
-Run at 2026-11-27T19:14:06+00:00. Fetched 15344 postings from 136 boards. New this week: 1 primary, 2 secondary, 1 near misses.
+Run at 2026-11-28T17:51:40+00:00. Fetched 15342 postings from 136 boards. New this week: 1 primary, 0 secondary, 0 near misses.
 
 ## Boards that failed this run
 
@@ -12,16 +12,15 @@ Run at 2026-11-27T19:14:06+00:00. Fetched 15344 postings from 136 boards. New th
 
 ### Tier 1: Frontier lab
 
-- **OpenAI** (T1): [Program Manager, Recruiting Events](https://jobs.ashbyhq.com/openai/1f1ea997-283b-4d49-b25b-e8dbe2491938) | San Francisco | New York City | $170K - $190K | ai_ops | flags: manager
+- **Cohere** (T1): [Technical Program Manager, Model Delivery](https://jobs.ashbyhq.com/cohere/d24de9b2-35b6-456a-843e-a9e01d2facf2) | Toronto | Canada | United States | New York | Montreal | $155K - $250K | ai_ops | flags: manager
 
 ## New secondary matches (family only in the description)
 
-- **Welocalize** (T2): [English to Spanish Latin America Automotive Linguist](https://jobs.lever.co/weloglobal/5777772e-c24b-4bee-9a77-c218d2605039) | Latin America | Remote, Worldwide | Remote | Remote - Europe | evaluation, human_data
-- **MongoDB** (T3): [Senior Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8419307) | Germany | Remote Germany | solutions | flags: senior, architect
+None.
 
 ## Near misses (logged so the rules can be tuned)
 
-- **MongoDB** (T3): [Staff Forward Deployed AI Engineer](https://www.mongodb.com/careers/job/?gh_jid=8304154) | Bengaluru | Remote India | forward_deployed | flags: staff
+None.
 
 ## Manual watch (no public feed; check by hand)
 
