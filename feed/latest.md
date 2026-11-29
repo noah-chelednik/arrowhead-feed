@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-11-28
+# Arrowhead feed, 2026-11-29
 
-Run at 2026-11-28T17:51:40+00:00. Fetched 15342 postings from 136 boards. New this week: 1 primary, 0 secondary, 0 near misses.
+Run at 2026-11-29T18:22:49+00:00. Fetched 15344 postings from 136 boards. New this week: 0 primary, 0 secondary, 1 near misses.
 
 ## Boards that failed this run
 
@@ -9,10 +9,7 @@ Run at 2026-11-28T17:51:40+00:00. Fetched 15342 postings from 136 boards. New th
 
 ## New primary matches (family in title, in range)
 
-
-### Tier 1: Frontier lab
-
-- **Cohere** (T1): [Technical Program Manager, Model Delivery](https://jobs.ashbyhq.com/cohere/d24de9b2-35b6-456a-843e-a9e01d2facf2) | Toronto | Canada | United States | New York | Montreal | $155K - $250K | ai_ops | flags: manager
+None.
 
 ## New secondary matches (family only in the description)
 
@@ -20,7 +17,7 @@ None.
 
 ## Near misses (logged so the rules can be tuned)
 
-None.
+- **Cohere** (T1): [Government Affairs Lead – Germany (Berlin‑Based)](https://jobs.ashbyhq.com/cohere/1f084b11-4176-487b-ad1a-6c9e5c258f3f) | Berlin | policy | flags: lead
 
 ## Manual watch (no public feed; check by hand)
 

@@ -1,15 +1,15 @@
 {
- "run_at": "2026-11-28T17:51:40+00:00",
- "date": "2026-11-28",
- "file_stem": "2026-11-28",
+ "run_at": "2026-11-29T18:22:49+00:00",
+ "date": "2026-11-29",
+ "file_stem": "2026-11-29",
  "companies_fetched": 136,
- "postings_fetched": 15342,
+ "postings_fetched": 15344,
  "counts": {
   "Anthropic": 634,
-  "OpenAI": 876,
+  "OpenAI": 877,
   "xAI": 300,
   "Mistral AI": 268,
-  "Cohere": 121,
+  "Cohere": 122,
   "Thinking Machines Lab": 60,
   "Reflection AI": 41,
   "Nous Research": 14,
@@ -21,7 +21,7 @@
   "Scale AI": 158,
   "Surge AI": 36,
   "Mercor": 107,
-  "Handshake AI": 71,
+  "Handshake AI": 69,
   "Invisible Technologies": 19,
   "Turing": 31,
   "Labelbox (Alignerr)": 13,
@@ -50,7 +50,7 @@
   "Legora": 332,
   "Hebbia": 23,
   "Rogo": 100,
-  "Tennr": 24,
+  "Tennr": 23,
   "EvenUp": 46,
   "Spellbook": 26,
   "Ironclad": 22,
@@ -88,9 +88,9 @@
   "Anduril": 2598,
   "Datadog": 392,
   "MongoDB": 424,
-  "Databricks": 888,
+  "Databricks": 889,
   "CoreWeave (incl. Weights & Biases)": 317,
-  "Elastic": 371,
+  "Elastic": 376,
   "LangChain": 100,
   "Together AI": 80,
   "Fireworks AI": 103,
@@ -107,7 +107,7 @@
   "SambaNova": 90,
   "Fivetran (incl. dbt Labs)": 200,
   "Figma": 140,
-  "Toast": 298,
+  "Toast": 296,
   "Klaviyo": 124,
   "Headway": 87,
   "Oscar Health": 178,
@@ -121,7 +121,7 @@
   "Vox Media": 23,
   "Khan Academy": 5,
   "Spotify": 98,
-  "Pinterest": 165,
+  "Pinterest": 164,
   "Reddit": 149,
   "Discord": 30,
   "Match Group": 73,
@@ -146,31 +146,31 @@
   "Norm Ai": "ashby board not found: norm-ai",
   "Primer AI": "failed after 3 attempts: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/primerai/jobs?content=true"
  },
- "new_primary": [
+ "new_primary": [],
+ "new_secondary": [],
+ "new_near_misses": [
   {
-   "key": "ashby:cohere:d24de9b2-35b6-456a-843e-a9e01d2facf2",
+   "key": "ashby:cohere:1f084b11-4176-487b-ad1a-6c9e5c258f3f",
    "company": "Cohere",
    "tier": 1,
-   "title": "Technical Program Manager, Model Delivery",
-   "url": "https://jobs.ashbyhq.com/cohere/d24de9b2-35b6-456a-843e-a9e01d2facf2",
-   "location": "Toronto | Canada | United States | New York | Montreal",
+   "title": "Government Affairs Lead – Germany (Berlin‑Based)",
+   "url": "https://jobs.ashbyhq.com/cohere/1f084b11-4176-487b-ad1a-6c9e5c258f3f",
+   "location": "Berlin",
    "remote": true,
-   "department": "Product & Design, Engineering Program Management",
-   "pay": "$155K - $250K",
-   "posted": "2026-11-27",
+   "department": "Government & Public Policy, Government & Public Policy",
+   "pay": "",
+   "posted": "2026-11-29",
    "families": [
-    "ai_ops"
+    "policy"
    ],
    "secondary": [],
-   "location_class": "corridor",
+   "location_class": "exception",
    "seniority_flags": [
-    "manager"
+    "lead"
    ],
    "excluded_by": null
   }
  ],
- "new_secondary": [],
- "new_near_misses": [],
  "manual_watch": [
   {
    "name": "Google DeepMind",
