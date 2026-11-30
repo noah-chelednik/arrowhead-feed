@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-11-29
+# Arrowhead feed, 2026-11-30
 
-Run at 2026-11-29T18:22:49+00:00. Fetched 15344 postings from 136 boards. New this week: 0 primary, 0 secondary, 1 near misses.
+Run at 2026-11-30T22:58:52+00:00. Fetched 15240 postings from 136 boards. New this week: 7 primary, 14 secondary, 6 near misses.
 
 ## Boards that failed this run
 
@@ -9,15 +9,51 @@ Run at 2026-11-29T18:22:49+00:00. Fetched 15344 postings from 136 boards. New th
 
 ## New primary matches (family in title, in range)
 
-None.
+
+### Tier 2: Lab vendor / eval / safety
+
+- **Handshake AI** (T2): [Strategic Projects Lead, Professional](https://jobs.ashbyhq.com/handshake/500b6646-6579-44bb-b059-dcbe0fb50193) | San Francisco, CA | New York, NY | $160K | ai_ops | flags: lead
+
+### Tier 3: Applied AI / corridor employer
+
+- **Abridge** (T3): [Member of Technical Staff, Machine Learning Evaluation Platform](https://jobs.ashbyhq.com/Abridge/51aee462-8530-4d65-b700-e41e5b14b8af) | SF Office | NYC Office | $221K - $260K | evaluation | flags: staff
+- **Anduril** (T3): [2027 New Grad Optical Engineer](https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007) | Waltham, Massachusetts, United States | Waltham, MA (WMA-01) | early_career
+- **Palantir** (T3): [Talent Program Manager](https://jobs.lever.co/palantir/ac42f0dd-c4df-44c9-895a-773f698a5c49) | Washington, D.C. | ai_ops | flags: manager
+- **Perplexity** (T3): [Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)](https://jobs.ashbyhq.com/Perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0) | San Francisco | Washington D.C. | $220K - $405K | policy | flags: staff
+
+### Tier 6: Policy / research / think tank
+
+- **Schmidt Sciences** (T6): [Science Associate, AI and Advanced Computing](https://jobs.lever.co/schmidt-entities/24f43b26-bafa-470a-9819-9b1c826a956e) | New York, NY | USD 170,000-225,000 per-year-salary | early_career
+
+### Tier 8: Academic / library / digital humanities
+
+- **ITHAKA (JSTOR)** (T8): [Program Manager, Credit Mobility](https://www.ithaka.org/job/4759130005?gh_jid=4759130005) | Remote within the Continental United States | Michigan | New York | Remote | ai_ops | flags: manager
 
 ## New secondary matches (family only in the description)
 
-None.
+- **Mistral AI** (T1): [Applied AI Engineer, Prototyping, New York](https://jobs.ashbyhq.com/mistral.ai/b7384773-a966-48ef-a92c-b64b6f70fd90) | New York | evaluation
+- **Prime Intellect** (T1): [Member of Technical Staff - Product Engineering](https://jobs.ashbyhq.com/PrimeIntellect/c1a0bffe-c8cb-4bf1-b4ed-6f7eb0281183) | San Francisco | Remote | evaluation | flags: staff
+- **Abridge** (T3): [Member of Technical Staff, Machine Learning Agent Platform](https://jobs.ashbyhq.com/Abridge/bc0ae33d-ed6e-406a-ad22-b9aa5c6e7fca) | SF Office | NYC Office | $221K - $260K | evaluation | flags: staff
+- **Abridge** (T3): [Senior Product Marketer](https://jobs.ashbyhq.com/Abridge/5d36dea3-34ea-4da2-b087-836b4f1f69d5) | SF Office | NYC Office | $156K - $180K | evaluation | flags: senior
+- **Databricks** (T3): [Solutions Architect (Pre-sales) - Kansai Region](https://databricks.com/company/careers/open-positions/job?gh_jid=8937336002) | Remote - Japan | Tokyo, Japan | solutions | flags: architect
+- **ElevenLabs** (T3): [Global Banking & Financial Services Industry Lead](https://jobs.ashbyhq.com/ElevenLabs/8087977b-f97b-489e-b144-c9444e3d04ad) | United States | Ireland | Dublin | New York | Warsaw | United Kingdom | London | San Francisco | evaluation | flags: lead
+- **ElevenLabs** (T3): [Global Healthcare Industry Lead](https://jobs.ashbyhq.com/ElevenLabs/0a4415c0-d16e-4ae2-9e65-1c77f9dbdedf) | United States | Ireland | Dublin | New York | Warsaw | United Kingdom | London | San Francisco | evaluation | flags: lead
+- **Ironclad** (T3): [Senior GTM Systems Manager](https://jobs.ashbyhq.com/ironcladhq/4f4f88a6-6cca-49bb-b988-b0130930db52) | San Francisco | New York City | $160K - $200K | human_data | flags: senior, manager
+- **Legora** (T3): [Partner Manager, Cloud & AI Partnerships](https://jobs.ashbyhq.com/legora/ddbb7481-f5d5-497a-9956-2742da68fe2d) | New York City | $204K - $240K | evaluation | flags: manager
+- **Legora** (T3): [Solutions Architect - NYC ](https://jobs.ashbyhq.com/legora/e87743c2-d68f-4217-ac2c-093845076b1d) | New York City | $190K - $240K | solutions | flags: architect
+- **MongoDB** (T3): [Senior Pre-Sales Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=7409331) | Boston | solutions | flags: senior, architect
+- **Rogo** (T3): [Product Manager | Data](https://jobs.ashbyhq.com/Rogo/2fe53981-d993-440f-b71e-2d9f7d6c46c6) | New York City | London | San Francisco | $190K - $300K | evaluation | flags: manager
+- **Rogo** (T3): [Product Manager | Growth](https://jobs.ashbyhq.com/Rogo/4e79d956-3dad-4874-8967-80a5a29b2e03) | New York City | London | San Francisco | $190K - $300K | evaluation | flags: manager
+- **Together AI** (T3): [Technical Support Engineering Manager - India](https://job-boards.greenhouse.io/togetherai/jobs/5311313007) | Pune or Bangalore, India | Remote | evaluation | flags: manager
 
 ## Near misses (logged so the rules can be tuned)
 
-- **Cohere** (T1): [Government Affairs Lead – Germany (Berlin‑Based)](https://jobs.ashbyhq.com/cohere/1f084b11-4176-487b-ad1a-6c9e5c258f3f) | Berlin | policy | flags: lead
+- **Mistral AI** (T1): [Model Behavior Architect, Safety](https://jobs.ashbyhq.com/mistral.ai/87e4c273-588f-46b6-a050-12918ad8a8e9) | Paris | London | evaluation | flags: architect
+- **Apollo Research** (T2): [Research Operations Manager](https://jobs.lever.co/apolloresearch/3e2b7ed0-ccc6-47f7-814b-43c9ce51888e) | London & San Francisco | ai_ops | flags: manager
+- **C3 AI** (T3): [Senior Forward Deployed Engineer (Redwood City)](https://c3.ai/job-description/8965753002?gh_jid=8965753002) | Redwood City, California, United States | Redwood City, California | forward_deployed | flags: senior
+- **MongoDB** (T3): [Staff Data Product Manager, Finance](https://www.mongodb.com/careers/job/?gh_jid=8397111) | New York City; Palo Alto | New York City | {'unit': 'USD', 'max_value': '270000.0', 'min_value': '189000.0'} |  | flags: staff, manager
+- **Reddit** (T5): [Engineering Manager, Brand Safety & Verification](https://job-boards.greenhouse.io/reddit/jobs/8329520) | Remote - United States |  | flags: manager
+- **Roblox** (T5): [Safety Threat Investigator](https://careers.roblox.com/jobs/8411939?gh_jid=8411939) | San Mateo, CA, United States | San Mateo, CA | trust_safety
 
 ## Manual watch (no public feed; check by hand)
 
