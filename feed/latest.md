@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-12-05
+# Arrowhead feed, 2026-12-06
 
-Run at 2026-12-05T18:30:21+00:00. Fetched 14885 postings from 134 boards. New this week: 7 primary, 9 secondary, 3 near misses.
+Run at 2026-12-06T18:22:02+00:00. Fetched 14884 postings from 134 boards. New this week: 0 primary, 0 secondary, 0 near misses.
 
 ## Boards that failed this run
 
@@ -11,37 +11,15 @@ Run at 2026-12-05T18:30:21+00:00. Fetched 14885 postings from 134 boards. New th
 
 ## New primary matches (family in title, in range)
 
-
-### Tier 1: Frontier lab
-
-- **Anthropic** (T1): [Product Policy Manager, Technical Policy](https://job-boards.greenhouse.io/anthropic/jobs/5499871008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | San Francisco, CA | trust_safety, policy | flags: manager
-- **Anthropic** (T1): [Red Team Engineer, Safeguards](https://job-boards.greenhouse.io/anthropic/jobs/5501564008) | San Francisco, CA | New York City, NY | San Francisco, CA | evaluation, trust_safety
-- **Anthropic** (T1): [Safeguards Enforcement Analyst, Child Safety Evaluations](https://job-boards.greenhouse.io/anthropic/jobs/5498587008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | San Francisco, CA | evaluation, trust_safety
-- **Anthropic** (T1): [Safeguards Enforcement Analyst, Elections](https://job-boards.greenhouse.io/anthropic/jobs/5503213008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | San Francisco, CA | trust_safety
-- **Anthropic** (T1): [Safeguards Enforcement Lead, Integrity & Authenticity](https://job-boards.greenhouse.io/anthropic/jobs/5503211008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | San Francisco, CA | trust_safety | flags: lead
-- **OpenAI** (T1): [Strategic Intelligence Analyst, Model Behavior and Alignment](https://jobs.ashbyhq.com/openai/5fe183f5-e5cc-45e3-940f-b7ad4b207c18) | San Francisco | New York City | Washington, DC | $288K - $320K | evaluation
-
-### Tier 3: Applied AI / corridor employer
-
-- **CoreWeave (incl. Weights & Biases)** (T3): [Staff Technical Program Manager, SaaS & AI Product Compliance](https://coreweave.com/careers/job?4734109006&board=coreweave&gh_jid=4734109006) | Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA | Bellevue, WA | Livingston, NJ | Manhattan, NY | Sunnyvale, CA | ai_ops | flags: staff, manager
+None.
 
 ## New secondary matches (family only in the description)
 
-- **Anthropic** (T1): [Offensive Hardware Security Engineer, Platform Security](https://job-boards.greenhouse.io/anthropic/jobs/5501536008) | New York City, NY; San Francisco, CA; Seattle, WA | San Francisco, CA | trust_safety
-- **OpenAI** (T1): [Strategic Intelligence Analyst, Weapons and Violent Activities](https://jobs.ashbyhq.com/openai/01544f6d-d9df-4c89-8e82-3e096db4a48b) | San Francisco | New York City | Washington, DC | $198K - $320K | evaluation, trust_safety
-- **Baseten** (T3): [Systems Engineer, Fleet Infrastructure](https://jobs.ashbyhq.com/baseten/3911c239-deab-42e3-b435-eb983ffa11b4) | San Francisco | Remote | Toronto | New York | Montreal | Seattle | $200K - $300K | evaluation
-- **Datadog** (T3): [Regional Manager, Sales Engineering - Key Accounts (Central)](https://careers.datadoghq.com/detail/8443249/?gh_jid=8443249) | Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote | Remote - Illinois | Remote - Iowa | Remote - Minnesota | Remote - Missouri | Remote - Tennessee | Remote - Texas | Remote - Wisconsin | {'unit': 'USD', 'max_value': '200000.0', 'min_value': '150000.0'} | evaluation, human_data | flags: manager
-- **Datadog** (T3): [Senior Sales Engineer - Key Accounts](https://careers.datadoghq.com/detail/8443242/?gh_jid=8443242) | Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote | Remote - Illinois | Remote - Iowa | Remote - Minnesota | Remote - Missouri | Remote - Tennessee | Remote - Texas | Remote - Wisconsin | {'unit': 'USD', 'max_value': '198000.0', 'min_value': '149000.0'} | evaluation | flags: senior
-- **Duolingo** (T3): [Staff Product Manager, Conversational AI](https://careers.duolingo.com/jobs/8973067002?gh_jid=8973067002) | New York, NY; Pittsburgh, PA | New York, NY | Pittsburgh, PA | evaluation | flags: staff, manager
-- **MongoDB** (T3): [Senior Financial Analyst](https://www.mongodb.com/careers/job/?gh_jid=8393141) | Austin; New York City; Palo Alto | New York City | {'unit': 'USD', 'max_value': '140000.0', 'min_value': '98000.0'} | evaluation | flags: senior
-- **Replit** (T3): [Senior Field & Event Marketing Manager](https://jobs.ashbyhq.com/replit/673adeda-0d98-47a2-b737-071b2382d86b) | Remote - US | $150K - $180K | evaluation | flags: senior, manager
-- **Vercel** (T3): [Marketing Operations Manager](https://job-boards.greenhouse.io/vercel/jobs/6280828004) | Hybrid - San Francisco, New York City, Austin | Office - San Francisco | human_data | flags: manager
+None.
 
 ## Near misses (logged so the rules can be tuned)
 
-- **Baseten** (T3): [Forward Deployed Engineer](https://jobs.ashbyhq.com/baseten/f4a37be3-ae24-43ba-9d98-f45e12a4a685) | London | £155,250 - £222,250 | forward_deployed
-- **MongoDB** (T3): [Associate Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8447084) | Dublin, Ireland | Dublin | early_career | flags: architect
-- **Notion** (T3): [Program Manager, Digital and Scaled Outcomes (Customer Success)](https://jobs.ashbyhq.com/notion/1c58623e-73f8-43c7-a342-1475c2eab7af) | San Francisco, California | ai_ops | flags: manager
+None.
 
 ## Manual watch (no public feed; check by hand)
 
