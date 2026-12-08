@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-12-07
+# Arrowhead feed, 2026-12-08
 
-Run at 2026-12-07T23:26:49+00:00. Fetched 14841 postings from 134 boards. New this week: 5 primary, 16 secondary, 15 near misses.
+Run at 2026-12-08T21:38:16+00:00. Fetched 14822 postings from 134 boards. New this week: 5 primary, 18 secondary, 8 near misses.
 
 ## Boards that failed this run
 
@@ -14,51 +14,52 @@ Run at 2026-12-07T23:26:49+00:00. Fetched 14841 postings from 134 boards. New th
 
 ### Tier 1: Frontier lab
 
-- **Anthropic** (T1): [Forward Deployed Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5302966008) | New York City, NY; San Francisco, CA; Seattle, WA | San Francisco, CA | forward_deployed
+- **Anthropic** (T1): [Staff+ Software Engineer, Safeguards Model Releases](https://job-boards.greenhouse.io/anthropic/jobs/5505736008) | New York City, NY; San Francisco, CA; Seattle, WA | San Francisco, CA | trust_safety | flags: staff
+- **Anthropic** (T1): [Technical Solutions Specialist, Data Operations ](https://job-boards.greenhouse.io/anthropic/jobs/5504612008) | New York City, NY; San Francisco, CA | New York City, NY | San Francisco, CA | human_data
+
+### Tier 2: Lab vendor / eval / safety
+
+- **Gray Swan AI** (T2): [Technical Program Manager ](https://jobs.ashbyhq.com/Gray%20Swan%20AI/13a9f3c3-68ee-4c3a-b1fc-8a3ee617fca8) | Remote U.S. or Pittsburgh, PA | $165K - $205K | ai_ops | flags: manager
 
 ### Tier 3: Applied AI / corridor employer
 
-- **Databricks** (T3): [Senior Forward Deployed Engineer (Retail)](https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002) | Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Connecticut; Dallas, Texas; Denver, Colorado; Detroit, Michigan; Florida, United States; Indiana; Kansas City, Missouri; Los Angeles, California; Minnesota; Nevada; New Jersey; New Mexico; New York City, New York; Ohio; Phoenix, Arizona; San Francisco, California; Wisconsin | Remote - California | forward_deployed | flags: senior
-- **Datadog** (T3): [Program Manager - Technical Solutions Enablement](https://careers.datadoghq.com/detail/8448593/?gh_jid=8448593) | New York, New York, USA | New York | San Francisco | {'unit': 'USD', 'max_value': '118000.0', 'min_value': '89000.0'} | ai_ops | flags: manager
-- **MongoDB** (T3): [Associate Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8443438) | Austin; Boston | early_career | flags: architect
-- **MongoDB** (T3): [Senior Program Manager](https://www.mongodb.com/careers/job/?gh_jid=8412225) | California | Remote California | ai_ops | flags: senior, manager
+- **Databricks** (T3): [AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)](https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002) | Maryland; Virginia; Washington, D.C. | Remote - California | forward_deployed
+
+### Tier 6: Policy / research / think tank
+
+- **CSIS** (T6): [Fellow, Critical Minerals Security Program](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4519072009) | Washington, D.C. | Senior Staff (Fellow and above) | early_career
 
 ## New secondary matches (family only in the description)
 
-- **Anthropic** (T1): [Product Engineer, Finetuning ](https://job-boards.greenhouse.io/anthropic/jobs/5503755008) | New York City, NY; San Francisco, CA; Seattle, WA | New York City, NY | evaluation
-- **Anthropic** (T1): [Research Engineer, Visual Safety](https://job-boards.greenhouse.io/anthropic/jobs/5503602008) | New York City, NY; San Francisco, CA; Seattle, WA | San Francisco, CA | evaluation, human_data, trust_safety
-- **Cohere** (T1): [People Operations Generalist](https://jobs.ashbyhq.com/cohere/9635da1d-2fb1-4738-818c-89d4d472dd15) | Toronto | New York | Washington, DC | $95K - $125K | trust_safety
-- **Liquid AI** (T1): [Member of Technical Staff - Multi-Modal Research & Engineering](https://jobs.ashbyhq.com/liquid-ai/6d2abd69-48aa-4e2f-86cc-f9ff16e2b8a6) | San Francisco | Boston | New York | Seattle | evaluation, human_data | flags: staff
-- **OpenAI** (T1): [Geotechnical Engineer, Data Center Development](https://jobs.ashbyhq.com/openai/a10e9a97-90e5-4dc0-8c0e-17e1cfbeb6f9) | US - Remote | $257K - $285K | evaluation
-- **Turing** (T2): [AI Engagement Lead (Enterprise AI Daniel)](https://job-boards.greenhouse.io/turing/jobs/6282761004) | Los Angeles, California, United States | New York | United States | evaluation | flags: lead
-- **Anduril** (T3): [Production Operations Analyst](https://boards.greenhouse.io/andurilindustries/jobs/5315926007?gh_jid=5315926007) | Waltham, Massachusetts, United States | Waltham, MA (WMA-01) | trust_safety
-- **Datadog** (T3): [Senior Sales Engineer - Majors](https://careers.datadoghq.com/detail/8433689/?gh_jid=8433689) | Mexico, Remote | Remote - Mexico | evaluation | flags: senior
-- **Harvey** (T3): [Staff Product Security Engineer](https://jobs.ashbyhq.com/harvey/17c2e1da-6d41-42b8-80c6-3043685209ee) | New York | $220K - $330K | trust_safety | flags: staff
-- **Klaviyo** (T3): [Senior Product Marketing Manager, AI - Composer](https://www.klaviyo.com/careers/jobs/8225566003?gh_jid=8225566003) | Boston, MA | Boston | evaluation | flags: senior, manager
-- **MongoDB** (T3): [Advisory Solutions Architect, Public Sector](https://www.mongodb.com/careers/job/?gh_jid=8446433) | Tysons | solutions | flags: architect
-- **MongoDB** (T3): [Growth Marketing Manager](https://www.mongodb.com/careers/job/?gh_jid=8265960) | United States | New York City | {'unit': 'USD', 'max_value': '135000.0', 'min_value': '94000.0'} | evaluation | flags: manager
-- **MongoDB** (T3): [Growth Marketing Manager](https://www.mongodb.com/careers/job/?gh_jid=8265973) | Toronto | New York City | {'unit': 'USD', 'max_value': '135000.0', 'min_value': '94000.0'} | evaluation | flags: manager
-- **MongoDB** (T3): [Senior Information Security Analyst](https://www.mongodb.com/careers/job/?gh_jid=8438104) | Ireland | Remote Ireland | evaluation, trust_safety | flags: senior
-- **MongoDB** (T3): [Senior Solutions Architect, Public Sector](https://www.mongodb.com/careers/job/?gh_jid=8439327) | Tysons | solutions | flags: senior, architect
-- **SambaNova** (T3): [Ecosystem Partnership Manager](https://sambanova.ai/sambanova-available-positions/?gh_jid=6282590004) | Remote - US | evaluation | flags: manager
+- **Anthropic** (T1): [Engineering Manager, Commerce Platform](https://job-boards.greenhouse.io/anthropic/jobs/5504497008) | New York City, NY; San Francisco, CA; Seattle, WA | New York City, NY | evaluation | flags: manager
+- **Anthropic** (T1): [Product Manager, Platform Intelligence](https://job-boards.greenhouse.io/anthropic/jobs/5504571008) | San Francisco, CA | New York City, NY | San Francisco, CA | evaluation, trust_safety | flags: manager
+- **Anthropic** (T1): [Security Technology Consultant](https://job-boards.greenhouse.io/anthropic/jobs/5501601008) | Remote-Friendly (Travel Required), United States | Remote-Friendly US (Travel Required) | evaluation
+- **Anthropic** (T1): [Staff+ Software Engineer, Multi-Agent Systems](https://job-boards.greenhouse.io/anthropic/jobs/5505465008) | New York City, NY; San Francisco, CA; Seattle, WA | New York City, NY | San Francisco, CA | evaluation | flags: staff
+- **OpenAI** (T1): [GTM Strategy & Operations – Specialist Ops Manager](https://jobs.ashbyhq.com/openai/dba4155b-700d-43da-b838-57e7d551f8c0) | San Francisco | New York City | $239K - $265K | evaluation | flags: manager
+- **Scale AI** (T2): [Site Reliability Engineer, Infrastructure & Security](https://job-boards.greenhouse.io/scaleai/jobs/4761821005) | Washington, DC | human_data
+- **Anduril** (T3): [Senior Financial Analyst, Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5313680007?gh_jid=5313680007) | Washington, District of Columbia, United States | Costa Mesa, CA (OC-00) | trust_safety | flags: senior
+- **Anduril** (T3): [Senior Financial Analyst, Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5313681007?gh_jid=5313681007) | Seattle, Washington, United States | Costa Mesa, CA (OC-00) | trust_safety | flags: senior
+- **Datadog** (T3): [Enterprise Sales Engineer - Benelux](https://careers.datadoghq.com/detail/8443478/?gh_jid=8443478) | The Netherlands, Remote | Amsterdam | evaluation
+- **Glean** (T3): [Strategic Solutions Engineer, East](https://job-boards.greenhouse.io/gleanwork/jobs/4761392005) | Remote - US | solutions
+- **Legora** (T3): [Manager, SMB ](https://jobs.ashbyhq.com/legora/c049f499-b8e4-46f6-85c7-0cae93548c9c) | New York City | $212K - $250K | evaluation | flags: manager
+- **MongoDB** (T3): [Financial Analyst, P&T](https://www.mongodb.com/careers/job/?gh_jid=8462952) | New York City | {'unit': 'USD', 'max_value': '115000.0', 'min_value': '80000.0'} | evaluation
+- **MongoDB** (T3): [Manager, FP&A Systems (Pigment)](https://www.mongodb.com/careers/job/?gh_jid=8462970) | United States | New York City | {'unit': 'USD', 'max_value': '180000.0', 'min_value': '126000.0'} | evaluation | flags: manager
+- **MongoDB** (T3): [Senior Financial Analyst](https://www.mongodb.com/careers/job/?gh_jid=8462999) | Austin; New York City; Palo Alto | New York City | {'unit': 'USD', 'max_value': '140000.0', 'min_value': '98000.0'} | evaluation | flags: senior
+- **MongoDB** (T3): [Senior Financial Analyst](https://www.mongodb.com/careers/job/?gh_jid=8463001) | New York City | {'unit': 'USD', 'max_value': '140000.0', 'min_value': '98000.0'} | evaluation | flags: senior
+- **MongoDB** (T3): [Senior Financial Analyst](https://www.mongodb.com/careers/job/?gh_jid=8462996) | Austin; New York City; Palo Alto; San Francisco | New York City | {'unit': 'USD', 'max_value': '140000.0', 'min_value': '98000.0'} | evaluation | flags: senior
+- **MongoDB** (T3): [Senior Solutions Architect, Public Sector](https://www.mongodb.com/careers/job/?gh_jid=8463012) | Tysons | solutions | flags: senior, architect
+- **Suno** (T3): [Machine Learning Scientist](https://jobs.ashbyhq.com/suno/f2f03ea8-18e1-460a-acae-4390ebe51771) | Boston | San Francisco | $207,454 - $394,800 | evaluation
 
 ## Near misses (logged so the rules can be tuned)
 
-- **Anthropic** (T1): [Area Lead, Data Center Security - (Texas East)](https://job-boards.greenhouse.io/anthropic/jobs/5499504008) | Dallas, TX | Remote-Friendly US (Travel Required) |  | flags: lead
-- **Mistral AI** (T1): [STEM Data Quality Analyst](https://jobs.ashbyhq.com/mistral.ai/c65f5951-59cd-4aa9-af63-62621b4ea323) | Paris | evaluation, human_data
-- **Vals AI** (T2): [Platform Engineer (Early Career)](https://jobs.ashbyhq.com/vals-ai/9cccd88a-e87d-46cc-ad09-cd5d039ff742) | San Francisco | $120K - $165K | early_career
-- **Welocalize** (T2): [Artemis AI Data Rater - Japanese](https://jobs.lever.co/weloglobal/ac031b97-a833-468a-9b52-d0e7e011d9a0) | Japan | USD 13-13 per-hour-wage | human_data
-- **Welocalize** (T2): [Associate Quality Analyst - Generative AI Data Quality](https://jobs.lever.co/weloglobal/d8208bab-7623-4110-a138-4425871373aa) | Mexico | evaluation, human_data, early_career
-- **Welocalize** (T2): [Senior Quality Analyst - Generative AI](https://jobs.lever.co/weloglobal/26fb78ea-a8e2-49a3-a877-b6bfab61e47e) | United States | evaluation | flags: senior
-- **Anduril** (T3): [Lead Technical Writer, Maritime & Undersea Systems](https://boards.greenhouse.io/andurilindustries/jobs/5318967007?gh_jid=5318967007) | Costa Mesa, California, United States | Santa Ana, CA (OC-32) | writing | flags: lead
-- **Anduril** (T3): [Senior Technical Writer ](https://boards.greenhouse.io/andurilindustries/jobs/5318984007?gh_jid=5318984007) | Costa Mesa, California, United States | Santa Ana, CA (OC-32) | writing | flags: senior
-- **Anduril** (T3): [Senior Technical Writer, Warfighter Systems](https://boards.greenhouse.io/andurilindustries/jobs/5318994007?gh_jid=5318994007) | Costa Mesa, California, United States | Santa Ana, CA (OC-32) | writing | flags: senior
-- **Anduril** (T3): [Technical Writer, Advanced Effects Missiles](https://boards.greenhouse.io/andurilindustries/jobs/5318972007?gh_jid=5318972007) | Costa Mesa, California, United States | Santa Ana, CA (OC-32) | writing
-- **Anduril** (T3): [Technical Writer, Defense Hardware & Systems](https://boards.greenhouse.io/andurilindustries/jobs/5318970007?gh_jid=5318970007) | Costa Mesa, California, United States | Santa Ana, CA (OC-32) | writing
-- **Anduril** (T3): [Technical Writer, Ghost](https://boards.greenhouse.io/andurilindustries/jobs/5318969007?gh_jid=5318969007) | Costa Mesa, California, United States | Santa Ana, CA (OC-32) | writing
-- **MongoDB** (T3): [Associate Solutions Architect](https://www.mongodb.com/careers/job/?gh_jid=8447081) | Barcelona | early_career | flags: architect
-- **Suno** (T3): [Paid Search Manager](https://jobs.ashbyhq.com/suno/680b4ead-dd5c-4b99-852f-d02ecd44670f) | NYC | $104K - $170K |  | flags: manager
-- **Schmidt Sciences** (T6): [Software Engineer [Astrophysics Data & Platforms]](https://jobs.lever.co/schmidt-entities/80372eb3-19ea-4c99-8763-fac778a55f83) | Baltimore, MD | New York, NY | USD 150,000-180,000 per-year-salary | 
+- **Anthropic** (T1): [Data Center Mechanical Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5447795008) | Remote-Friendly (Travel Required), United States | Remote-Friendly US (Travel Required) | 
+- **Anthropic** (T1): [Structural Engineer, Data Center Infrastructure](https://job-boards.greenhouse.io/anthropic/jobs/5499889008) | Remote-Friendly (Travel Required), United States | Remote-Friendly US (Travel Required) | 
+- **Mistral AI** (T1): [AI Deployment Strategist, Physics, Palo Alto](https://jobs.ashbyhq.com/mistral.ai/196d6d6c-94fc-4bea-af95-0f410da90ff7) | Palo Alto | forward_deployed
+- **OpenAI** (T1): [2026 Data Center OpenHouse, Eastland, Texas](https://jobs.ashbyhq.com/openai/c3c752e9-e996-40b0-b0d3-be58aa209d26) | US - Remote | $125K - $400K | 
+- **Mercor** (T2): [Frontier Data Operations](https://jobs.ashbyhq.com/mercor/7c3fce04-c4e6-424d-9a53-60a2b4102209) | San Francisco | $150K - $200K | human_data
+- **Scale AI** (T2): [Program Manager, Ethics & Compliance](https://job-boards.greenhouse.io/scaleai/jobs/4761121005) | San Francisco, CA | ai_ops | flags: manager
+- **Datadog** (T3): [Customer Success Associate - France](https://careers.datadoghq.com/detail/8457140/?gh_jid=8457140) | Dublin, Ireland | Dublin | early_career
+- **Perplexity** (T3): [GTM Onboarding Program Manager](https://jobs.ashbyhq.com/Perplexity/91814621-dd0e-46d1-8aba-24957c5a4296) | San Francisco | $150K - $175K | ai_ops | flags: manager
 
 ## Manual watch (no public feed; check by hand)
 
