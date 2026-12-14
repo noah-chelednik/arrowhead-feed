@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-12-13
+# Arrowhead feed, 2026-12-14
 
-Run at 2026-12-13T01:39:15+00:00. Fetched 14789 postings from 133 boards. New this week: 2 primary, 0 secondary, 0 near misses.
+Run at 2026-12-14T01:27:01+00:00. Fetched 14768 postings from 133 boards. New this week: 0 primary, 2 secondary, 0 near misses.
 
 ## Boards that failed this run
 
@@ -12,15 +12,12 @@ Run at 2026-12-13T01:39:15+00:00. Fetched 14789 postings from 133 boards. New th
 
 ## New primary matches (family in title, in range)
 
-
-### Tier 1: Frontier lab
-
-- **Anthropic** (T1): [Policy Design Lead, Health](https://job-boards.greenhouse.io/anthropic/jobs/5506847008) | New York City, NY; San Francisco, CA; Washington, DC | San Francisco, CA | policy | flags: lead
-- **Anthropic** (T1): [Safeguards Enforcement Analyst, Geo Operations](https://job-boards.greenhouse.io/anthropic/jobs/5506867008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | San Francisco, CA | trust_safety
+None.
 
 ## New secondary matches (family only in the description)
 
-None.
+- **Liquid AI** (T1): [Member of Technical Staff - Product Engineer, Developer Platform](https://jobs.ashbyhq.com/liquid-ai/3914c96f-0fbe-4bae-92fa-5a98f9a927f1) | San Francisco | Boston | evaluation, trust_safety | flags: staff
+- **Perplexity** (T3): [Member of Technical Staff (Application Security Engineer)](https://jobs.ashbyhq.com/Perplexity/63abf041-c7ba-4bd6-840c-1a4ac7925dee) | San Francisco | Remote (United States) | London | Remote | Belgrade | New York City | $220K - $405K | trust_safety | flags: staff
 
 ## Near misses (logged so the rules can be tuned)
 
