@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-12-20
+# Arrowhead feed, 2026-12-21
 
-Run at 2026-12-20T15:28:52+00:00. Fetched 14678 postings from 132 boards. New this week: 0 primary, 0 secondary, 0 near misses.
+Run at 2026-12-21T19:35:53+00:00. Fetched 14661 postings from 132 boards. New this week: 3 primary, 9 secondary, 7 near misses.
 
 ## Boards that failed this run
 
@@ -13,15 +13,37 @@ Run at 2026-12-20T15:28:52+00:00. Fetched 14678 postings from 132 boards. New th
 
 ## New primary matches (family in title, in range)
 
-None.
+
+### Tier 1: Frontier lab
+
+- **OpenAI** (T1): [Technical Threat Investigator (Violent Activities)](https://jobs.ashbyhq.com/openai/f50a8575-731e-4ce2-94c8-e28fb82adfb0) | New York City | San Francisco | $198K - $320K | trust_safety
+
+### Tier 2: Lab vendor / eval / safety
+
+- **Handshake AI** (T2): [Manager, Strategic Projects (Safety) ](https://jobs.ashbyhq.com/handshake/9c8b9739-d5c6-4dc0-bd89-fe0b1171c990) | New York, NY | $300K | ai_ops | flags: manager
+- **Mercor** (T2): [Member of Technical Staff, Enterprise Evals Platform](https://jobs.ashbyhq.com/mercor/505df33d-4051-41b7-baa1-82723f3c1229) | New York City | $220K - $525K | evaluation | flags: staff
 
 ## New secondary matches (family only in the description)
 
-None.
+- **Anthropic** (T1): [Applied AI Architect, Public Sector (National Laboratories)](https://job-boards.greenhouse.io/anthropic/jobs/5515594008) | New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | New York City, NY | San Francisco, CA | Seattle, WA | Washington, D.C. | evaluation | flags: architect
+- **Anthropic** (T1): [Sanctions Operations Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5515221008) | San Francisco, CA | New York City, NY | New York City, NY | San Francisco, CA | Washington, D.C. | trust_safety
+- **Gray Swan AI** (T2): [Product Manager](https://jobs.ashbyhq.com/Gray%20Swan%20AI/d71a05cd-b6a9-4a05-b851-dacd4c0785e2) | Remote U.S. or Pittsburgh, PA | $215K - $265K | evaluation | flags: manager
+- **AssemblyAI** (T3): [Senior Research Engineer, On-Device](https://job-boards.greenhouse.io/assemblyai/jobs/4766170005) | New York City | Remote | evaluation | flags: senior
+- **AssemblyAI** (T3): [Senior Research Engineer, Performance](https://job-boards.greenhouse.io/assemblyai/jobs/4765044005) | New York City | Remote | evaluation | flags: senior
+- **CoreWeave (incl. Weights & Biases)** (T3): [Manager, Water (Sustainability)](https://coreweave.com/careers/job?4737734006&board=coreweave&gh_jid=4737734006) | New York, NY | Manhattan, NY | evaluation, human_data | flags: manager
+- **Datadog** (T3): [Enterprise Sales Engineer - TOLA](https://careers.datadoghq.com/detail/8498418/?gh_jid=8498418) | Texas, USA, Remote | Remote - Texas | {'unit': 'USD', 'max_value': '157000.0', 'min_value': '118000.0'} | evaluation
+- **Hex** (T3): [Sales Engineer, Commercial Mid-Market](https://jobs.ashbyhq.com/hex/7aad1dab-bcc7-4b35-8cbe-7d9d6f19189e) | Remote - US | San Francisco | New York | $175K - $235K | evaluation
+- **MongoDB** (T3): [Senior Research Scientist](https://www.mongodb.com/careers/job/?gh_jid=7891161) | Palo Alto | Remote Ontario | evaluation | flags: senior
 
 ## Near misses (logged so the rules can be tuned)
 
-None.
+- **Cohere** (T1): [Forward Deployed Engineer, Agentic Platform Japan](https://jobs.ashbyhq.com/cohere/5fbbddd8-3eb1-484e-8bf5-9c2a3f42606d) | Japan | Tokyo | forward_deployed
+- **Cohere** (T1): [Senior Specialist, Events  - 6 Month Contract](https://jobs.ashbyhq.com/cohere/32d0783e-0d80-48c0-ba11-2a470f86a15f) | Berlin | Germany | London | New York | Washington, DC | Ottawa | Toronto | $115K - $165K |  | flags: senior
+- **Mistral AI** (T1): [AI4ENG Data Quality Analyst](https://jobs.ashbyhq.com/mistral.ai/2e6ccffb-73f8-4852-874b-73bd0cc94f3e) | Paris | London | evaluation, human_data
+- **Handshake AI** (T2): [Strategic Project Lead, Model Policy](https://jobs.ashbyhq.com/handshake/3d928aaf-7344-4d02-a0ad-b1b6ed5ce664) | Seattle, WA | $220K | trust_safety, policy | flags: lead
+- **Harvey** (T3): [CX Specialist](https://jobs.ashbyhq.com/harvey/0218421f-4d30-452b-becc-3323663bebd1) | San Francisco | New York | $88K - $132K | 
+- **Harvey** (T3): [CX Specialist](https://jobs.ashbyhq.com/harvey/63e795a4-a2c5-44a9-b903-13938d23b048) | New York | San Francisco | Remote | $88K - $132K | 
+- **Harvey** (T3): [CX Specialist](https://jobs.ashbyhq.com/harvey/baca08b9-a1e0-4123-b4c8-0009120b7bb4) | Remote | San Francisco | $88K - $132K | 
 
 ## Manual watch (no public feed; check by hand)
 
