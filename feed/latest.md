@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-12-22
+# Arrowhead feed, 2026-12-23
 
-Run at 2026-12-22T17:18:12+00:00. Fetched 14621 postings from 132 boards. New this week: 4 primary, 18 secondary, 8 near misses.
+Run at 2026-12-23T16:55:45+00:00. Fetched 14612 postings from 132 boards. New this week: 9 primary, 10 secondary, 12 near misses.
 
 ## Boards that failed this run
 
@@ -16,45 +16,52 @@ Run at 2026-12-22T17:18:12+00:00. Fetched 14621 postings from 132 boards. New th
 
 ### Tier 1: Frontier lab
 
-- **Anthropic** (T1): [Biosecurity Policy Lead](https://job-boards.greenhouse.io/anthropic/jobs/5517744008) | Washington, DC | Washington, D.C. | policy | flags: lead
-- **Anthropic** (T1): [Product Operations Manager, Safeguards](https://job-boards.greenhouse.io/anthropic/jobs/5513336008) | San Francisco, CA | New York City, NY; Seattle, WA | San Francisco, CA | trust_safety | flags: manager
+- **Anthropic** (T1): [Safeguards Enforcement Analyst, Account Abuse](https://job-boards.greenhouse.io/anthropic/jobs/5518026008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | Boston, MA | New York City, NY | San Francisco, CA | Seattle, WA | Washington, D.C. | trust_safety
+- **Anthropic** (T1): [Safeguards Enforcement Analyst, Child Safety](https://job-boards.greenhouse.io/anthropic/jobs/5518018008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | Boston, MA | New York City, NY | San Francisco, CA | Seattle, WA | Washington, D.C. | trust_safety
+- **Anthropic** (T1): [Safeguards Enforcement Analyst, Cryptography](https://job-boards.greenhouse.io/anthropic/jobs/5518008008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | Boston, MA | New York City, NY | San Francisco, CA | Seattle, WA | Washington, D.C. | trust_safety
+- **Anthropic** (T1): [Safeguards Enforcement Analyst, Health](https://job-boards.greenhouse.io/anthropic/jobs/5518016008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | Boston, MA | New York City, NY | San Francisco, CA | Seattle, WA | Washington, D.C. | trust_safety
+- **Anthropic** (T1): [Technical Incident Manager, Safeguards](https://job-boards.greenhouse.io/anthropic/jobs/5518005008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | Boston, MA | New York City, NY | San Francisco, CA | Seattle, WA | Washington, D.C. | trust_safety | flags: manager
+- **Anthropic** (T1): [Worker Operations Manager, Human Data](https://job-boards.greenhouse.io/anthropic/jobs/5508454008) | San Francisco, CA | New York City, NY | San Francisco, CA | human_data | flags: manager
+
+### Tier 2: Lab vendor / eval / safety
+
+- **Handshake AI** (T2): [Senior Strategic Projects Lead, SWAT](https://jobs.ashbyhq.com/handshake/79a0ae9f-2034-414c-b77b-273d2345fe7f) | San Francisco, CA | New York, NY | $250K | ai_ops | flags: senior, lead
 
 ### Tier 3: Applied AI / corridor employer
 
-- **AlphaSense** (T3): [Associated Product Manager - Broker & Market Research](https://job-boards.greenhouse.io/alphasense/jobs/8985493002) | New York, New York, United States | Remote - United States | early_career | flags: manager
-- **Encord** (T3): [Forward Deployed Software Engineer](https://jobs.ashbyhq.com/encord/10efd95e-931a-4d0f-a7ed-1f034368af6a) | London | San Francisco | New York | forward_deployed
+- **Intercom** (T3): [Staff Forward Deployed Engineer](https://job-boards.greenhouse.io/intercom/jobs/8511092) | New York, New York | New York, NY | forward_deployed | flags: staff
+
+### Tier 8: Academic / library / digital humanities
+
+- **Wikimedia Foundation** (T8): [Program Manager, Affiliate Ecosystem Support (Contract)](https://job-boards.greenhouse.io/wikimedia/jobs/8501752) | Remote | ai_ops | flags: manager
 
 ## New secondary matches (family only in the description)
 
-- **Anthropic** (T1): [Applied AI Architect, Healthcare & Life Sciences](https://job-boards.greenhouse.io/anthropic/jobs/5345085008) | Boston, MA; New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC | New York City, NY | evaluation, trust_safety | flags: architect
-- **Anthropic** (T1): [Corporate Compliance Officer](https://job-boards.greenhouse.io/anthropic/jobs/5515236008) | New York City, NY; San Francisco, CA; Washington, DC | New York City, NY | San Francisco, CA | Washington, D.C. | trust_safety
-- **Anthropic** (T1): [Enforcement Lead, Agentic Alignment and Frontier Technical Harms](https://job-boards.greenhouse.io/anthropic/jobs/5514581008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC | Boston, MA | New York City, NY | San Francisco, CA | Seattle, WA | Washington, D.C. | evaluation, trust_safety | flags: lead
-- **Anthropic** (T1): [Manager of Applied AI Architecture, FSI](https://job-boards.greenhouse.io/anthropic/jobs/5468890008) | San Francisco, CA | New York City, NY | New York City, NY | evaluation | flags: manager, architect
-- **Braintrust** (T2): [Software Engineer, Client Infrastructure](https://jobs.ashbyhq.com/Braintrust/6f10c118-8268-49ec-8ba6-80dc5adaa4f8) | Remote | New York City | Seattle | evaluation
-- **Braintrust** (T2): [Software Engineer, Managed Agents](https://jobs.ashbyhq.com/Braintrust/0dd5a2cc-ad52-491a-a77a-777454ad12da) | San Francisco | New York City | Seattle | evaluation
-- **Handshake AI** (T2): [Learning & Training Design Lead](https://jobs.ashbyhq.com/handshake/ae954f04-b92e-49be-90b6-4ca2d17558d5) | San Francisco, CA | New York, NY | $150K - $200K | evaluation, human_data | flags: lead
-- **HumanSignal** (T2): [AI Evangelist](https://job-boards.greenhouse.io/humansignal/jobs/6303845004) | Remote | evaluation, human_data
-- **Baseten** (T3): [Security Engineer, Detection and Response](https://jobs.ashbyhq.com/baseten/8bff6ef2-72fe-4369-8e40-bfeb5b0ea91f) | Remote | $200K - $300K | evaluation, human_data, trust_safety
-- **Baseten** (T3): [Security Engineer, Product Security](https://jobs.ashbyhq.com/baseten/bb927ddf-d648-4c19-b230-9461d137b01a) | Remote | $200K - $300K | trust_safety
-- **Chainalysis** (T3): [Senior Manager, Global Tax ](https://jobs.ashbyhq.com/chainalysis-careers/5c8d4f59-662f-4d11-a204-c9f302c5e542) | Remote - USA | $141K - $190K | evaluation, trust_safety | flags: senior, manager
-- **Databricks** (T3): [Sr. Staff Certification Platform Engineer](https://databricks.com/company/careers/open-positions/job?gh_jid=8996166002) | United States | Remote - Massachusetts | evaluation | flags: sr , sr., staff
-- **Datadog** (T3): [Enterprise Sales Engineer - Canada](https://careers.datadoghq.com/detail/8500889/?gh_jid=8500889) | Ontario, Canada, Remote | Remote - Ontario | evaluation
-- **Datadog** (T3): [Senior Sales Engineer - Key Accounts](https://careers.datadoghq.com/detail/8443104/?gh_jid=8443104) | New York, USA, Remote | Remote - New York | {'unit': 'USD', 'max_value': '198000.0', 'min_value': '149000.0'} | evaluation | flags: senior
-- **ElevenLabs** (T3): [Corporate Development](https://jobs.ashbyhq.com/ElevenLabs/0c982eaf-9284-4328-beae-e71eb830deb1) | United States | New York | London | San Francisco | evaluation
-- **Fivetran (incl. dbt Labs)** (T3): [ Senior Technical Paid Media Manager](https://www.fivetran.com/careers/job?gh_jid=8241083003) | USA - New York | USA - Denver | evaluation | flags: senior, manager
-- **Lovable** (T3): [Solutions Architect](https://jobs.ashbyhq.com/lovable/ac61dda2-bff0-4f22-adca-a48b0b2f560c) | San Francisco  | New York City | $181K - $246.5K | solutions | flags: architect
-- **Wikimedia Foundation** (T8): [Data Scientist II, Community Growth](https://job-boards.greenhouse.io/wikimedia/jobs/8506527) | Remote | human_data
+- **Anthropic** (T1): [Applied AI Architect, Financial Institutions (FSI)](https://job-boards.greenhouse.io/anthropic/jobs/5472099008) | Boston, MA; New York City, NY; San Francisco, CA; Washington, DC | New York City, NY | evaluation, trust_safety | flags: architect
+- **Anthropic** (T1): [US Public Sector Compliance, Security GRC](https://job-boards.greenhouse.io/anthropic/jobs/5517542008) | San Francisco, CA | New York City, NY | New York City, NY | San Francisco, CA | Seattle, WA | Washington, D.C. | trust_safety
+- **Mercor** (T2): [Business Intelligence Engineer, Product](https://jobs.ashbyhq.com/mercor/de35ed25-a5de-4999-81eb-64778261b99a) | New York City | $200K - $500K | evaluation
+- **Turing** (T2): [Product Owner, Client Data & Analytics ](https://job-boards.greenhouse.io/turing/jobs/6304770004) | New York, New York, United States | New York | evaluation
+- **Databricks** (T3): [Sr. Specialist Solutions Architect - AI Natives](https://databricks.com/company/careers/open-positions/job?gh_jid=8927380002) | Remote - California; San Francisco, California; West Coast - United States | Remote - California | solutions | flags: sr , sr., architect
+- **Fivetran (incl. dbt Labs)** (T3): [Marketing Engineer, Paid Media](https://www.fivetran.com/careers/job?gh_jid=8241811003) | USA - Philadelphia (dbt) | USA - Denver | evaluation
+- **Fivetran (incl. dbt Labs)** (T3): [Marketing Engineer, Paid Media](https://www.fivetran.com/careers/job?gh_jid=8241816003) | USA - New York (dbt) | USA - Denver | evaluation
+- **Fivetran (incl. dbt Labs)** (T3): [Senior Technical Paid Media Manager](https://www.fivetran.com/careers/job?gh_jid=8241085003) | USA - Philadelphia (dbt) | USA - Denver | evaluation | flags: senior, manager
+- **Toast** (T3): [Staff Analyst, Vendor Trust](https://careers.toasttab.com/jobs?gh_jid=8499011) | Remote, US | Remote - USA | evaluation, human_data | flags: staff
+- **Cinder** (T5): [Cinder Annotator Network](https://jobs.ashbyhq.com/cinder/4a7882e3-4fc6-4191-9c67-db92dec9a7cf) | Remote | $20 – $50 per hour • Rates will vary based on experience, expertise, and location. What is shown here is a broad estimat | trust_safety
 
 ## Near misses (logged so the rules can be tuned)
 
-- **Anthropic** (T1): [Privacy Governance Lead](https://job-boards.greenhouse.io/anthropic/jobs/5515831008) | San Francisco, CA | policy | flags: lead
-- **Anthropic** (T1): [Privacy Governance Lead](https://job-boards.greenhouse.io/anthropic/jobs/5515838008) | Dublin, IE | policy | flags: lead
-- **Anthropic** (T1): [Product Support Specialist](https://job-boards.greenhouse.io/anthropic/jobs/5515416008) | San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC | New York City, NY | 
-- **Snorkel AI** (T2): [Technical Program Manager (TPM), Open Benchmarks](https://job-boards.greenhouse.io/snorkelai/jobs/6304233004?gh_jid=6304233004) | San Francisco, CA (Hybrid) | San Francisco | evaluation, ai_ops | flags: manager
-- **Databricks** (T3): [Founding Engineer (Staff level), Stealth AI Product](https://databricks.com/company/careers/open-positions/job?gh_jid=8997347002) | New York City, New York | New York |  | flags: staff
-- **Recorded Future** (T3): [Associate Threat Intelligence Analyst](https://job-boards.greenhouse.io/recordedfuture/jobs/8996310002) | Singapore | APJ | early_career
-- **Recorded Future** (T3): [Associate Threat Intelligence Analyst](https://job-boards.greenhouse.io/recordedfuture/jobs/8996306002) | London, UK | APJ | early_career
-- **Recorded Future** (T3): [Associate Threat Intelligence Analyst](https://job-boards.greenhouse.io/recordedfuture/jobs/8996313002) | Tokyo, Japan | APJ | early_career
+- **OpenAI** (T1): [Research Program Manager & Partnerships, RL Capabilities](https://jobs.ashbyhq.com/openai/44bea54b-dcf0-4176-85c6-29e739c711f3) | San Francisco | $207K - $352K | ai_ops | flags: manager
+- **Handshake AI** (T2): [Senior Engineering Manager, Forward Deployed Engineering](https://jobs.ashbyhq.com/handshake/d78f0b3b-3e8b-4543-9259-0be72ef2f7b1) | San Francisco, CA | $275K - $300K | forward_deployed | flags: senior, manager
+- **Intercom** (T3): [Staff Forward Deployed Engineer](https://job-boards.greenhouse.io/intercom/jobs/8511095) | San Francisco, California | San Francisco, CA | forward_deployed | flags: staff
+- **Intercom** (T3): [Staff Forward Deployed Engineer](https://job-boards.greenhouse.io/intercom/jobs/8511122) | London, England | Dublin, Ireland | forward_deployed | flags: staff
+- **Intercom** (T3): [Staff Forward Deployed Engineer ](https://job-boards.greenhouse.io/intercom/jobs/8511089) | Chicago, Illinois | Chicago, IL | forward_deployed | flags: staff
+- **Modal** (T3): [GTM Associate](https://jobs.ashbyhq.com/modal/c429f591-7a07-4c7a-b096-7c8b6b05d026) | London | $120K - $180K | early_career
+- **MongoDB** (T3): [Associate Technical Services Engineer, Cloud](https://www.mongodb.com/careers/job/?gh_jid=8511228) | Gurugram | early_career
+- **MongoDB** (T3): [Associate Technical Services Engineer, Cloud](https://www.mongodb.com/careers/job/?gh_jid=8511249) | Bengaluru | early_career
+- **Recorded Future** (T3): [Associate Threat Intelligence Analyst (Global Response)](https://job-boards.greenhouse.io/recordedfuture/jobs/8997464002) | Tokyo, Japan | APJ | early_career
+- **Recorded Future** (T3): [Associate Threat Intelligence Analyst (Global Response)](https://job-boards.greenhouse.io/recordedfuture/jobs/8997455002) | London, UK | APJ | early_career
+- **Recorded Future** (T3): [Associate Threat Intelligence Analyst (Global Response)](https://job-boards.greenhouse.io/recordedfuture/jobs/8997463002) | Singapore | APJ | early_career
+- **Wikimedia Foundation** (T8): [Committee Support Specialist, Affiliations Committee (Contract)](https://job-boards.greenhouse.io/wikimedia/jobs/8501766) | Remote | 
 
 ## Manual watch (no public feed; check by hand)
 
