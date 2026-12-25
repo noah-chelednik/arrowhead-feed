@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-12-24
+# Arrowhead feed, 2026-12-25
 
-Run at 2026-12-24T16:54:28+00:00. Fetched 14606 postings from 132 boards. New this week: 3 primary, 9 secondary, 6 near misses.
+Run at 2026-12-25T16:56:05+00:00. Fetched 14587 postings from 132 boards. New this week: 0 primary, 1 secondary, 0 near misses.
 
 ## Boards that failed this run
 
@@ -13,36 +13,15 @@ Run at 2026-12-24T16:54:28+00:00. Fetched 14606 postings from 132 boards. New th
 
 ## New primary matches (family in title, in range)
 
-
-### Tier 1: Frontier lab
-
-- **Cohere** (T1): [Senior Associate, Corporate Affairs Events](https://jobs.ashbyhq.com/cohere/0ec580d5-8964-4b45-a3a9-56e55d294034) | Toronto | San Francisco | New York | Washington, DC | $115K - $165K | early_career | flags: senior
-
-### Tier 3: Applied AI / corridor employer
-
-- **Harvey** (T3): [Data Operations Engineer](https://jobs.ashbyhq.com/harvey/43c53e4d-2808-4f2a-a542-dc9501daf1a0) | New York | $148K - $203K | human_data
-- **Harvey** (T3): [Data Operations Engineer](https://jobs.ashbyhq.com/harvey/49d9215e-68e8-4391-a517-1790530e6ad4) | Remote | $148K - $203K | human_data
+None.
 
 ## New secondary matches (family only in the description)
 
-- **OpenAI** (T1): [Technical Intelligence Analyst, Data](https://jobs.ashbyhq.com/openai/782b0e3d-7ad3-46c9-98e2-d12af7710083) | San Francisco | New York City | $153K - $170K | trust_safety
-- **Welocalize** (T2): [English to Serbian (Cyrillic) UI & Marketing Linguist](https://jobs.lever.co/weloglobal/8d8e01a1-c96b-41e2-942d-40ea07f2cc8e) | Serbia | Remote, Worldwide | evaluation, human_data
-- **Welocalize** (T2): [English to Slovak UI & Marketing Linguist](https://jobs.lever.co/weloglobal/4041e28e-4d40-4164-9106-e2ec460311c8) | Slovakia | Remote, Worldwide | evaluation, human_data
-- **Welocalize** (T2): [English to Traditional Chinese (Taiwan) UI & Marketing Linguist](https://jobs.lever.co/weloglobal/c9f57359-5cc5-4ebd-9ee9-a6749041a456) | Taiwan | Remote, Worldwide | evaluation, human_data
-- **Chainalysis Government Solutions** (T3): [Investigator](https://jobs.ashbyhq.com/chainalysis-government-solutions/3a5a8b36-67d7-46e2-a285-f388af2a02cb) | Washington Metro Area (WMA) | $95K - $110K | trust_safety
-- **Deepgram** (T3): [Research Staff, Voice AI Foundations](https://jobs.ashbyhq.com/Deepgram/c39c4b08-4291-4124-81d0-60ff252adde0) | USA - Remote | San Francisco, CA | Ann Arbor, Michigan | $149K - $338K | evaluation | flags: staff
-- **Intercom** (T3): [Senior Solutions Engineer](https://job-boards.greenhouse.io/intercom/jobs/8512278) | New York, New York | San Francisco, CA | solutions | flags: senior
-- **LangChain** (T3): [AEO and SEO Manager](https://jobs.ashbyhq.com/langchain/e1dc4e3a-b974-4816-8c05-8c79ec4efa56) | San Francisco, CA | New York, NY | $135K - $180K | evaluation | flags: manager
-- **LangChain** (T3): [Senior Software Engineer, Database Reliability ](https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3) | Remote - Europe | New York, NY | $185K - $250K | evaluation | flags: senior
+- **Thorn** (T5): [Account Manager](https://www.thorn.org/careers/application/?gh_jid=8998035002) | Remote (US-Based) | Remote, US | trust_safety | flags: manager
 
 ## Near misses (logged so the rules can be tuned)
 
-- **Harvey** (T3): [Data Operations Engineer](https://jobs.ashbyhq.com/harvey/9a3eefb5-fe39-40a3-a70c-62de8e7493f3) | San Francisco | $148K - $203K | human_data
-- **Harvey** (T3): [Data Operations Engineer](https://jobs.ashbyhq.com/harvey/4f5c1ab8-e90e-4090-ad34-746a7a49387d) | Dallas | $148K - $203K | human_data
-- **Harvey** (T3): [Data Operations Engineer](https://jobs.ashbyhq.com/harvey/ec87ff51-18b7-4c47-8e17-056e214b3bf3) | Chicago | $148K - $203K | human_data
-- **Intercom** (T3): [Staff Forward Deployed Product Manager](https://job-boards.greenhouse.io/intercom/jobs/8508873) | Sydney, Australia | forward_deployed | flags: staff, manager
-- **Intercom** (T3): [Staff Forward Deployed Product Manager ](https://job-boards.greenhouse.io/intercom/jobs/8508884) | São Paulo, Brazil | SOAM Home Office | forward_deployed | flags: staff, manager
-- **MongoDB** (T3): [Associate Technical Services Engineer](https://www.mongodb.com/careers/job/?gh_jid=8474124) | Vancouver | early_career
+None.
 
 ## Manual watch (no public feed; check by hand)
 
