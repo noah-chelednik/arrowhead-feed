@@ -1,9 +1,9 @@
 {
- "run_at": "2026-12-25T16:56:05+00:00",
- "date": "2026-12-25",
- "file_stem": "2026-12-25",
+ "run_at": "2026-12-26T15:57:45+00:00",
+ "date": "2026-12-26",
+ "file_stem": "2026-12-26",
  "companies_fetched": 132,
- "postings_fetched": 14587,
+ "postings_fetched": 14588,
  "counts": {
   "Anthropic": 736,
   "OpenAI": 878,
@@ -45,7 +45,7 @@
   "Welocalize": 419,
   "Perplexity": 152,
   "Harvey": 329,
-  "Legora": 320,
+  "Legora": 325,
   "Hebbia": 25,
   "Rogo": 99,
   "Tennr": 29,
@@ -104,8 +104,8 @@
   "SambaNova": 98,
   "Fivetran (incl. dbt Labs)": 170,
   "Figma": 152,
-  "Toast": 307,
-  "Klaviyo": 114,
+  "Toast": 306,
+  "Klaviyo": 113,
   "Headway": 76,
   "Oscar Health": 160,
   "Duolingo": 61,
@@ -118,11 +118,11 @@
   "Vox Media": 23,
   "Khan Academy": 5,
   "Spotify": 0,
-  "Pinterest": 136,
+  "Pinterest": 135,
   "Reddit": 170,
   "Discord": 27,
   "Match Group": 65,
-  "Roblox": 255,
+  "Roblox": 254,
   "Twitch": 46,
   "Cinder": 9,
   "Thorn": 5,
@@ -147,29 +147,7 @@
   "Modulate": "ashby board not found: modulate"
  },
  "new_primary": [],
- "new_secondary": [
-  {
-   "key": "greenhouse:thorn:8998035002",
-   "company": "Thorn",
-   "tier": 5,
-   "title": "Account Manager",
-   "url": "https://www.thorn.org/careers/application/?gh_jid=8998035002",
-   "location": "Remote (US-Based) | Remote, US",
-   "remote": true,
-   "department": "Business Operations & Strategic Impact, Prevention",
-   "pay": "",
-   "posted": "2026-12-24",
-   "families": [],
-   "secondary": [
-    "trust_safety"
-   ],
-   "location_class": "remote_us",
-   "seniority_flags": [
-    "manager"
-   ],
-   "excluded_by": null
-  }
- ],
+ "new_secondary": [],
  "new_near_misses": [],
  "manual_watch": [
   {

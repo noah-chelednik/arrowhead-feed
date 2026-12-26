@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-12-25
+# Arrowhead feed, 2026-12-26
 
-Run at 2026-12-25T16:56:05+00:00. Fetched 14587 postings from 132 boards. New this week: 0 primary, 1 secondary, 0 near misses.
+Run at 2026-12-26T15:57:45+00:00. Fetched 14588 postings from 132 boards. New this week: 0 primary, 0 secondary, 0 near misses.
 
 ## Boards that failed this run
 
@@ -17,7 +17,7 @@ None.
 
 ## New secondary matches (family only in the description)
 
-- **Thorn** (T5): [Account Manager](https://www.thorn.org/careers/application/?gh_jid=8998035002) | Remote (US-Based) | Remote, US | trust_safety | flags: manager
+None.
 
 ## Near misses (logged so the rules can be tuned)
 
