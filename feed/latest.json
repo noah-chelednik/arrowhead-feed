@@ -1,11 +1,11 @@
 {
- "run_at": "2026-12-26T15:57:45+00:00",
- "date": "2026-12-26",
- "file_stem": "2026-12-26",
+ "run_at": "2026-12-27T16:43:14+00:00",
+ "date": "2026-12-27",
+ "file_stem": "2026-12-27",
  "companies_fetched": 132,
- "postings_fetched": 14588,
+ "postings_fetched": 14592,
  "counts": {
-  "Anthropic": 736,
+  "Anthropic": 738,
   "OpenAI": 878,
   "Mistral AI": 289,
   "Cohere": 141,
@@ -17,7 +17,7 @@
   "AI2 (Allen Institute for AI)": 21,
   "Normal Computing": 32,
   "Reka": 3,
-  "Scale AI": 145,
+  "Scale AI": 150,
   "Surge AI": 35,
   "Mercor": 97,
   "Handshake AI": 81,
@@ -43,7 +43,7 @@
   "Elicit": 13,
   "Center for AI Safety": 8,
   "Welocalize": 419,
-  "Perplexity": 152,
+  "Perplexity": 153,
   "Harvey": 329,
   "Legora": 325,
   "Hebbia": 25,
@@ -55,7 +55,7 @@
   "Sierra": 195,
   "Decagon": 87,
   "Cresta": 57,
-  "Intercom": 168,
+  "Intercom": 169,
   "Writer": 46,
   "Glean": 111,
   "Runway": 22,
@@ -83,10 +83,10 @@
   "Vannevar Labs": 34,
   "Recorded Future": 70,
   "Shield AI": 0,
-  "Anduril": 2649,
+  "Anduril": 2646,
   "Datadog": 375,
   "MongoDB": 441,
-  "Databricks": 719,
+  "Databricks": 716,
   "CoreWeave (incl. Weights & Biases)": 332,
   "Elastic": 316,
   "LangChain": 99,
@@ -104,7 +104,7 @@
   "SambaNova": 98,
   "Fivetran (incl. dbt Labs)": 170,
   "Figma": 152,
-  "Toast": 306,
+  "Toast": 307,
   "Klaviyo": 113,
   "Headway": 76,
   "Oscar Health": 160,
@@ -146,9 +146,178 @@
   "Comet": "failed after 3 attempts: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/comet/jobs?content=true",
   "Modulate": "ashby board not found: modulate"
  },
- "new_primary": [],
+ "new_primary": [
+  {
+   "key": "greenhouse:anthropic:5516474008",
+   "company": "Anthropic",
+   "tier": 1,
+   "title": "Legal Program Manager, AI Model Development",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5516474008",
+   "location": "San Francisco, CA | New York City, NY | New York City, NY | San Francisco, CA",
+   "remote": false,
+   "department": "Legal",
+   "pay": "",
+   "posted": "2026-12-26",
+   "families": [
+    "ai_ops"
+   ],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "manager"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:scaleai:4767076005",
+   "company": "Scale AI",
+   "tier": 2,
+   "title": "Strategic Projects Lead, Engineering / Design / Architecture Superintelligence ",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767076005",
+   "location": "San Francisco, CA; New York, NY | San Francisco, CA",
+   "remote": false,
+   "department": "Gen AI Operations",
+   "pay": "",
+   "posted": "2026-12-26",
+   "families": [
+    "ai_ops"
+   ],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "lead",
+    "architect"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:scaleai:4767072005",
+   "company": "Scale AI",
+   "tier": 2,
+   "title": "Strategic Projects Lead, Finance Superintelligence ",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767072005",
+   "location": "San Francisco, CA; New York, NY | San Francisco, CA",
+   "remote": false,
+   "department": "Gen AI Operations",
+   "pay": "",
+   "posted": "2026-12-26",
+   "families": [
+    "ai_ops"
+   ],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "lead"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:scaleai:4767070005",
+   "company": "Scale AI",
+   "tier": 2,
+   "title": "Strategic Projects Lead, Legal Superintelligence ",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767070005",
+   "location": "San Francisco, CA; New York, NY | San Francisco, CA",
+   "remote": false,
+   "department": "Gen AI Operations",
+   "pay": "",
+   "posted": "2026-12-26",
+   "families": [
+    "ai_ops"
+   ],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "lead"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:scaleai:4767074005",
+   "company": "Scale AI",
+   "tier": 2,
+   "title": "Strategic Projects Lead, Scientific Superintelligence ",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767074005",
+   "location": "San Francisco, CA; New York, NY | San Francisco, CA",
+   "remote": false,
+   "department": "Gen AI Operations",
+   "pay": "",
+   "posted": "2026-12-26",
+   "families": [
+    "ai_ops"
+   ],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "lead"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "greenhouse:scaleai:4767068005",
+   "company": "Scale AI",
+   "tier": 2,
+   "title": "Strategic Projects Lead, Superintelligence ",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767068005",
+   "location": "San Francisco, CA; New York, NY | San Francisco, CA",
+   "remote": false,
+   "department": "Gen AI Operations",
+   "pay": "",
+   "posted": "2026-12-26",
+   "families": [
+    "ai_ops"
+   ],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "lead"
+   ],
+   "excluded_by": null
+  }
+ ],
  "new_secondary": [],
- "new_near_misses": [],
+ "new_near_misses": [
+  {
+   "key": "greenhouse:intercom:8508889",
+   "company": "Intercom",
+   "tier": 3,
+   "title": "Senior Forward Deployed Data Scientist",
+   "url": "https://job-boards.greenhouse.io/intercom/jobs/8508889",
+   "location": "Sydney, Australia",
+   "remote": false,
+   "department": "Research, Analytics & Data Science",
+   "pay": "",
+   "posted": "2026-12-27",
+   "families": [
+    "forward_deployed"
+   ],
+   "secondary": [],
+   "location_class": "exception",
+   "seniority_flags": [
+    "senior"
+   ],
+   "excluded_by": null
+  },
+  {
+   "key": "ashby:perplexity:e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2",
+   "company": "Perplexity",
+   "tier": 3,
+   "title": "AI Insights Lead",
+   "url": "https://jobs.ashbyhq.com/Perplexity/e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2",
+   "location": "San Francisco | New York City",
+   "remote": true,
+   "department": "Finance, Finance",
+   "pay": "$250K - $350K",
+   "posted": "2026-12-26",
+   "families": [],
+   "secondary": [],
+   "location_class": "corridor",
+   "seniority_flags": [
+    "lead"
+   ],
+   "excluded_by": null
+  }
+ ],
  "manual_watch": [
   {
    "name": "Google DeepMind",

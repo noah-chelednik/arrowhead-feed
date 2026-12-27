@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-12-26
+# Arrowhead feed, 2026-12-27
 
-Run at 2026-12-26T15:57:45+00:00. Fetched 14588 postings from 132 boards. New this week: 0 primary, 0 secondary, 0 near misses.
+Run at 2026-12-27T16:43:14+00:00. Fetched 14592 postings from 132 boards. New this week: 6 primary, 0 secondary, 2 near misses.
 
 ## Boards that failed this run
 
@@ -13,7 +13,18 @@ Run at 2026-12-26T15:57:45+00:00. Fetched 14588 postings from 132 boards. New th
 
 ## New primary matches (family in title, in range)
 
-None.
+
+### Tier 1: Frontier lab
+
+- **Anthropic** (T1): [Legal Program Manager, AI Model Development](https://job-boards.greenhouse.io/anthropic/jobs/5516474008) | San Francisco, CA | New York City, NY | New York City, NY | San Francisco, CA | ai_ops | flags: manager
+
+### Tier 2: Lab vendor / eval / safety
+
+- **Scale AI** (T2): [Strategic Projects Lead, Engineering / Design / Architecture Superintelligence ](https://job-boards.greenhouse.io/scaleai/jobs/4767076005) | San Francisco, CA; New York, NY | San Francisco, CA | ai_ops | flags: lead, architect
+- **Scale AI** (T2): [Strategic Projects Lead, Finance Superintelligence ](https://job-boards.greenhouse.io/scaleai/jobs/4767072005) | San Francisco, CA; New York, NY | San Francisco, CA | ai_ops | flags: lead
+- **Scale AI** (T2): [Strategic Projects Lead, Legal Superintelligence ](https://job-boards.greenhouse.io/scaleai/jobs/4767070005) | San Francisco, CA; New York, NY | San Francisco, CA | ai_ops | flags: lead
+- **Scale AI** (T2): [Strategic Projects Lead, Scientific Superintelligence ](https://job-boards.greenhouse.io/scaleai/jobs/4767074005) | San Francisco, CA; New York, NY | San Francisco, CA | ai_ops | flags: lead
+- **Scale AI** (T2): [Strategic Projects Lead, Superintelligence ](https://job-boards.greenhouse.io/scaleai/jobs/4767068005) | San Francisco, CA; New York, NY | San Francisco, CA | ai_ops | flags: lead
 
 ## New secondary matches (family only in the description)
 
@@ -21,7 +32,8 @@ None.
 
 ## Near misses (logged so the rules can be tuned)
 
-None.
+- **Intercom** (T3): [Senior Forward Deployed Data Scientist](https://job-boards.greenhouse.io/intercom/jobs/8508889) | Sydney, Australia | forward_deployed | flags: senior
+- **Perplexity** (T3): [AI Insights Lead](https://jobs.ashbyhq.com/Perplexity/e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2) | San Francisco | New York City | $250K - $350K |  | flags: lead
 
 ## Manual watch (no public feed; check by hand)
 
