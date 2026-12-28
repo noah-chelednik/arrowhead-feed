@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-12-27
+# Arrowhead feed, 2026-12-28
 
-Run at 2026-12-27T16:43:14+00:00. Fetched 14592 postings from 132 boards. New this week: 6 primary, 0 secondary, 2 near misses.
+Run at 2026-12-28T20:26:39+00:00. Fetched 14526 postings from 132 boards. New this week: 1 primary, 1 secondary, 2 near misses.
 
 ## Boards that failed this run
 
@@ -14,26 +14,18 @@ Run at 2026-12-27T16:43:14+00:00. Fetched 14592 postings from 132 boards. New th
 ## New primary matches (family in title, in range)
 
 
-### Tier 1: Frontier lab
+### Tier 3: Applied AI / corridor employer
 
-- **Anthropic** (T1): [Legal Program Manager, AI Model Development](https://job-boards.greenhouse.io/anthropic/jobs/5516474008) | San Francisco, CA | New York City, NY | New York City, NY | San Francisco, CA | ai_ops | flags: manager
-
-### Tier 2: Lab vendor / eval / safety
-
-- **Scale AI** (T2): [Strategic Projects Lead, Engineering / Design / Architecture Superintelligence ](https://job-boards.greenhouse.io/scaleai/jobs/4767076005) | San Francisco, CA; New York, NY | San Francisco, CA | ai_ops | flags: lead, architect
-- **Scale AI** (T2): [Strategic Projects Lead, Finance Superintelligence ](https://job-boards.greenhouse.io/scaleai/jobs/4767072005) | San Francisco, CA; New York, NY | San Francisco, CA | ai_ops | flags: lead
-- **Scale AI** (T2): [Strategic Projects Lead, Legal Superintelligence ](https://job-boards.greenhouse.io/scaleai/jobs/4767070005) | San Francisco, CA; New York, NY | San Francisco, CA | ai_ops | flags: lead
-- **Scale AI** (T2): [Strategic Projects Lead, Scientific Superintelligence ](https://job-boards.greenhouse.io/scaleai/jobs/4767074005) | San Francisco, CA; New York, NY | San Francisco, CA | ai_ops | flags: lead
-- **Scale AI** (T2): [Strategic Projects Lead, Superintelligence ](https://job-boards.greenhouse.io/scaleai/jobs/4767068005) | San Francisco, CA; New York, NY | San Francisco, CA | ai_ops | flags: lead
+- **Perplexity** (T3): [Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)](https://jobs.ashbyhq.com/Perplexity/7e730968-12e8-44b6-a8d6-2b9dbfeff725) | San Francisco | Washington D.C. | $220K - $405K | policy | flags: staff
 
 ## New secondary matches (family only in the description)
 
-None.
+- **HumanSignal** (T2): [Freelance Graphic Designer – AI Training](https://job-boards.greenhouse.io/humansignal/jobs/6306950004) | Bangkok, Thailand | Remote | evaluation, human_data
 
 ## Near misses (logged so the rules can be tuned)
 
-- **Intercom** (T3): [Senior Forward Deployed Data Scientist](https://job-boards.greenhouse.io/intercom/jobs/8508889) | Sydney, Australia | forward_deployed | flags: senior
-- **Perplexity** (T3): [AI Insights Lead](https://jobs.ashbyhq.com/Perplexity/e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2) | San Francisco | New York City | $250K - $350K |  | flags: lead
+- **Datadog** (T3): [Global Campaign Manager, Field Enablement & Registration Growth - DASH & Summits](https://careers.datadoghq.com/detail/8508391/?gh_jid=8508391) | New York, New York, USA | New York | {'unit': 'USD', 'max_value': '121000.0', 'min_value': '91000.0'} |  | flags: manager
+- **Legora** (T3): [GTM Associate - Paris](https://jobs.ashbyhq.com/legora/f82e126d-6eb3-4cdc-9adb-f98a67dfb817) | Paris | €39,525 - €53,475 | early_career
 
 ## Manual watch (no public feed; check by hand)
 
