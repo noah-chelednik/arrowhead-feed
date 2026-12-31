@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-12-30
+# Arrowhead feed, 2026-12-31
 
-Run at 2026-12-30T21:34:04+00:00. Fetched 14478 postings from 132 boards. New this week: 3 primary, 8 secondary, 3 near misses.
+Run at 2026-12-31T17:35:42+00:00. Fetched 14469 postings from 132 boards. New this week: 0 primary, 3 secondary, 0 near misses.
 
 ## Boards that failed this run
 
@@ -13,29 +13,17 @@ Run at 2026-12-30T21:34:04+00:00. Fetched 14478 postings from 132 boards. New th
 
 ## New primary matches (family in title, in range)
 
-
-### Tier 3: Applied AI / corridor employer
-
-- **Databricks** (T3): [AI FDE (Forward Deployed Engineer) - New Grad (2027)](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) | New York City, New York; San Francisco, California | Remote - California | forward_deployed, early_career
-- **Fireworks AI** (T3): [Workplace Technology Associate (Contract)](https://jobs.ashbyhq.com/fireworks/8df82b0e-2a47-468c-a8a6-e9fee3f1592f) | New York | $50 – $57 per hour | early_career
-- **Vercel** (T3): [Anti-Abuse Automation Engineer, Trust & Safety](https://job-boards.greenhouse.io/vercel/jobs/6308512004) | Hybrid - San Francisco | Office - New York City | Office - San Francisco | trust_safety
+None.
 
 ## New secondary matches (family only in the description)
 
-- **OpenAI** (T1): [Deal Operations, AMER](https://jobs.ashbyhq.com/openai/f05882b9-9e4c-403a-84ce-3afc0a4c55ca) | New York City | $211K - $234K | evaluation
-- **Surge AI** (T2): [Corporate Finance - Generalist](https://jobs.ashbyhq.com/surge-ai/7749549c-8315-4fc7-99be-e4ad379b8fc8) | United States - Remote | evaluation
-- **Surge AI** (T2): [Corporate Finance - Systems ](https://jobs.ashbyhq.com/surge-ai/44f08c1a-3dc2-404c-b7db-f6d7984ef5ce) | United States - Remote | evaluation
-- **Surge AI** (T2): [People Business Partner](https://jobs.ashbyhq.com/surge-ai/fe34b278-bed4-41b5-a941-4f68c9a71330) | United States - Remote | evaluation
-- **Surge AI** (T2): [Strategic Finance - Supply and Planning ](https://jobs.ashbyhq.com/surge-ai/a7c72670-e7c9-45ec-8bec-62c25a0ca81c) | United States - Remote | evaluation
-- **AlphaSense** (T3): [AI Deployment Lead, Investment Banking](https://job-boards.greenhouse.io/alphasense/jobs/9002817002) | New York, New York, United States | Remote - United States | evaluation | flags: lead
-- **Fireworks AI** (T3): [Member of Technical Staff, Infra Bets](https://jobs.ashbyhq.com/fireworks/fc3db1f2-3b04-4892-99c7-edb3a1dc1801) | New York | $200K - $290K | evaluation | flags: staff
-- **Legora** (T3): [Senior IT Compliance Engineer](https://jobs.ashbyhq.com/legora/20d26840-9e64-4e40-88dc-71336f32df84) | New York City | $172,550 - $233,450 | trust_safety | flags: senior
+- **AssemblyAI** (T3): [Senior Research Engineer, Pre-training](https://job-boards.greenhouse.io/assemblyai/jobs/4767697005) | New York City | Remote | evaluation | flags: senior
+- **Klaviyo** (T3): [Industry Advisor, Retail](https://www.klaviyo.com/careers/jobs/8245000003?gh_jid=8245000003) | Boston, MA; Denver, CO; San Francisco, CA | Boston | evaluation
+- **SambaNova** (T3): [Packaging Development Architect](https://sambanova.ai/sambanova-available-positions/?gh_jid=4326509004) | Remote - US; San Jose, California, United States | Remote - US | San Jose, CA | evaluation | flags: architect
 
 ## Near misses (logged so the rules can be tuned)
 
-- **Welocalize** (T2): [Alpheratz - Finnish (Finland) Translation Quality Rater](https://jobs.lever.co/weloglobal/8de9cf5c-806c-483f-93c0-af61313a761a) | Finland | USD 28-35 per-hour-wage | human_data
-- **Harvey** (T3): [Legal Engineer, Product Specialist - Remote (Bentonville, AR)](https://jobs.ashbyhq.com/harvey/42937ad1-06d5-46ec-999a-cb7b1fe7752a) | Remote | $275K - $320K | 
-- **Intercom** (T3): [Senior Forward Deployed Data Scientist](https://job-boards.greenhouse.io/intercom/jobs/8508896) | São Paulo, Brazil | SOAM Home Office | forward_deployed | flags: senior
+None.
 
 ## Manual watch (no public feed; check by hand)
 
