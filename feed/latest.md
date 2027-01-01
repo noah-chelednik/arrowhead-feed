@@ -1,6 +1,6 @@
-# Arrowhead feed, 2026-12-31
+# Arrowhead feed, 2027-01-01
 
-Run at 2026-12-31T17:35:42+00:00. Fetched 14469 postings from 132 boards. New this week: 0 primary, 3 secondary, 0 near misses.
+Run at 2027-01-01T17:48:40+00:00. Fetched 14460 postings from 132 boards. New this week: 1 primary, 0 secondary, 0 near misses.
 
 ## Boards that failed this run
 
@@ -13,13 +13,14 @@ Run at 2026-12-31T17:35:42+00:00. Fetched 14469 postings from 132 boards. New th
 
 ## New primary matches (family in title, in range)
 
-None.
+
+### Tier 2: Lab vendor / eval / safety
+
+- **Turing** (T2): [Staff Forward Deployed Engineer](https://job-boards.greenhouse.io/turing/jobs/6306840004) | New York, New York, United States | New York | forward_deployed | flags: staff
 
 ## New secondary matches (family only in the description)
 
-- **AssemblyAI** (T3): [Senior Research Engineer, Pre-training](https://job-boards.greenhouse.io/assemblyai/jobs/4767697005) | New York City | Remote | evaluation | flags: senior
-- **Klaviyo** (T3): [Industry Advisor, Retail](https://www.klaviyo.com/careers/jobs/8245000003?gh_jid=8245000003) | Boston, MA; Denver, CO; San Francisco, CA | Boston | evaluation
-- **SambaNova** (T3): [Packaging Development Architect](https://sambanova.ai/sambanova-available-positions/?gh_jid=4326509004) | Remote - US; San Jose, California, United States | Remote - US | San Jose, CA | evaluation | flags: architect
+None.
 
 ## Near misses (logged so the rules can be tuned)
 
